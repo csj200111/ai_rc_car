@@ -1,0 +1,11 @@
+{
+  "scenario_set": "multi",
+  "action_interval_ms": 224,
+  "episode_steps": 120,
+  "episode_duration_ms": 26880,
+  "entropy_coef": 0.02,
+  "settle_ms": 150,
+  "turn_limit_ms": 1500,
+  "reward": "potential_v2",
+  "shaping_gamma": 0.99
+}

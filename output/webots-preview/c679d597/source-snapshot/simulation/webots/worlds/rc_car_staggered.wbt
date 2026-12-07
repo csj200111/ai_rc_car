@@ -1,0 +1,319 @@
+#VRML_SIM R2027a utf8
+EXTERNPROTO "../protos/RcCar.proto"
+WorldInfo {
+  basicTimeStep 16
+  coordinateSystem "ENU"
+  randomSeed 7
+  contactProperties [ ContactProperties {
+    material1 "tire" material2 "floor"
+    coulombFriction [ 0.6 ]
+    bounce 0
+    bumpSound "" rollSound "" slideSound ""
+  } ]
+}
+Viewpoint {
+  orientation -0.357406744337 0.357406744337 0.862856209461 1.717771517458
+  fieldOfView 1.0
+  position 0 -11 11
+}
+Background { skyColor [ 0.84 0.89 0.95 ] }
+DirectionalLight { direction -0.5 -0.5 -1 intensity 1 }
+Solid {
+  translation 0 0 -0.025
+  name "floor"
+  contactMaterial "floor"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.66 0.69 0.71 roughness 1 metalness 0 }
+    geometry DEF FLOOR Box { size 11 11 0.05 }
+  } ]
+  boundingObject USE FLOOR
+}
+DEF OBSTACLE_NODE Solid {
+ translation 1.399147157826734 0.04885929538350135 0.125
+ rotation 0 0 1 0.03490658503988659
+ name "crossed obstacle 1"
+ children [ Shape { appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_1 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_1
+}
+DEF OBSTACLE_NODE_2 Solid {
+ translation 0.954797704087498 1.0238951822668387 0.125
+ rotation 0 0 1 0.8203047484373349
+ name "crossed obstacle 2"
+ children [ Shape { appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_2 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_2
+}
+DEF OBSTACLE_NODE_3 Solid {
+ translation -0.04885929538350127 1.399147157826734 0.125
+ rotation 0 0 1 1.6057029118347832
+ name "crossed obstacle 3"
+ children [ Shape { appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_3 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_3
+}
+DEF OBSTACLE_NODE_4 Solid {
+ translation -1.0238951822668385 0.954797704087498 0.125
+ rotation 0 0 1 2.3911010752322315
+ name "crossed obstacle 4"
+ children [ Shape { appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_4 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_4
+}
+DEF OBSTACLE_NODE_5 Solid {
+ translation -1.399147157826734 -0.04885929538350118 0.125
+ rotation 0 0 1 3.1764992386296798
+ name "crossed obstacle 5"
+ children [ Shape { appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_5 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_5
+}
+DEF OBSTACLE_NODE_6 Solid {
+ translation -0.9547977040874981 -1.0238951822668385 0.125
+ rotation 0 0 1 3.961897402027128
+ name "crossed obstacle 6"
+ children [ Shape { appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_6 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_6
+}
+DEF OBSTACLE_NODE_7 Solid {
+ translation 0.048859295383501096 -1.399147157826734 0.125
+ rotation 0 0 1 4.747295565424576
+ name "crossed obstacle 7"
+ children [ Shape { appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_7 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_7
+}
+DEF OBSTACLE_NODE_8 Solid {
+ translation 1.0238951822668385 -0.9547977040874981 0.125
+ rotation 0 0 1 5.532693728822024
+ name "crossed obstacle 8"
+ children [ Shape { appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_8 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_8
+}
+DEF OBSTACLE_NODE_9 Solid {
+ translation 2.694963955739041 0.16483105674411358 0.125
+ rotation 0 0 1 0.061086523819801536
+ name "crossed obstacle 9"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_9 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_9
+}
+DEF OBSTACLE_NODE_10 Solid {
+ translation 2.2514917195813546 1.4902298603425572 0.125
+ rotation 0 0 1 0.5846852994181004
+ name "crossed obstacle 10"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_10 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_10
+}
+DEF OBSTACLE_NODE_11 Solid {
+ translation 1.2047340953964838 2.416322776325468 0.125
+ rotation 0 0 1 1.1082840750163994
+ name "crossed obstacle 11"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_11 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_11
+}
+DEF OBSTACLE_NODE_12 Solid {
+ translation -0.1648310567441132 2.694963955739041 0.125
+ rotation 0 0 1 1.631882850614698
+ name "crossed obstacle 12"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_12 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_12
+}
+DEF OBSTACLE_NODE_13 Solid {
+ translation -1.4902298603425572 2.2514917195813546 0.125
+ rotation 0 0 1 2.155481626212997
+ name "crossed obstacle 13"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_13 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_13
+}
+DEF OBSTACLE_NODE_14 Solid {
+ translation -2.4163227763254675 1.2047340953964847 0.125
+ rotation 0 0 1 2.6790804018112957
+ name "crossed obstacle 14"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_14 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_14
+}
+DEF OBSTACLE_NODE_15 Solid {
+ translation -2.694963955739041 -0.16483105674411364 0.125
+ rotation 0 0 1 3.202679177409595
+ name "crossed obstacle 15"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_15 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_15
+}
+DEF OBSTACLE_NODE_16 Solid {
+ translation -2.2514917195813546 -1.4902298603425568 0.125
+ rotation 0 0 1 3.7262779530078936
+ name "crossed obstacle 16"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_16 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_16
+}
+DEF OBSTACLE_NODE_17 Solid {
+ translation -1.2047340953964847 -2.4163227763254675 0.125
+ rotation 0 0 1 4.249876728606192
+ name "crossed obstacle 17"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_17 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_17
+}
+DEF OBSTACLE_NODE_18 Solid {
+ translation 0.16483105674411347 -2.694963955739041 0.125
+ rotation 0 0 1 4.773475504204491
+ name "crossed obstacle 18"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_18 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_18
+}
+DEF OBSTACLE_NODE_19 Solid {
+ translation 1.4902298603425577 -2.2514917195813537 0.125
+ rotation 0 0 1 5.29707427980279
+ name "crossed obstacle 19"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_19 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_19
+}
+DEF OBSTACLE_NODE_20 Solid {
+ translation 2.416322776325467 -1.204734095396485 0.125
+ rotation 0 0 1 5.820673055401088
+ name "crossed obstacle 20"
+ children [ Shape { appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_20 Box { size 0.14 0.7 0.25 } } ]
+ boundingObject USE RING_BOX_20
+}
+DEF OBSTACLE_NODE_21 Solid {
+ translation 3.770679080658309 1.3349079633764305 0.125
+ rotation 0 0 1 0.34025447713253004
+ name "crossed obstacle 21"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_21 Box { size 0.14 0.7047922708470586 0.25 } } ]
+ boundingObject USE RING_BOX_21
+}
+DEF OBSTACLE_NODE_22 Solid {
+ translation 0.9673587379170101 3.8812648804449834 0.125
+ rotation 0 0 1 1.3265349585220547
+ name "crossed obstacle 22"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_22 Box { size 0.14 0.5002376907367603 0.25 } } ]
+ boundingObject USE RING_BOX_22
+}
+DEF OBSTACLE_NODE_23 Solid {
+ translation -1.3349079633764307 3.770679080658309 0.125
+ rotation 0 0 1 1.9110508039274268
+ name "crossed obstacle 23"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_23 Box { size 0.14 0.7047922708470593 0.25 } } ]
+ boundingObject USE RING_BOX_23
+}
+DEF OBSTACLE_NODE_24 Solid {
+ translation -3.8812648804449834 0.9673587379170103 0.125
+ rotation 0 0 1 2.8973312853169513
+ name "crossed obstacle 24"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_24 Box { size 0.14 0.5002376907367612 0.25 } } ]
+ boundingObject USE RING_BOX_24
+}
+DEF OBSTACLE_NODE_25 Solid {
+ translation -3.770679080658309 -1.3349079633764305 0.125
+ rotation 0 0 1 3.4818471307223233
+ name "crossed obstacle 25"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_25 Box { size 0.14 0.7047922708470575 0.25 } } ]
+ boundingObject USE RING_BOX_25
+}
+DEF OBSTACLE_NODE_26 Solid {
+ translation -0.9673587379170142 -3.881264880444982 0.125
+ rotation 0 0 1 4.4681276121118465
+ name "crossed obstacle 26"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_26 Box { size 0.14 0.5002376907367596 0.25 } } ]
+ boundingObject USE RING_BOX_26
+}
+DEF OBSTACLE_NODE_27 Solid {
+ translation 1.3349079633764267 -3.77067908065831 0.125
+ rotation 0 0 1 5.0526434575172186
+ name "crossed obstacle 27"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_27 Box { size 0.14 0.7047922708470593 0.25 } } ]
+ boundingObject USE RING_BOX_27
+}
+DEF OBSTACLE_NODE_28 Solid {
+ translation 3.881264880444982 -0.9673587379170144 0.125
+ rotation 0 0 1 6.038923938906743
+ name "crossed obstacle 28"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_28 Box { size 0.14 0.5002376907367596 0.25 } } ]
+ boundingObject USE RING_BOX_28
+}
+DEF OBSTACLE_NODE_29 Solid {
+ translation 48 20 0.125
+ rotation 0 0 1 0
+ name "crossed obstacle 29"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_29 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_29
+}
+DEF OBSTACLE_NODE_30 Solid {
+ translation 49 20 0.125
+ rotation 0 0 1 0
+ name "crossed obstacle 30"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_30 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_30
+}
+DEF OBSTACLE_NODE_31 Solid {
+ translation 50 20 0.125
+ rotation 0 0 1 0
+ name "crossed obstacle 31"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_31 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_31
+}
+DEF OBSTACLE_NODE_32 Solid {
+ translation 51 20 0.125
+ rotation 0 0 1 0
+ name "crossed obstacle 32"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_32 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_32
+}
+DEF OBSTACLE_NODE_33 Solid {
+ translation 52 20 0.125
+ rotation 0 0 1 0
+ name "crossed obstacle 33"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_33 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_33
+}
+DEF OBSTACLE_NODE_34 Solid {
+ translation 53 20 0.125
+ rotation 0 0 1 0
+ name "crossed obstacle 34"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_34 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_34
+}
+DEF OBSTACLE_NODE_35 Solid {
+ translation 54 20 0.125
+ rotation 0 0 1 0
+ name "crossed obstacle 35"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_35 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_35
+}
+DEF OBSTACLE_NODE_36 Solid {
+ translation 55 20 0.125
+ rotation 0 0 1 0
+ name "crossed obstacle 36"
+ children [ Shape { appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+ geometry DEF RING_BOX_36 Box { size 0.14 0.45 0.25 } } ]
+ boundingObject USE RING_BOX_36
+}
+DEF CAR RcCar {}

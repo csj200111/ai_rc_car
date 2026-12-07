@@ -1,0 +1,39 @@
+{
+    "stop_ack_ms":  null,
+    "session":  1383451760,
+    "board_replies":  [
+                          {
+                              "pc_ms":  191283,
+                              "sequence":  5,
+                              "payload":  "AS D0 A0 E0"
+                          },
+                          {
+                              "pc_ms":  191501,
+                              "sequence":  6,
+                              "payload":  "AS D0 A1 E0"
+                          },
+                          {
+                              "pc_ms":  191705,
+                              "sequence":  7,
+                              "payload":  "AF D60 A1 E0"
+                          }
+                      ],
+    "stop_sequence":  8,
+    "requested_window_ms":  1000,
+    "trial_id":  "81c6fe2249da470295d8ad38373aa88c",
+    "schema":  1,
+    "stop_write_ms":  192348,
+    "first_drive_write_ms":  191345,
+    "first_drive_sequence":  6,
+    "mode":  "automatic",
+    "last_write_sequence":  8,
+    "created_utc":  "2026-12-07T08:17:04.3538447Z",
+    "command":  "AUTO START",
+    "drive_ack_ms":  191501,
+    "timing_note":  "PC write/receive times, not physical motor-on time. No speed is inferred.",
+    "key_ms":  191140,
+    "stop_reason":  "duration_elapsed",
+    "result":  "stop_unconfirmed",
+    "stop_requested_ms":  192348,
+    "finished_ms":  193854
+}

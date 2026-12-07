@@ -1,0 +1,15 @@
+{
+  "scenario_set": "staggered",
+  "guard_profile": "proximity_v2",
+  "action_interval_ms": 224,
+  "episode_steps": 300,
+  "episode_duration_ms": 67200,
+  "entropy_coef": 0.02,
+  "settle_ms": 150,
+  "turn_limit_ms": 1500,
+  "turn_limit_enabled": false,
+  "reward": "navigation_v3",
+  "shaping_gamma": 0.99,
+  "goal_mode": "x_progress",
+  "goal_radius_margin_m": null
+}

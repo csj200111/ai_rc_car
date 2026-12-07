@@ -1,0 +1,179 @@
+{
+  "successes": 4,
+  "episodes": [
+    {
+      "case_id": 0,
+      "reason": "goal",
+      "steps": 25,
+      "success": true,
+      "return": 7.667464536999999,
+      "final_x_m": 1.619832695300022,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 1,
+      "reason": "goal",
+      "steps": 27,
+      "success": true,
+      "return": 7.361381696000001,
+      "final_x_m": 1.5403961991394115,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 2,
+      "reason": "goal",
+      "steps": 41,
+      "success": true,
+      "return": 3.9458053119999974,
+      "final_x_m": 2.132759241442526,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 3,
+      "reason": "blocked",
+      "steps": 29,
+      "success": false,
+      "return": -8.055761395999998,
+      "final_x_m": 1.6114712905717106,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": {
+        "time_ms": 6288,
+        "requested_action": 1,
+        "previous_applied": 1,
+        "reason": "blocked",
+        "channels": [
+          [
+            1180,
+            1180,
+            1,
+            2,
+            0,
+            0,
+            63
+          ],
+          [
+            282,
+            282,
+            1,
+            2,
+            0,
+            0,
+            63
+          ],
+          [
+            1207,
+            922,
+            1,
+            1,
+            0,
+            0,
+            63
+          ]
+        ],
+        "sensor_distance_m": [
+          1.1799093396377356,
+          1.2313361206819033,
+          0.12614708307119876
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          1.6114712905717106,
+          -1.0324018387354161,
+          0.032400330399643705
+        ]
+      }
+    },
+    {
+      "case_id": 4,
+      "reason": "goal",
+      "steps": 53,
+      "success": true,
+      "return": -0.2640171489999972,
+      "final_x_m": 2.653228540999842,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 5,
+      "reason": "blocked",
+      "steps": 29,
+      "success": false,
+      "return": -8.055761395999998,
+      "final_x_m": 1.6114712905717234,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": {
+        "time_ms": 6288,
+        "requested_action": 1,
+        "previous_applied": 1,
+        "reason": "blocked",
+        "channels": [
+          [
+            934,
+            949,
+            1,
+            2,
+            0,
+            0,
+            63
+          ],
+          [
+            282,
+            282,
+            1,
+            2,
+            0,
+            0,
+            63
+          ],
+          [
+            1207,
+            937,
+            1,
+            1,
+            0,
+            0,
+            63
+          ]
+        ],
+        "sensor_distance_m": [
+          0.9336267587828981,
+          1.2313361206819038,
+          0.1261470830712133
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          1.6114712905717234,
+          -1.0324018387354026,
+          0.032400330399643705
+        ]
+      }
+    }
+  ]
+}

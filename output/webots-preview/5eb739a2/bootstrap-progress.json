@@ -1,0 +1,8 @@
+{
+  "phase": "collecting",
+  "completed_cases": 6,
+  "attempts": 234,
+  "successful_paths": 18,
+  "train_samples": 1042,
+  "heldout_samples": 314
+}

@@ -1,0 +1,4 @@
+PASS motor A: drive/STOP/timeout/no restart/selection/UART/direction/unused EN/readiness
+PASS motor B: drive/STOP/timeout/no restart/selection/UART/direction/unused EN/readiness
+PASS A/B transitions, invalid index/duty, all stopped EN faults, EN-before-direction ordering
+PASS: startup, arm, duty, STOP, timeout, no auto-restart, invalid/overflow/partial/NUL/UART, tick wrap

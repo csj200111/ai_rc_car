@@ -1,0 +1,16 @@
+PASS obstacle boundaries, hysteresis, unknown recovery, three fresh samples, duplicates, sequence wrap/backward, range/rail exclusion
+PASS TC275 sensor RX/config/report: three IDs, link/reset gating, independent freshness, error masking, coherent snapshot, UART capacity, query does not arm
+PASS actual sensor-to-obstacle service: stale/error/link loss/reset, independent recovery, query without ARM/lease, coherent report and FIFO bound
+PASS CAN codec, format rejection, test-only flags, boot/reset, duplicate lease, timeout/recovery, sequence/time rollover
+PASS actual TC275 main-loop/guard: all 7 motor selections locked, both link states, active output fault stop, no rearm, UART status/FIFO
+PASS: startup, arm, duty, STOP, timeout, no auto-restart, invalid/overflow/partial/NUL/UART, tick wrap
+PASS eight post-100uF CSV replays / 160 sampled observations (not continuous-stream or road validation)
+Select ALL; waiting for stopped confirmation.
+Motor ALL selected and stopped.
+Obstacle snapshot: N=near, F=far, U=unknown. E0=stable E1=sensor E2=range E3=confirm E4=band E5=sequence. Motors remain locked.
+Sensor snapshot: US=mm, IL/IR=ADC counts. R=raw, F=median, S=status, V=valid sample/filter, E=health, Q=sequence.
+Request CAN status (CAN L1 E0 = fresh test link; motors remain locked).
+Motor ALL request 50%
+WARNING: Selection not confirmed. Check selected motor in firmware reply; select A, B, D, L, R, H or F again.
+STOP all
+PASS actual console handlers: K/V status queries, CAN/motor report distinction, E6/E7 parsing, selection confirmation, STOP

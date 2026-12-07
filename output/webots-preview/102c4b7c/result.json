@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks": {
+    "observation_19_finite": true,
+    "initial_stop": true,
+    "forward": true,
+    "seeded_replay": true,
+    "invalid_sensor": true,
+    "invalid_sensor_latches": true,
+    "stale_sensor": true,
+    "stale_sensor_latches": true,
+    "link_down": true,
+    "link_down_latches": true,
+    "hard_near": true,
+    "hard_near_latches": true,
+    "strict_unmeasured_range": true,
+    "turn_limit": true,
+    "time_limit": true,
+    "invalid_action": true,
+    "b7_reference_exercised": true
+  },
+  "baseline_end_reason": "sensor",
+  "baseline_steps": 23,
+  "baseline_ir_coverage": [
+    "assumed_outside_range",
+    "interpolated"
+  ],
+  "preview_only": true,
+  "trained_ai": false,
+  "firmware_library": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-host\\991eac222b1fa030\\firmware.dll"
+}

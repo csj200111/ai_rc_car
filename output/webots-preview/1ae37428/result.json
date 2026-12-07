@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": {
+    "second_box_seen_by_us": true,
+    "unused_third_parked": true,
+    "third_box_seen_by_us": true,
+    "three_in_diagnostics": true,
+    "reset_stopped": true,
+    "guard_still_stops": true,
+    "stop_latched": true
+  }
+}

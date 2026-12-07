@@ -1,0 +1,480 @@
+{
+  "passed": true,
+  "fit": {
+    "F": 12.82177734375,
+    "L": 7.59228515625,
+    "R": 8.703125
+  },
+  "trials": {
+    "F": {
+      "distance_m": 0.8401278961660908,
+      "signed_angle_deg": -1.001082666444208e-10,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8401278961660908,
+        -4.867981913645369e-12,
+        0.03240033158912313
+      ],
+      "matches_target": true,
+      "direction_correct": true
+    },
+    "L": {
+      "distance_m": 0.23586374091627113,
+      "signed_angle_deg": 99.9611089609271,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17043342995584176,
+        0.1630464664832218,
+        0.0324004564068644
+      ],
+      "matches_target": true,
+      "direction_correct": true
+    },
+    "R": {
+      "distance_m": 0.2577507696742711,
+      "signed_angle_deg": -114.97413860846467,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16909087930476735,
+        -0.1945346596456006,
+        0.032400447649818684
+      ],
+      "matches_target": true,
+      "direction_correct": true
+    }
+  },
+  "history": [
+    {
+      "action": "F",
+      "speed_rad_s": 9.25,
+      "distance_m": 0.6062078162426291,
+      "signed_angle_deg": -3.0234705770785903e-10,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.128,
+      "end_xyz": [
+        0.6062078162426291,
+        -1.7804640563048092e-12,
+        0.03240033135887596
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 13.625,
+      "distance_m": 0.8927203874080523,
+      "signed_angle_deg": 4.1391577683829225e-12,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8927203874080523,
+        -5.605607893014408e-12,
+        0.032400331709586665
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 11.4375,
+      "distance_m": 0.7495533022738046,
+      "signed_angle_deg": -6.205693503463013e-10,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.7495533022738046,
+        -3.133447363516725e-12,
+        0.03240033146742504
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 12.53125,
+      "distance_m": 0.8211235338378571,
+      "signed_angle_deg": -3.328247391429413e-10,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8211235338378571,
+        -4.6810313609639e-12,
+        0.03240033155630003
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 13.078125,
+      "distance_m": 0.8568989359900505,
+      "signed_angle_deg": 4.6733259381434304e-11,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8568989359900505,
+        -5.072041582946831e-12,
+        0.03240033162326331
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 12.8046875,
+      "distance_m": 0.8390098268445422,
+      "signed_angle_deg": -1.1281932117021324e-10,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8390098268445422,
+        -4.8555807951611984e-12,
+        0.03240033158704399
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 12.94140625,
+      "distance_m": 0.8479543814171016,
+      "signed_angle_deg": -2.031325294621691e-11,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8479543814171016,
+        -4.958500334623821e-12,
+        0.032400331604366145
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 12.873046875,
+      "distance_m": 0.8434821041307734,
+      "signed_angle_deg": -6.384834863141319e-11,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8434821041307734,
+        -4.905593282412284e-12,
+        0.0324003315955082
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 12.8388671875,
+      "distance_m": 0.8412459654876455,
+      "signed_angle_deg": -8.772757281622689e-11,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8412459654876455,
+        -4.880557388791191e-12,
+        0.03240033159122687
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 12.82177734375,
+      "distance_m": 0.8401278961660908,
+      "signed_angle_deg": -1.001082666444208e-10,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8401278961660908,
+        -4.867981913645369e-12,
+        0.03240033158912313
+      ]
+    },
+    {
+      "action": "F",
+      "speed_rad_s": 12.813232421875,
+      "distance_m": 0.8395688615053157,
+      "signed_angle_deg": -1.0640449769493381e-10,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8395688615053157,
+        -4.861419132768344e-12,
+        0.03240033158808049
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 9.25,
+      "distance_m": 0.2670947128220579,
+      "signed_angle_deg": 120.41280155961945,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.1636236062127514,
+        0.21110874237614674,
+        0.03240044434673222
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 4.875,
+      "distance_m": 0.16039649805633488,
+      "signed_angle_deg": 62.2218640251944,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.14415439791199874,
+        0.07033168668127966,
+        0.03240034160120783
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 7.0625,
+      "distance_m": 0.2216489009199617,
+      "signed_angle_deg": 90.47967002645099,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16451592006444157,
+        0.14853534032183183,
+        0.03240039486540351
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 8.15625,
+      "distance_m": 0.24782550397038117,
+      "signed_angle_deg": 108.4063151264026,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17190865878809425,
+        0.17850740447395008,
+        0.032400475271884555
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 7.609375,
+      "distance_m": 0.2362671756328552,
+      "signed_angle_deg": 100.25074669450136,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17055732885966327,
+        0.16350038487399007,
+        0.03240045744495083
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 7.3359375,
+      "distance_m": 0.22949518511898173,
+      "signed_angle_deg": 95.54371781353045,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.168039801012588,
+        0.1563031198300221,
+        0.0324004175618863
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 7.47265625,
+      "distance_m": 0.232988734681022,
+      "signed_angle_deg": 97.95277912443208,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16943890641965237,
+        0.15991937806198536,
+        0.03240042720479462
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 7.541015625,
+      "distance_m": 0.234660563340754,
+      "signed_angle_deg": 99.10533861513805,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17004662870363607,
+        0.16170876307141108,
+        0.03240045281670102
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 7.5751953125,
+      "distance_m": 0.23546245901036797,
+      "signed_angle_deg": 99.67216237477385,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17031342252547038,
+        0.1625912288871349,
+        0.03240045520289485
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 7.59228515625,
+      "distance_m": 0.23586374091627113,
+      "signed_angle_deg": 99.9611089609271,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17043342995584176,
+        0.1630464664832218,
+        0.0324004564068644
+      ]
+    },
+    {
+      "action": "L",
+      "speed_rad_s": 7.600830078125,
+      "distance_m": 0.2360648065402669,
+      "signed_angle_deg": 100.1062636850217,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17049615545347582,
+        0.16327171788964973,
+        0.0324004569367617
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 9.25,
+      "distance_m": 0.267094713968521,
+      "signed_angle_deg": -120.41280362547066,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16362360177980226,
+        -0.21110874726151088,
+        0.032400444346167276
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 4.875,
+      "distance_m": 0.1603964992663386,
+      "signed_angle_deg": -62.221865215087334,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.14415439679841427,
+        -0.07033169172224683,
+        0.032400341601851054
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 7.0625,
+      "distance_m": 0.22164890427465103,
+      "signed_angle_deg": -90.47967200340662,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.1645159201716354,
+        -0.1485353452080964,
+        0.0324003948654743
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 8.15625,
+      "distance_m": 0.24782550575195816,
+      "signed_angle_deg": -108.40631744903806,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17190865682527806,
+        -0.17850740883663122,
+        0.03240047527223769
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 8.703125,
+      "distance_m": 0.2577507696742711,
+      "signed_angle_deg": -114.97413860846467,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16909087930476735,
+        -0.1945346596456006,
+        0.032400447649818684
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 8.9765625,
+      "distance_m": 0.26245370673306984,
+      "signed_angle_deg": -117.79421209247617,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16660264044744585,
+        -0.20279425133289447,
+        0.03240044580321724
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 8.83984375,
+      "distance_m": 0.26011400780867255,
+      "signed_angle_deg": -116.41786977872128,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16794313241666042,
+        -0.19863132011889803,
+        0.03240044674816095
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 8.771484375,
+      "distance_m": 0.2589405010542913,
+      "signed_angle_deg": -115.70836081544486,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16853774145545367,
+        -0.19658385689356592,
+        0.03240044724136219
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 8.7373046875,
+      "distance_m": 0.2583462554938332,
+      "signed_angle_deg": -115.34268509736246,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16882001617458178,
+        -0.19555712686145657,
+        0.032400447447771555
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 8.72021484375,
+      "distance_m": 0.2580519027655811,
+      "signed_angle_deg": -115.1580128622871,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16895994911386616,
+        -0.19504696900025417,
+        0.03240044755115776
+      ]
+    },
+    {
+      "action": "R",
+      "speed_rad_s": 8.711669921875,
+      "distance_m": 0.25790148010182284,
+      "signed_angle_deg": -115.06605857464102,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16902566692706444,
+        -0.19479090676513025,
+        0.03240044760045469
+      ]
+    }
+  ]
+}

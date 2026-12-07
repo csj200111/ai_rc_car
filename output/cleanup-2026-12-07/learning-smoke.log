@@ -1,0 +1,1 @@
+PASS: .venv-learning loads output/webots-preview/c3d0bf53/ppo-continued.zip on CPU; 19 inputs / 4 actions; deterministic inference succeeds; no training.

@@ -1,0 +1,29 @@
+{
+  "phase": "training",
+  "steps": 82176,
+  "initial_steps": 66560,
+  "additional_steps": 32768,
+  "episodes": 766,
+  "successes": 732,
+  "reasons": {
+    "turn_limit": 28,
+    "goal": 732,
+    "sensor": 2,
+    "blocked": 2,
+    "boundary": 2
+  },
+  "requested_actions": {
+    "1": 12123,
+    "2": 279,
+    "3": 3213,
+    "0": 1
+  },
+  "applied_actions": {
+    "1": 11357,
+    "2": 279,
+    "0": 767,
+    "3": 3213
+  },
+  "recent100_mean_return": 7.987892433474772,
+  "elapsed_s": 123.8
+}

@@ -1,0 +1,17 @@
+{
+  "scenario_set": "randomized",
+  "scenario_revision": 1,
+  "scenario_sha256": "2a720c9d621ddfbab7df26777be9176ee07d9c97e6654571a22cd265b4c11963",
+  "guard_profile": "proximity_v2",
+  "action_interval_ms": 224,
+  "episode_steps": 300,
+  "episode_duration_ms": 67200,
+  "entropy_coef": 0.02,
+  "settle_ms": 150,
+  "turn_limit_ms": 1500,
+  "turn_limit_enabled": false,
+  "reward": "clearance_v4",
+  "shaping_gamma": 0.99,
+  "goal_mode": "x_progress",
+  "goal_radius_margin_m": null
+}

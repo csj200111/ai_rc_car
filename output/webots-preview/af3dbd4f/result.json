@@ -1,0 +1,890 @@
+{
+  "passed": true,
+  "checks": {
+    "weights_unchanged": true,
+    "no_training_steps": true,
+    "disjoint_layouts": true
+  },
+  "model": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-preview\\3ae703a5\\checkpoint-148480.zip",
+  "model_sha256": "1d7c41308284e03b6a57eb1d9df458cd38f34930704959cca4feece3bf826285",
+  "scenario_set": "surround",
+  "split": "development",
+  "training_steps": 148480,
+  "training_contract": {
+    "scenario_set": "surround",
+    "action_interval_ms": 224,
+    "episode_steps": 200,
+    "episode_duration_ms": 44800,
+    "entropy_coef": 0.02,
+    "settle_ms": 150,
+    "turn_limit_ms": 1500,
+    "reward": "potential_v2",
+    "shaping_gamma": 0.99,
+    "goal_mode": "radial_escape",
+    "goal_radius_margin_m": 0.5
+  },
+  "evaluation_contract": {
+    "scenario_set": "surround",
+    "guard_profile": "clearance_v1",
+    "goal_x_m": 3.9,
+    "goal_mode": "radial_escape",
+    "goal_radius_margin_m": 0.5,
+    "episode_steps": 200,
+    "action_interval_ms": 224
+  },
+  "successes": 3,
+  "episodes": 6,
+  "reasons": {
+    "goal": 3,
+    "sensor": 3
+  },
+  "heldout_evaluation": [
+    {
+      "case_id": 0,
+      "layout": [
+        [
+          0.8501179,
+          0.8958373
+        ],
+        [
+          -0.0323285,
+          1.2345768
+        ],
+        [
+          -0.8958373,
+          0.8501179
+        ],
+        [
+          -1.2345768,
+          -0.0323285
+        ],
+        [
+          -0.8501179,
+          -0.8958373
+        ],
+        [
+          0.0323285,
+          -1.2345768
+        ],
+        [
+          0.8958373,
+          -0.8501179
+        ],
+        [
+          1.2345768,
+          0.0323285
+        ]
+      ],
+      "seed": 10000,
+      "layers": 1,
+      "blocked_requests": 0,
+      "goal_distance_m": 1.735000002838255,
+      "steps": 23,
+      "reason": "goal",
+      "success": true,
+      "return": 7.894412298999999,
+      "actions": {
+        "2": 4,
+        "1": 19
+      },
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "final_position_m": [
+        1.5700082874074326,
+        0.8020670521647136,
+        0.03240033040026003
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 1,
+      "layout": [
+        [
+          1.2626405,
+          -0.0772264
+        ],
+        [
+          0.947429,
+          0.8382144
+        ],
+        [
+          0.0772264,
+          1.2626405
+        ],
+        [
+          -0.8382144,
+          0.947429
+        ],
+        [
+          -1.2626405,
+          0.0772264
+        ],
+        [
+          -0.947429,
+          -0.8382144
+        ],
+        [
+          -0.0772264,
+          -1.2626405
+        ],
+        [
+          0.8382144,
+          -0.947429
+        ]
+      ],
+      "seed": 10001,
+      "layers": 1,
+      "blocked_requests": 2,
+      "goal_distance_m": 1.7650000357345292,
+      "steps": 14,
+      "reason": "sensor",
+      "success": false,
+      "return": -5.934169614999999,
+      "actions": {
+        "2": 4,
+        "1": 10
+      },
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "final_position_m": [
+        0.7184660722005994,
+        0.34954260504025264,
+        0.03240052258084955
+      ],
+      "stop": {
+        "time_ms": 3040,
+        "requested_action": 0,
+        "previous_applied": 0,
+        "reason": "sensor",
+        "channels": [
+          [
+            1179,
+            1179,
+            1,
+            2,
+            0,
+            0,
+            34
+          ],
+          [
+            922,
+            922,
+            1,
+            0,
+            2,
+            0,
+            34
+          ],
+          [
+            282,
+            282,
+            1,
+            2,
+            0,
+            0,
+            34
+          ]
+        ],
+        "sensor_distance_m": [
+          1.1790795032117745,
+          0.17219290849723567,
+          1.2305520118728246
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          0.7184660722005994,
+          0.34954260504025264,
+          0.03240052258084955
+        ]
+      }
+    },
+    {
+      "case_id": 2,
+      "layout": [
+        [
+          0.8501179,
+          0.8958373
+        ],
+        [
+          -0.0323285,
+          1.2345768
+        ],
+        [
+          -0.8958373,
+          0.8501179
+        ],
+        [
+          -1.2345768,
+          -0.0323285
+        ],
+        [
+          -0.8501179,
+          -0.8958373
+        ],
+        [
+          0.0323285,
+          -1.2345768
+        ],
+        [
+          0.8958373,
+          -0.8501179
+        ],
+        [
+          1.2345768,
+          0.0323285
+        ],
+        [
+          1.7757785,
+          1.4379971
+        ],
+        [
+          0.8188708,
+          2.1332313
+        ],
+        [
+          -0.3574528,
+          2.2568679
+        ],
+        [
+          -1.4379971,
+          1.7757785
+        ],
+        [
+          -2.1332313,
+          0.8188708
+        ],
+        [
+          -2.2568679,
+          -0.3574528
+        ],
+        [
+          -1.7757785,
+          -1.4379971
+        ],
+        [
+          -0.8188708,
+          -2.1332313
+        ],
+        [
+          0.3574528,
+          -2.2568679
+        ],
+        [
+          1.4379971,
+          -1.7757785
+        ],
+        [
+          2.1332313,
+          -0.8188708
+        ],
+        [
+          2.2568679,
+          0.3574528
+        ]
+      ],
+      "seed": 10002,
+      "layers": 2,
+      "blocked_requests": 0,
+      "goal_distance_m": 2.785000048638566,
+      "steps": 34,
+      "reason": "goal",
+      "success": true,
+      "return": 5.195338695,
+      "actions": {
+        "2": 4,
+        "1": 30
+      },
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "final_position_m": [
+        2.4774378529697314,
+        1.2825464523137466,
+        0.032400330400251094
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 3,
+      "layout": [
+        [
+          1.2626405,
+          -0.0772264
+        ],
+        [
+          0.947429,
+          0.8382144
+        ],
+        [
+          0.0772264,
+          1.2626405
+        ],
+        [
+          -0.8382144,
+          0.947429
+        ],
+        [
+          -1.2626405,
+          0.0772264
+        ],
+        [
+          -0.947429,
+          -0.8382144
+        ],
+        [
+          -0.0772264,
+          -1.2626405
+        ],
+        [
+          0.8382144,
+          -0.947429
+        ],
+        [
+          2.2724669,
+          -0.4417228
+        ],
+        [
+          2.1888755,
+          0.7536903
+        ],
+        [
+          1.5187767,
+          1.7471527
+        ],
+        [
+          0.4417228,
+          2.2724669
+        ],
+        [
+          -0.7536903,
+          2.1888755
+        ],
+        [
+          -1.7471527,
+          1.5187767
+        ],
+        [
+          -2.2724669,
+          0.4417228
+        ],
+        [
+          -2.1888755,
+          -0.7536903
+        ],
+        [
+          -1.5187767,
+          -1.7471527
+        ],
+        [
+          -0.4417228,
+          -2.2724669
+        ],
+        [
+          0.7536903,
+          -2.1888755
+        ],
+        [
+          1.7471527,
+          -1.5187767
+        ]
+      ],
+      "seed": 10003,
+      "layers": 2,
+      "blocked_requests": 2,
+      "goal_distance_m": 2.81500004785749,
+      "steps": 14,
+      "reason": "sensor",
+      "success": false,
+      "return": -5.934169614999999,
+      "actions": {
+        "2": 4,
+        "1": 10
+      },
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "final_position_m": [
+        0.718466072200601,
+        0.34954260504024925,
+        0.03240052258084955
+      ],
+      "stop": {
+        "time_ms": 3040,
+        "requested_action": 0,
+        "previous_applied": 0,
+        "reason": "sensor",
+        "channels": [
+          [
+            1179,
+            1179,
+            1,
+            2,
+            0,
+            0,
+            34
+          ],
+          [
+            922,
+            922,
+            1,
+            0,
+            2,
+            0,
+            34
+          ],
+          [
+            282,
+            282,
+            1,
+            2,
+            0,
+            0,
+            34
+          ]
+        ],
+        "sensor_distance_m": [
+          1.1790795032117745,
+          0.17219290849724078,
+          1.2305520118728244
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          0.718466072200601,
+          0.34954260504024925,
+          0.03240052258084955
+        ]
+      }
+    },
+    {
+      "case_id": 4,
+      "layout": [
+        [
+          0.8501179,
+          0.8958373
+        ],
+        [
+          -0.0323285,
+          1.2345768
+        ],
+        [
+          -0.8958373,
+          0.8501179
+        ],
+        [
+          -1.2345768,
+          -0.0323285
+        ],
+        [
+          -0.8501179,
+          -0.8958373
+        ],
+        [
+          0.0323285,
+          -1.2345768
+        ],
+        [
+          0.8958373,
+          -0.8501179
+        ],
+        [
+          1.2345768,
+          0.0323285
+        ],
+        [
+          1.7757785,
+          1.4379971
+        ],
+        [
+          0.8188708,
+          2.1332313
+        ],
+        [
+          -0.3574528,
+          2.2568679
+        ],
+        [
+          -1.4379971,
+          1.7757785
+        ],
+        [
+          -2.1332313,
+          0.8188708
+        ],
+        [
+          -2.2568679,
+          -0.3574528
+        ],
+        [
+          -1.7757785,
+          -1.4379971
+        ],
+        [
+          -0.8188708,
+          -2.1332313
+        ],
+        [
+          0.3574528,
+          -2.2568679
+        ],
+        [
+          1.4379971,
+          -1.7757785
+        ],
+        [
+          2.1332313,
+          -0.8188708
+        ],
+        [
+          2.2568679,
+          0.3574528
+        ],
+        [
+          2.7234996,
+          1.9247792
+        ],
+        [
+          1.7796044,
+          2.8205023
+        ],
+        [
+          0.5647806,
+          3.2868295
+        ],
+        [
+          -0.7360259,
+          3.2527666
+        ],
+        [
+          -1.9247792,
+          2.7234996
+        ],
+        [
+          -2.8205023,
+          1.7796044
+        ],
+        [
+          -3.2868295,
+          0.5647806
+        ],
+        [
+          -3.2527666,
+          -0.7360259
+        ],
+        [
+          -2.7234996,
+          -1.9247792
+        ],
+        [
+          -1.7796044,
+          -2.8205023
+        ],
+        [
+          -0.5647806,
+          -3.2868295
+        ],
+        [
+          0.7360259,
+          -3.2527666
+        ],
+        [
+          1.9247792,
+          -2.7234996
+        ],
+        [
+          2.8205023,
+          -1.7796044
+        ],
+        [
+          3.2868295,
+          -0.5647806
+        ],
+        [
+          3.2527666,
+          0.7360259
+        ]
+      ],
+      "seed": 10004,
+      "layers": 3,
+      "blocked_requests": 0,
+      "goal_distance_m": 3.8350000432093867,
+      "steps": 46,
+      "reason": "goal",
+      "success": true,
+      "return": 0.9628059249999943,
+      "actions": {
+        "2": 4,
+        "1": 42
+      },
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "final_position_m": [
+        3.46736101540125,
+        1.8067057979306067,
+        0.03240033039972492
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 5,
+      "layout": [
+        [
+          1.2626405,
+          -0.0772264
+        ],
+        [
+          0.947429,
+          0.8382144
+        ],
+        [
+          0.0772264,
+          1.2626405
+        ],
+        [
+          -0.8382144,
+          0.947429
+        ],
+        [
+          -1.2626405,
+          0.0772264
+        ],
+        [
+          -0.947429,
+          -0.8382144
+        ],
+        [
+          -0.0772264,
+          -1.2626405
+        ],
+        [
+          0.8382144,
+          -0.947429
+        ],
+        [
+          2.2724669,
+          -0.4417228
+        ],
+        [
+          2.1888755,
+          0.7536903
+        ],
+        [
+          1.5187767,
+          1.7471527
+        ],
+        [
+          0.4417228,
+          2.2724669
+        ],
+        [
+          -0.7536903,
+          2.1888755
+        ],
+        [
+          -1.7471527,
+          1.5187767
+        ],
+        [
+          -2.2724669,
+          0.4417228
+        ],
+        [
+          -2.1888755,
+          -0.7536903
+        ],
+        [
+          -1.5187767,
+          -1.7471527
+        ],
+        [
+          -0.4417228,
+          -2.2724669
+        ],
+        [
+          0.7536903,
+          -2.1888755
+        ],
+        [
+          1.7471527,
+          -1.5187767
+        ],
+        [
+          3.2541096,
+          -0.8567356
+        ],
+        [
+          3.3342637,
+          0.4537734
+        ],
+        [
+          2.9068065,
+          1.6951994
+        ],
+        [
+          2.0368143,
+          2.6785467
+        ],
+        [
+          0.8567356,
+          3.2541096
+        ],
+        [
+          -0.4537734,
+          3.3342637
+        ],
+        [
+          -1.6951994,
+          2.9068065
+        ],
+        [
+          -2.6785467,
+          2.0368143
+        ],
+        [
+          -3.2541096,
+          0.8567356
+        ],
+        [
+          -3.3342637,
+          -0.4537734
+        ],
+        [
+          -2.9068065,
+          -1.6951994
+        ],
+        [
+          -2.0368143,
+          -2.6785467
+        ],
+        [
+          -0.8567356,
+          -3.2541096
+        ],
+        [
+          0.4537734,
+          -3.3342637
+        ],
+        [
+          1.6951994,
+          -2.9068065
+        ],
+        [
+          2.6785467,
+          -2.0368143
+        ]
+      ],
+      "seed": 10005,
+      "layers": 3,
+      "blocked_requests": 1,
+      "goal_distance_m": 3.8650000263179076,
+      "steps": 14,
+      "reason": "sensor",
+      "success": false,
+      "return": -5.837248961,
+      "actions": {
+        "2": 4,
+        "1": 10
+      },
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "final_position_m": [
+        0.7597229543583935,
+        0.37138747501303865,
+        0.03240124923915435
+      ],
+      "stop": {
+        "time_ms": 3040,
+        "requested_action": 0,
+        "previous_applied": 0,
+        "reason": "sensor",
+        "channels": [
+          [
+            1176,
+            1180,
+            1,
+            2,
+            0,
+            0,
+            34
+          ],
+          [
+            1023,
+            1007,
+            1,
+            0,
+            2,
+            0,
+            34
+          ],
+          [
+            282,
+            282,
+            1,
+            2,
+            0,
+            0,
+            34
+          ]
+        ],
+        "sensor_distance_m": [
+          1.1759354403980167,
+          0.14612921710296362,
+          1.2275787393177602
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          0.7597229543583935,
+          0.37138747501303865,
+          0.03240124923915435
+        ]
+      }
+    }
+  ],
+  "source_sha256": {
+    "simulation/webots/policy_evaluation.py": "298c4e9097ad01c91430cd0d74549158635db4c3a8e3b7d63b63e08bdeaf349f",
+    "simulation/webots/gym_environment.py": "12aefc7f793ce5ac4ddb066190c13464b90292274bd09b7c8226e4c89002f349",
+    "simulation/webots/learning_environment.py": "6aaa575beaf68884737cce9ac0cdc2393b582ffcb7575fa995b455b709cf4252",
+    "simulation/webots/worlds/rc_car.wbt": "29a7ff3870417310069b47a07861d7091b04bf9b69340d46a622163b6cdb7c89",
+    "simulation/webots/worlds/rc_car_multi.wbt": "4850b196f78bbc30617bd633f6fbee3cce6c4df986e1b9279a47853640585855",
+    "simulation/webots/task_reward.py": "e7b3f921785315bf919205b717fafc5be3c61b49f78ae058f00611653e6104c6",
+    "simulation/webots/guard_profiles.py": "dcf404ce0010a46c44ea8ed89fd27f531db21451aa8fa4d4115d7821403bdbf9",
+    "simulation/webots/training_scenarios.json": "72d069cab49f5f963fc3631de0e2ca1849a313995e7d94f7bea94beccb85829a",
+    "simulation/webots/multi_scenarios.json": "175cf9bfcc6fbfa5cbb3abe0cd1d8a4dc56349cc4f37eb3bf1f87ba544d3c771",
+    "simulation/webots/multi_environment.py": "a51abb83b519a36fb647a0e4f6f0800f591e982fd26ce4b3454c76e41313b45a",
+    "simulation/webots/surround_scenarios.json": "0fe06349e5b2cd63431c75f1895c182d21485e6b4395625d250c5e4992f286fa",
+    "simulation/webots/surround_environment.py": "531b2327aee17c82044bb93a39c0f23e61501125b744c6f4a3bf39f52f3f74b2",
+    "simulation/webots/generate_surround.py": "a8c9c75525670e17c4ddae6b8c6fe5cce2894c6a5f6148ea675462b582bd8de3",
+    "simulation/webots/worlds/rc_car_surround.wbt": "707f748e921b317d1ec98c572d362d784a02ba676072fe460fbdb06020bc1e1f",
+    "simulation/webots/scenario_sets.py": "8026007fd086bfbce8e7b53cb878145a8b3eee12d93e1916c528c9fa6b5b3d76",
+    "simulation/webots/environment_config.json": "b8bd27daf32ece9d49eb16e372588e389b3f8770614bc9ffa0bbafc0d5b02ec3",
+    "simulation/webots/vehicle.json": "4eed75c9917cac9f0f9bb35a009f7f19f93148dddb1ed80211e99adecfa1f730",
+    "simulation/webots/ir_profile.json": "6a598ff864a024c4552e4aaedc0e8f4b6aea434e251bea6f67085fbcc8341f7f",
+    "simulation/webots/firmware_bridge.py": "2c792d0b0b21b371822b2cb68ff91cb11f5aa70f18346be595b0d59dbfd5dfe8",
+    "simulation/webots/firmware_bridge.c": "fbb7ea034a9747e17ab72586ff84607efdc6fd58053746efde1033904faf816d",
+    "simulation/webots/ir_response.py": "900afb48ef4865edba48cc5fec2b64422ec89117b923cb08bcbfa7a8b1564894",
+    "tc275/SensorCanProtocol.h": "1e63982b925fd8d851a4aa5cfa712066ee94d45bab4657b20d932a0a89bd49fb",
+    "tc275/ObstacleMonitor.h": "c69c1cc84c9793de247e9094b964bccbc71e7602579a412099497939d4fdde24",
+    "tc275/AvoidancePolicy.h": "bf3a0b1f94568a406d617451002293d7ca2225fc0f88bbd294bb457a906c03bd",
+    "tc275/DriveControl.h": "c8c062062cc1a1fa19c480955c70877d71259bb041a855434e13b5c7541b218f"
+  },
+  "training_ready_for_real_car": false,
+  "note": "6 fixed layouts x 1 sensor noise seeds, no training. Shared geometry and limited sensor/dynamics assumptions; not real-world qualification."
+}

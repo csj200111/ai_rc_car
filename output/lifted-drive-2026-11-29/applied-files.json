@@ -1,0 +1,22 @@
+[
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\WiredProtocol.h",
+    "sha256": "2D230E6C2DCE0F9C27302418C7C973F186E7358C68E5F14A9DB53B786E37F1A7"
+  },
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\CanBenchTc275.h",
+    "sha256": "82E4FA1E39F7D625BE11108ED8E66C0618FE6DB51F1F15F6F7FAAF0A80068C37"
+  },
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\Cpu0_Main.c",
+    "sha256": "A41AAE08B77BF523390312AC67CB4B40DF1B19DADC0A32F7FB2BC665EAB6B2FA"
+  },
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\tools\\tc275-d1-console.ps1",
+    "sha256": "C5C70155B7D37A4B09924FBDE1EFA81706D8BB79AA7BEFEB7AC48E2569879DD0"
+  },
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\BenchDriveTc275.h",
+    "sha256": "991EEF81CDF84B020B46A6CBB81174E90842564379CF43A9AC3ED479422D2771"
+  }
+]

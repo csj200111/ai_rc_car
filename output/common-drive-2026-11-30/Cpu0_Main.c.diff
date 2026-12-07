@@ -1,0 +1,96 @@
+--- Cpu0_Main.c.before
++++ Cpu0_Main.c
+@@ -68,6 +68,9 @@
+ volatile uint32 pwm_test_request_motor = 0; /* WP_MOTOR_A/B/AB/RL/RR/RB/ALL */
+ volatile uint32 pwm_test_applied_motor = 0; /* meaningful when duty > 0 */
+ volatile uint32 pwm_test_applied_percent = 0;
++volatile uint32 drive_request_action = DRIVE_STOP;
++volatile uint32 drive_applied_action = DRIVE_STOP;
++volatile uint32 drive_applied_duty[DRIVE_WHEEL_COUNT]; /* FL, FR, RL, RR */
+ volatile uint32 pwm_test_ready = 0;
+ volatile uint32 pwm_test_error = 0;
+ volatile uint32 pwm_test_clock_hz = 0;
+@@ -163,6 +166,8 @@
+     Motor_StopAllGpio();
+     pwmTestApplied = 0;
+     pwm_test_applied_percent = 0;
++    drive_applied_action = DRIVE_STOP;
++    for (i = 0; i < DRIVE_WHEEL_COUNT; ++i) drive_applied_duty[i] = 0;
+ }
+ 
+ static boolean PwmTest_Init(void)
+@@ -232,6 +237,8 @@
+     uint32 motor = pwm_test_request_motor;
+     uint32 selectedMask = PwmTest_MotorMask(motor);
+     uint32 i;
++    unsigned int wheelDuty[DRIVE_WHEEL_COUNT];
++    uint32 action = drive_request_action;
+     uint16 dutyTicks;
+     if (!pwmTestReady)
+     {
+@@ -245,14 +252,16 @@
+         return;
+     }
+     if ((selectedMask == 0U) ||
+-        ((requested != 0U) && (requested != 25U) && (requested != 50U)))
++        ((requested != 0U) && (requested != 25U) && (requested != 50U)) ||
++        !Drive_Mix(action, requested, selectedMask, wheelDuty))
+     {
+         PwmTest_Stop();
+         pwm_test_error = 1;
+         return;
+     }
+     pwm_test_error = 0;
+-    if ((requested == pwmTestApplied) && (motor == pwmTestMotor))
++    if ((requested == pwmTestApplied) && (motor == pwmTestMotor) &&
++        (action == drive_applied_action))
+     {
+         return;
+     }
+@@ -263,12 +272,12 @@
+     {
+         return;
+     }
+-    dutyTicks = (uint16)(((uint32)pwmTestPeriod * requested + 50U) / 100U);
+     /* Prepare every selected channel and direction while ALL EN pins are LOW.
+      * Do not change direction after enabling the first motor in a multi-motor mode. */
+     for (i = 0; i < PWM_TEST_MOTOR_COUNT; ++i)
+     {
+         if ((selectedMask & (1UL << i)) == 0U) continue;
++        dutyTicks = (uint16)(((uint32)pwmTestPeriod * wheelDuty[i] + 50U) / 100U);
+         IfxGtm_Tom_Ch_setCompareShadow(&MODULE_GTM.TOM[0], pwmTestChannels[i],
+                                      pwmTestPeriod, dutyTicks);
+         IfxGtm_Tom_Tgc_setChannelForceUpdate(pwmTestTgc, pwmTestChannels[i], TRUE, TRUE);
+@@ -287,6 +296,8 @@
+     }
+     pwmTestApplied = requested;
+     pwm_test_applied_percent = requested;
++    drive_applied_action = action;
++    for (i = 0; i < DRIVE_WHEEL_COUNT; ++i) drive_applied_duty[i] = wheelDuty[i];
+ }
+ 
+ /* Polling UART: no software FIFO, no ISR, no blocking runtime transmit. */
+@@ -315,6 +326,7 @@
+ #include "CanBenchTc275.h"
+ #include "ObstacleTc275.h"
+ #include "BenchDriveTc275.h"
++#include "DriveTelemetryTc275.h"
+ 
+ static boolean Wired_Init(void)
+ {
+@@ -512,6 +524,7 @@
+         /* Only validated serial commands own the requested duty. */
+         pwm_test_request_motor = (uint32)wiredProtocol.motor;
+         pwm_test_request_percent = (uint32)wiredProtocol.duty;
++        drive_request_action = (uint32)wiredProtocol.action;
+         PwmTest_ApplyRequest();
+         IfxStm_waitTicks(&MODULE_STM0, (uint32)intervalTicks);
+         Motor_ReadPinLevels();
+@@ -527,6 +540,7 @@
+         SensorCan_Report();
+         Obstacle_Report();
+         BenchDrive_Report();
++        Drive_Report();
+         tc275_heartbeat++;
+         /* Keep CPU running: a halted CPU cannot service the serial lease. */
+     }

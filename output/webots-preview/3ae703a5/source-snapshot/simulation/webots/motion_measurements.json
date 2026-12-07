@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "source": "User reported displacement after the bounded trials; one trial per action",
+  "pwm_percent": 60,
+  "physical_motor_on_duration_s": null,
+  "record_snapshot_source": "Fields copied from the assistant's successful read of all three user-supplied JSON files in the preceding turn. The forward original was no longer present when the fit was verified; preserve this excerpt without recreating the original file.",
+  "record_snapshots": {
+    "F": {"command": "DRIVE F 60", "result": "timed_stop_confirmed", "first_drive_write_ms": 244127, "stop_write_ms": 246135},
+    "L": {"command": "DRIVE L 60", "result": "timed_stop_confirmed", "first_drive_write_ms": 160132, "stop_write_ms": 162135},
+    "R": {"command": "DRIVE R 60", "result": "timed_stop_confirmed", "first_drive_write_ms": 174831, "stop_write_ms": 176836}
+  },
+  "note": "Includes acceleration/coast. PC write interval is only a timing proxy. Right turn is an approximate range; 115 degrees is its fitting midpoint, not an exact measurement.",
+  "trials": {
+    "F": {"record": "547583bccf6644ebbee9ba708df0fa83.json", "pc_write_interval_s": 2.008, "distance_m": 0.84, "fit_tolerance_m": 0.02},
+    "L": {"record": "60cd32f0069d4505b2dc24594906c5b5.json", "pc_write_interval_s": 2.003, "angle_deg_approx": 100, "fit_tolerance_deg": 5},
+    "R": {"record": "3fb9be7eb52248b8ad9ec32e044bcd52.json", "pc_write_interval_s": 2.005, "angle_deg_range": [110, 120], "fit_midpoint_deg": 115, "fit_tolerance_deg": 5}
+  }
+}

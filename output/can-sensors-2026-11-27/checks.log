@@ -1,0 +1,15 @@
+PASS sensor codec: independent median filters, error/gap reset, bounds/format rejection, duplicates/backwards order, freshness, sequence/time rollover
+PASS TC275 sensor RX/config/report: three IDs, link/reset gating, independent freshness, error masking, coherent snapshot, UART capacity, query does not arm
+PASS CAN codec, format rejection, test-only flags, boot/reset, duplicate lease, timeout/recovery, sequence/time rollover
+PASS actual TC275 main-loop/guard: all 7 motor selections locked, both link states, active output fault stop, no rearm, UART status/FIFO
+PASS: startup, arm, duty, STOP, timeout, no auto-restart, invalid/overflow/partial/NUL/UART, tick wrap
+PASS STM32 sensor transport: heartbeat priority, three independent samples, median data, no stale resend, age discard, invalid result
+PASS STM32 actual CAN service with real HAL types: startup/echo, stale or malformed ACK, TX pause, bounded busy abort, latched bus-off
+Select ALL; waiting for stopped confirmation.
+Motor ALL selected and stopped.
+Sensor snapshot: US=mm, IL/IR=ADC counts. R=raw, F=median, S=status, V=valid sample/filter, E=health, Q=sequence.
+Request CAN status (CAN L1 E0 = fresh test link; motors remain locked).
+Motor ALL request 50%
+WARNING: Selection not confirmed. Check selected motor in firmware reply; select A, B, D, L, R, H or F again.
+STOP all
+PASS actual console handlers: K/V status queries, CAN/motor report distinction, E6/E7 parsing, selection confirmation, STOP

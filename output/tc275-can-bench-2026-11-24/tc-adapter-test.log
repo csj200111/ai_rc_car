@@ -1,0 +1,1 @@
+PASS actual TC275 CAN service/report: receive/echo, duplicates/expiry, bad/lost frames, TX busy, peer boot, bus-off latch, bounded UART retry

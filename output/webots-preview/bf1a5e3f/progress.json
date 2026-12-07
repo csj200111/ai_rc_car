@@ -1,0 +1,29 @@
+{
+  "phase": "complete",
+  "steps": 99328,
+  "initial_steps": 74752,
+  "additional_steps": 24576,
+  "episodes": 1150,
+  "successes": 1037,
+  "reasons": {
+    "turn_limit": 30,
+    "goal": 1037,
+    "blocked": 26,
+    "boundary": 54,
+    "sensor": 1,
+    "time_limit": 2
+  },
+  "requested_actions": {
+    "3": 5791,
+    "1": 18664,
+    "2": 121
+  },
+  "applied_actions": {
+    "3": 5787,
+    "0": 1150,
+    "1": 17520,
+    "2": 119
+  },
+  "recent100_mean_return": 7.086811249601888,
+  "elapsed_s": 211.8
+}

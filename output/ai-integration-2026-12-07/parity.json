@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "model_sha256": "cddfa6268bf1cb30d91d0ef050d2d925d8bd88d259bafe236ca910c11a90a403",
+  "vectors": 21165,
+  "encoding_cases": 4000,
+  "action_mismatches": 0,
+  "max_abs_logit_error": 9.5367431640625e-06,
+  "invalid_inputs_stop": true,
+  "weight_bytes": 7312,
+  "workspace_bytes": 348,
+  "host_mean_us": 1.4035908333333333,
+  "host_batch_mean_p95_us": 1.4051734999999999,
+  "target_build": false,
+  "target_time_us": null,
+  "target_stack_bytes": null,
+  "note": "PC native C timing; TC275 cycles, linked flash/RAM and stack require user ADS build and board measurement."
+}

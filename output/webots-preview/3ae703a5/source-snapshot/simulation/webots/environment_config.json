@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "calibrated_for_training": false,
+  "note": "Partial empirical IR response at 20/30/40/50 cm, with assumed endpoints outside that range. Not training-qualified.",
+  "sample_interval_ms": 112,
+  "action_interval_ms": 112,
+  "episode_steps": 200,
+  "us_noise_std_mm": 0.0,
+  "ir_empirical_noise": true,
+  "ir_outside_measured_range": "assumed"
+}

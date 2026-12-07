@@ -1,0 +1,30 @@
+#ifndef DRIVE_CONTROL_H
+#define DRIVE_CONTROL_H
+
+/* Policy-independent mixing only; caller must enforce ARM/freshness/safety.
+ * Wheel order: FL, FR, RL, RR. All directions remain electrically forward.
+ * These are PWM percentages, not measured wheel speeds or turning angles. */
+enum { DRIVE_STOP = 0, DRIVE_FORWARD = 1, DRIVE_LEFT = 2, DRIVE_RIGHT = 3 };
+#define DRIVE_WHEEL_COUNT 4U
+#define DRIVE_MAX_PERCENT 50U
+#define DRIVE_INNER_RATIO 70U
+
+static int Drive_Mix(unsigned int action, unsigned int percent,
+                     unsigned int mask, unsigned int output[DRIVE_WHEEL_COUNT])
+{
+    unsigned int i;
+    for (i = 0; i < DRIVE_WHEEL_COUNT; ++i) output[i] = 0;
+    if (action > DRIVE_RIGHT || percent > DRIVE_MAX_PERCENT || !mask || mask > 15U)
+        return 0;
+    if ((action == DRIVE_LEFT || action == DRIVE_RIGHT) && mask != 15U) return 0;
+    if (action == DRIVE_STOP) return percent == 0U;
+    for (i = 0; i < DRIVE_WHEEL_COUNT; ++i) {
+        if (!(mask & (1U << i))) continue;
+        output[i] = percent;
+        if ((action == DRIVE_LEFT && (i == 0U || i == 2U)) ||
+            (action == DRIVE_RIGHT && (i == 1U || i == 3U)))
+            output[i] = (percent * DRIVE_INNER_RATIO + 50U) / 100U;
+    }
+    return 1;
+}
+#endif

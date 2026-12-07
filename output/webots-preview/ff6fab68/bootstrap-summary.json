@@ -1,0 +1,304 @@
+{
+  "method": "train_only_clearance_path_and_clear_controls",
+  "samples": 2022,
+  "action_counts": [
+    0.0,
+    1434.0,
+    306.0,
+    282.0
+  ],
+  "complete_demos": 36,
+  "total_demos": 36,
+  "records": [
+    {
+      "case_id": 0,
+      "kind": "staggered",
+      "seed": 80000,
+      "reason": "goal",
+      "steps": 93,
+      "complete": true
+    },
+    {
+      "case_id": 0,
+      "kind": "staggered",
+      "seed": 80001,
+      "reason": "goal",
+      "steps": 93,
+      "complete": true
+    },
+    {
+      "case_id": 0,
+      "kind": "staggered",
+      "seed": 80002,
+      "reason": "goal",
+      "steps": 93,
+      "complete": true
+    },
+    {
+      "case_id": 1,
+      "kind": "staggered",
+      "seed": 80010,
+      "reason": "goal",
+      "steps": 92,
+      "complete": true
+    },
+    {
+      "case_id": 1,
+      "kind": "staggered",
+      "seed": 80011,
+      "reason": "goal",
+      "steps": 92,
+      "complete": true
+    },
+    {
+      "case_id": 1,
+      "kind": "staggered",
+      "seed": 80012,
+      "reason": "goal",
+      "steps": 92,
+      "complete": true
+    },
+    {
+      "case_id": 2,
+      "kind": "staggered",
+      "seed": 80020,
+      "reason": "goal",
+      "steps": 101,
+      "complete": true
+    },
+    {
+      "case_id": 2,
+      "kind": "staggered",
+      "seed": 80021,
+      "reason": "goal",
+      "steps": 101,
+      "complete": true
+    },
+    {
+      "case_id": 2,
+      "kind": "staggered",
+      "seed": 80022,
+      "reason": "goal",
+      "steps": 101,
+      "complete": true
+    },
+    {
+      "case_id": 3,
+      "kind": "staggered",
+      "seed": 80030,
+      "reason": "goal",
+      "steps": 96,
+      "complete": true
+    },
+    {
+      "case_id": 3,
+      "kind": "staggered",
+      "seed": 80031,
+      "reason": "goal",
+      "steps": 96,
+      "complete": true
+    },
+    {
+      "case_id": 3,
+      "kind": "staggered",
+      "seed": 80032,
+      "reason": "goal",
+      "steps": 96,
+      "complete": true
+    },
+    {
+      "case_id": 4,
+      "kind": "staggered",
+      "seed": 80040,
+      "reason": "goal",
+      "steps": 97,
+      "complete": true
+    },
+    {
+      "case_id": 4,
+      "kind": "staggered",
+      "seed": 80041,
+      "reason": "goal",
+      "steps": 97,
+      "complete": true
+    },
+    {
+      "case_id": 4,
+      "kind": "staggered",
+      "seed": 80042,
+      "reason": "goal",
+      "steps": 97,
+      "complete": true
+    },
+    {
+      "case_id": 5,
+      "kind": "staggered",
+      "seed": 80050,
+      "reason": "goal",
+      "steps": 104,
+      "complete": true
+    },
+    {
+      "case_id": 5,
+      "kind": "staggered",
+      "seed": 80051,
+      "reason": "goal",
+      "steps": 104,
+      "complete": true
+    },
+    {
+      "case_id": 5,
+      "kind": "staggered",
+      "seed": 80052,
+      "reason": "goal",
+      "steps": 104,
+      "complete": true
+    },
+    {
+      "case_id": 6,
+      "kind": "clear",
+      "seed": 80060,
+      "reason": "goal",
+      "steps": 10,
+      "complete": true
+    },
+    {
+      "case_id": 6,
+      "kind": "clear",
+      "seed": 80061,
+      "reason": "goal",
+      "steps": 10,
+      "complete": true
+    },
+    {
+      "case_id": 6,
+      "kind": "clear",
+      "seed": 80062,
+      "reason": "goal",
+      "steps": 10,
+      "complete": true
+    },
+    {
+      "case_id": 7,
+      "kind": "clear",
+      "seed": 80070,
+      "reason": "goal",
+      "steps": 12,
+      "complete": true
+    },
+    {
+      "case_id": 7,
+      "kind": "clear",
+      "seed": 80071,
+      "reason": "goal",
+      "steps": 12,
+      "complete": true
+    },
+    {
+      "case_id": 7,
+      "kind": "clear",
+      "seed": 80072,
+      "reason": "goal",
+      "steps": 12,
+      "complete": true
+    },
+    {
+      "case_id": 8,
+      "kind": "clear",
+      "seed": 80080,
+      "reason": "goal",
+      "steps": 14,
+      "complete": true
+    },
+    {
+      "case_id": 8,
+      "kind": "clear",
+      "seed": 80081,
+      "reason": "goal",
+      "steps": 14,
+      "complete": true
+    },
+    {
+      "case_id": 8,
+      "kind": "clear",
+      "seed": 80082,
+      "reason": "goal",
+      "steps": 14,
+      "complete": true
+    },
+    {
+      "case_id": 9,
+      "kind": "clear",
+      "seed": 80090,
+      "reason": "goal",
+      "steps": 16,
+      "complete": true
+    },
+    {
+      "case_id": 9,
+      "kind": "clear",
+      "seed": 80091,
+      "reason": "goal",
+      "steps": 16,
+      "complete": true
+    },
+    {
+      "case_id": 9,
+      "kind": "clear",
+      "seed": 80092,
+      "reason": "goal",
+      "steps": 16,
+      "complete": true
+    },
+    {
+      "case_id": 10,
+      "kind": "clear",
+      "seed": 80100,
+      "reason": "goal",
+      "steps": 18,
+      "complete": true
+    },
+    {
+      "case_id": 10,
+      "kind": "clear",
+      "seed": 80101,
+      "reason": "goal",
+      "steps": 18,
+      "complete": true
+    },
+    {
+      "case_id": 10,
+      "kind": "clear",
+      "seed": 80102,
+      "reason": "goal",
+      "steps": 18,
+      "complete": true
+    },
+    {
+      "case_id": 11,
+      "kind": "clear",
+      "seed": 80110,
+      "reason": "goal",
+      "steps": 21,
+      "complete": true
+    },
+    {
+      "case_id": 11,
+      "kind": "clear",
+      "seed": 80111,
+      "reason": "goal",
+      "steps": 21,
+      "complete": true
+    },
+    {
+      "case_id": 11,
+      "kind": "clear",
+      "seed": 80112,
+      "reason": "goal",
+      "steps": 21,
+      "complete": true
+    }
+  ],
+  "critic_unchanged": true,
+  "note": "World geometry labels offline demonstrations only; no planner at policy evaluation or replay. Failed traces contribute only safe prefixes."
+}

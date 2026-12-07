@@ -1,0 +1,184 @@
+{
+  "model": "output/webots-preview/a43d3c61/ppo-continued.zip",
+  "sha256": "4b0ef5c48e675bdf93a103714f46c296692cd67840031dd71c0cf70f176cdd9c",
+  "training_steps": 164864,
+  "scenario_set": "surround",
+  "guard_profile": "clearance_v1",
+  "episode_steps": 200,
+  "initial_case": 4,
+  "failed_index": 6,
+  "development_reference": {
+    "case_id": 4,
+    "reason": "goal",
+    "steps": 46,
+    "success": true,
+    "return": 0.9628059249999943,
+    "final_x_m": 3.4673610154012464,
+    "coverage": [
+      "assumed_outside_range",
+      "interpolated"
+    ],
+    "stop": null
+  },
+  "additional_reference": {
+    "case_id": 2,
+    "layout": [
+      [
+        1.2698066,
+        -0.0221646
+      ],
+      [
+        0.9135615,
+        0.8822161
+      ],
+      [
+        0.0221646,
+        1.2698066
+      ],
+      [
+        -0.8822161,
+        0.9135615
+      ],
+      [
+        -1.2698066,
+        0.0221646
+      ],
+      [
+        -0.9135615,
+        -0.8822161
+      ],
+      [
+        -0.0221646,
+        -1.2698066
+      ],
+      [
+        0.8822161,
+        -0.9135615
+      ],
+      [
+        2.2945168,
+        -0.3429178
+      ],
+      [
+        2.1585688,
+        0.8502828
+      ],
+      [
+        1.444234,
+        1.8156509
+      ],
+      [
+        0.3429178,
+        2.2945168
+      ],
+      [
+        -0.8502828,
+        2.1585688
+      ],
+      [
+        -1.8156509,
+        1.444234
+      ],
+      [
+        -2.2945168,
+        0.3429178
+      ],
+      [
+        -2.1585688,
+        -0.8502828
+      ],
+      [
+        -1.444234,
+        -1.8156509
+      ],
+      [
+        -0.3429178,
+        -2.2945168
+      ],
+      [
+        0.8502828,
+        -2.1585688
+      ],
+      [
+        1.8156509,
+        -1.444234
+      ]
+    ],
+    "seed": 50020,
+    "layers": 2,
+    "blocked_requests": 2,
+    "goal_distance_m": 2.820000022480448,
+    "steps": 20,
+    "reason": "turn_limit",
+    "success": false,
+    "return": -6.574248432999998,
+    "actions": {
+      "2": 4,
+      "1": 11,
+      "3": 5
+    },
+    "coverage": [
+      "assumed_outside_range",
+      "interpolated"
+    ],
+    "final_position_m": [
+      0.8309245553391514,
+      0.38724891262472677,
+      0.03240039777043321
+    ],
+    "stop": {
+      "time_ms": 4416,
+      "requested_action": 1,
+      "previous_applied": 0,
+      "reason": "turn_limit",
+      "channels": [
+        [
+          453,
+          453,
+          1,
+          2,
+          0,
+          0,
+          46
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          46
+        ],
+        [
+          487,
+          487,
+          1,
+          2,
+          0,
+          0,
+          46
+        ]
+      ],
+      "sensor_distance_m": [
+        0.45258455511727114,
+        1.2303161669543363,
+        0.44991267137593327
+      ],
+      "ir_coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "position_m": [
+        0.8309245553391514,
+        0.38724891262472677,
+        0.03240039777043321
+      ]
+    }
+  },
+  "development_result": "output/webots-preview/a43d3c61/result.json",
+  "heldout_result": "output/webots-preview/2e803220/result.json",
+  "development_successes": 3,
+  "heldout_successes": 12,
+  "status": "frozen evaluated simulation experiment; not hardware firmware contract"
+}

@@ -1,0 +1,57 @@
+#VRML_SIM R2027a utf8
+EXTERNPROTO "../protos/RcCar.proto"
+WorldInfo {
+  basicTimeStep 16
+  coordinateSystem "ENU"
+  randomSeed 7
+  contactProperties [ ContactProperties {
+    material1 "tire" material2 "floor"
+    coulombFriction [ 0.6 ]
+    bounce 0
+    bumpSound "" rollSound "" slideSound ""
+  } ]
+}
+Viewpoint {
+  orientation 0.345883684 -0.540485670 -0.766967873 4.947810560
+  position -1.0 -2.1 3.2
+}
+Background { skyColor [ 0.84 0.89 0.95 ] }
+DirectionalLight { direction -0.5 -0.5 -1 intensity 1 }
+Solid {
+  translation 1.1 0 -0.025
+  name "floor"
+  contactMaterial "floor"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.66 0.69 0.71 roughness 1 metalness 0 }
+    geometry DEF FLOOR Box { size 4.5 4 0.05 }
+  } ]
+  boundingObject USE FLOOR
+}
+DEF OBSTACLE_NODE Solid {
+  translation 0.75 0 0.125
+  name "front obstacle"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF OBSTACLE Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE OBSTACLE
+}
+DEF OBSTACLE_NODE_2 Solid {
+  translation 1.35 -0.55 0.125
+  name "obstacle 2"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF OBSTACLE_2 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE OBSTACLE_2
+}
+DEF OBSTACLE_NODE_3 Solid {
+  translation 1.95 0.4 0.125
+  name "obstacle 3"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF OBSTACLE_3 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE OBSTACLE_3
+}
+DEF CAR RcCar {}

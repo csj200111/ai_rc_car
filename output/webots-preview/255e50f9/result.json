@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": {
+    "layers_1_reset_stopped": true,
+    "layers_1_positions": true,
+    "layers_2_reset_stopped": true,
+    "layers_2_positions": true,
+    "layers_3_reset_stopped": true,
+    "layers_3_positions": true,
+    "last_box_seen_by_us": true,
+    "unused_boxes_parked": true,
+    "link_loss_stops": true,
+    "stop_latched": true
+  }
+}

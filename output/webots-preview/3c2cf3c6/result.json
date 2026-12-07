@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "fit": {
+    "F": 12.822,
+    "L": 7.592,
+    "R": 8.703
+  },
+  "trials": {
+    "F": {
+      "distance_m": 0.8401424630121087,
+      "signed_angle_deg": -9.990102258956697e-11,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.144,
+      "end_xyz": [
+        0.8401424630121087,
+        -4.867332334389778e-12,
+        0.03240033158915038
+      ],
+      "matches_target": true,
+      "direction_correct": true
+    },
+    "L": {
+      "distance_m": 0.23585728559688113,
+      "signed_angle_deg": 99.95605132568252,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.096,
+      "end_xyz": [
+        0.17043130074584928,
+        0.1630393538240566,
+        0.03240045638270498
+      ],
+      "matches_target": true,
+      "direction_correct": true
+    },
+    "R": {
+      "distance_m": 0.25774856285827646,
+      "signed_angle_deg": -114.97279420646973,
+      "simulated_command_s": 2.016,
+      "coast_and_settle_s": 0.112,
+      "end_xyz": [
+        0.16909182951373594,
+        -0.19453090974704887,
+        0.0324004476505413
+      ],
+      "matches_target": true,
+      "direction_correct": true
+    }
+  },
+  "history": [],
+  "record_sources": {
+    "F": "Previously read excerpt in motion_measurements.json; original missing",
+    "L": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\motion-measurement\\60cd32f0069d4505b2dc24594906c5b5.json",
+    "R": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\motion-measurement\\3fb9be7eb52248b8ad9ec32e044bcd52.json"
+  },
+  "vehicle_sha256": "4eed75c9917cac9f0f9bb35a009f7f19f93148dddb1ed80211e99adecfa1f730",
+  "measurements_sha256": "cb1593f64597a2975a7f60ee7406003cf3a3c991b8bbe3914e9252ea5754fa2c"
+}

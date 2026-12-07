@@ -1,0 +1,64 @@
+{
+    "stop_ack_ms":  395223,
+    "session":  3252297372,
+    "board_replies":  [
+                          {
+                              "pc_ms":  394002,
+                              "sequence":  6,
+                              "payload":  "AS D0 A0 E0"
+                          },
+                          {
+                              "pc_ms":  394204,
+                              "sequence":  7,
+                              "payload":  "AS D0 A1 E0"
+                          },
+                          {
+                              "pc_ms":  394405,
+                              "sequence":  8,
+                              "payload":  "AF D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  394610,
+                              "sequence":  9,
+                              "payload":  "AF D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  394812,
+                              "sequence":  10,
+                              "payload":  "AF D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  395017,
+                              "sequence":  11,
+                              "payload":  "AS D0 A1 E0"
+                          },
+                          {
+                              "pc_ms":  395097,
+                              "sequence":  11,
+                              "payload":  "AS D0 A0 E9"
+                          },
+                          {
+                              "pc_ms":  395223,
+                              "sequence":  11,
+                              "payload":  "AS D0 A0 E0"
+                          }
+                      ],
+    "stop_sequence":  11,
+    "requested_window_ms":  1000,
+    "trial_id":  "56e003d1f75042f19a6be872290995e2",
+    "schema":  1,
+    "stop_write_ms":  395049,
+    "first_drive_write_ms":  394049,
+    "first_drive_sequence":  7,
+    "mode":  "automatic",
+    "last_write_sequence":  11,
+    "created_utc":  "2026-12-07T08:20:27.0593327Z",
+    "command":  "AUTO START",
+    "drive_ack_ms":  394204,
+    "timing_note":  "PC write/receive times, not physical motor-on time. No speed is inferred.",
+    "key_ms":  393845,
+    "stop_reason":  "duration_elapsed",
+    "result":  "timed_stop_confirmed",
+    "stop_requested_ms":  395049,
+    "finished_ms":  395223
+}

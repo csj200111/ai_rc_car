@@ -1,0 +1,66 @@
+--- Cpu0_Main.c.before
++++ Cpu0_Main.c
+@@ -39,9 +39,9 @@
+ 
+ IfxCpu_syncEvent cpuSyncEvent = 0;
+ 
+-/* CPU0-only diagnostics for the USB-controlled D1 A/B/AB and D2 RL/RR bench test.
++/* CPU0-only diagnostics for the USB-controlled D1 A/B/AB and D2 RL/RR/RB bench test.
+  * state: 0 = starting, 1 = running, 2 = invalid STM clock, 3 = PWM init error, 4 = UART init error.
+- * P02.4/P02.5 drive D1 separately or together; P02.6/P02.7 drive D2 individually.
++ * P02.4/P02.5 drive D1; P02.6/P02.7 drive D2. Each pair can run together.
+  * P33.0..P33.7 select one fixed electrical direction per motor.
+  * Wheels must be raised. CAN/sensor supervision is not implemented. */
+ volatile uint32 tc275_test_state = 0;
+@@ -54,7 +54,7 @@
+  * direction bits 0..7 = FL IN1/IN2, FR IN3/IN4, RL IN1/IN2, RR IN3/IN4.
+  * fault_latched combines EN bits 0..3 and direction bits 4..11.
+  * Only active EN bits are excluded from faults during PWM.
+- * Expected direction: A=0x01, B=0x04, AB=0x05, RL=0x10, RR=0x40; idle=0. */
++ * Expected direction: A=0x01, B=0x04, AB=0x05, RL=0x10, RR=0x40, RB=0x50; idle=0. */
+ volatile uint32 motor_gpio_ready = 0;
+ volatile uint32 motor_en_high_mask = 0;
+ volatile uint32 motor_dir_high_mask = 0;
+@@ -65,7 +65,7 @@
+  * error: 0 = OK, 1 = invalid request, 2 = clock/range error,
+  *        3 = GPIO fault or CPU synchronization timeout. */
+ volatile uint32 pwm_test_request_percent = 0;
+-volatile uint32 pwm_test_request_motor = 0; /* WP_MOTOR_A/B/AB/RL/RR */
++volatile uint32 pwm_test_request_motor = 0; /* WP_MOTOR_A/B/AB/RL/RR/RB */
+ volatile uint32 pwm_test_applied_motor = 0; /* meaningful when duty > 0 */
+ volatile uint32 pwm_test_applied_percent = 0;
+ volatile uint32 pwm_test_ready = 0;
+@@ -221,6 +221,7 @@
+     if (selection == WP_MOTOR_AB) return 3U;
+     if (selection == WP_MOTOR_RL) return 4U;
+     if (selection == WP_MOTOR_RR) return 8U;
++    if (selection == WP_MOTOR_RB) return 12U;
+     return 0U;
+ }
+ 
+@@ -263,7 +264,7 @@
+     }
+     dutyTicks = (uint16)(((uint32)pwmTestPeriod * requested + 50U) / 100U);
+     /* Prepare every selected channel and direction while ALL EN pins are LOW.
+-     * Do not change direction after enabling the first motor in AB mode. */
++     * Do not change direction after enabling the first motor in a paired mode. */
+     for (i = 0; i < PWM_TEST_MOTOR_COUNT; ++i)
+     {
+         if ((selectedMask & (1UL << i)) == 0U) continue;
+@@ -274,7 +275,7 @@
+         IfxGtm_Tom_Tgc_setChannelForceUpdate(pwmTestTgc, pwmTestChannels[i], FALSE, FALSE);
+         IfxPort_setPinHigh(motorDirPins[2U * i].port, motorDirPins[2U * i].pinIndex);
+     }
+-    /* Both run concurrently in AB mode; phase-aligned edges are not required. */
++    /* Both run concurrently in AB/RB modes; phase-aligned edges are not required. */
+     for (i = 0; i < PWM_TEST_MOTOR_COUNT; ++i)
+     {
+         if ((selectedMask & (1UL << i)) == 0U) continue;
+@@ -402,6 +403,7 @@
+     wired_timeout_count = wiredProtocol.timeout_count;
+     if (!wiredReady || !wiredReplyPending) return;
+     length = snprintf(response, sizeof(response), "M%s D%u A%u E%u\n",
++                      wiredProtocol.motor == WP_MOTOR_RB ? "RB" :
+                       wiredProtocol.motor == WP_MOTOR_RL ? "RL" :
+                       wiredProtocol.motor == WP_MOTOR_RR ? "RR" :
+                       wiredProtocol.motor == WP_MOTOR_AB ? "AB" :

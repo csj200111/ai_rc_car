@@ -1,0 +1,3 @@
+cctc -f .TC275_test.elf.opt
+elfsize  "TC275_test.elf"
+TASKING VX-toolset for AURIX Development Studio (non-commercial): program builder v1.1r8 Build 22011964

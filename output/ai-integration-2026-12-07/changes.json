@@ -1,0 +1,139 @@
+[
+  {
+    "path": "README.md",
+    "added": 4,
+    "removed": 0,
+    "sha256": "4c2a2e23f881edc5531a24492b4fa24c9954393edf08a293eb6c4f687a000646"
+  },
+  {
+    "path": "docs/project-plan.md",
+    "added": 4,
+    "removed": 0,
+    "sha256": "a266115cba1b890e8067df528b50632da385d5c33d861d1fccc36b5f323daf61"
+  },
+  {
+    "path": "tc275/AutoDriveTc275.h",
+    "added": 22,
+    "removed": 0,
+    "sha256": "877a54c5efd656573e5604ffed85853cb0c65f23ffba4b9b9e0ff314b861ce76"
+  },
+  {
+    "path": "tc275/makefile.defs",
+    "added": 3,
+    "removed": 0,
+    "sha256": "c947e2878a5e1c30272b330796c264388e7abbc2331f76b256fd192b9194f028"
+  },
+  {
+    "path": "tests/common-drive/run.py",
+    "added": 2,
+    "removed": 2,
+    "sha256": "72b84262e155a4b01555f87a66b52e27e40f74f7971143f4e0aae09bbd98784e"
+  },
+  {
+    "path": "simulation/webots/check_simulation.py",
+    "added": 3,
+    "removed": 3,
+    "sha256": "f90dad2fefce57809266594498f65969de9975bed43ee523f8937ed2042ba41f"
+  },
+  {
+    "path": "simulation/webots/continued_training.py",
+    "added": 6,
+    "removed": 2,
+    "sha256": "590aba2e1bff5b02de0a908f0a34573daf87b39f75be2ac7b5b5517edfc4a34f"
+  },
+  {
+    "path": "simulation/webots/gym_environment.py",
+    "added": 6,
+    "removed": 1,
+    "sha256": "3d7520cd3084aeba2cdb67ccf695ba4d775516b204afaa162a14ea1aa11307c5"
+  },
+  {
+    "path": "simulation/webots/learning_environment.py",
+    "added": 7,
+    "removed": 0,
+    "sha256": "118566a265d93196908ae479b50149e0cf104ef579924da824c6a9520a4e4f08"
+  },
+  {
+    "path": "simulation/webots/policy_evaluation.py",
+    "added": 12,
+    "removed": 1,
+    "sha256": "afb50ede0cbc17a6d1aaefb765c7f31d506f6ea53002752eb902286424d5cbef"
+  },
+  {
+    "path": "simulation/webots/policy_replay.py",
+    "added": 7,
+    "removed": 5,
+    "sha256": "435b01c4a84cf15c7deafe792aaae3e82772aed91c5c7f60695de43bab772e63"
+  },
+  {
+    "path": "simulation/webots/README.md",
+    "added": 4,
+    "removed": 0,
+    "sha256": "f03f4bfeac6f8754ba6532665dae4d58c6204bf80c47781dcac02fa36ef5abac"
+  },
+  {
+    "path": "simulation/webots/scenario_sets.py",
+    "added": 2,
+    "removed": 2,
+    "sha256": "4a1cfa9dba839fa8494822f3803d9dde9be332f3ea2ae0c7209f12f2a61fbc00"
+  },
+  {
+    "path": "simulation/webots/staggered_environment.py",
+    "added": 6,
+    "removed": 0,
+    "sha256": "11cf3e78a1f2782a56f52f43cf8c96d4ac2946108f676b25867da97163c95252"
+  },
+  {
+    "path": "simulation/webots/task_reward.py",
+    "added": 2,
+    "removed": 2,
+    "sha256": "e2f9facd0d2e14b193308eae6bf96821b6bc4e91faa6c0a2de54ff1ee7903cf7"
+  },
+  {
+    "path": "simulation/webots/view_policy.py",
+    "added": 2,
+    "removed": 1,
+    "sha256": "8f97d222e9e7a48d4eeaac1dc167f34e80320c002a6ff5d7ee81f0f88238045c"
+  },
+  {
+    "path": "simulation/webots/controllers/rc_car_train/rc_car_train.py",
+    "added": 6,
+    "removed": 4,
+    "sha256": "2598cc2aa13f804e3ecfd04b88ae56f56e2544cb04fae979122785ea5d26c914"
+  },
+  {
+    "path": "tc275/AiPolicy.h",
+    "sha256": "db2734d073e0cd5aa06c998c3c6552eba988e6693a2fc54771518baf6805143c",
+    "new": true
+  },
+  {
+    "path": "tc275/AiDriveTc275.h",
+    "sha256": "0953754165268dc2ae768633829a495e6774169f52b20bdd1709b6dc1721a613",
+    "new": true
+  },
+  {
+    "path": "tc275/AiPolicyWeights.h",
+    "sha256": "45aeb7d06083ee6ff12285cd3212ae000ee3c69db89af26a54826c38de76313d",
+    "new": true
+  },
+  {
+    "path": "simulation/webots/randomized_scenarios.json",
+    "sha256": "2a720c9d621ddfbab7df26777be9176ee07d9c97e6654571a22cd265b4c11963",
+    "new": true
+  },
+  {
+    "path": "simulation/webots/randomized_replay_model.json",
+    "sha256": "83ccfe9c0dcce55f1e5fab4c58dbc8767a23504d3fe7a54a84c81c5ac363f025",
+    "new": true
+  },
+  {
+    "path": "docs/ai-board-validation.md",
+    "sha256": "481dc007c50ab10c1c01f45fc5e92094c1f754e44a16d3abc839e4ab059452d2",
+    "new": true
+  },
+  {
+    "path": "simulation/webots/RANDOMIZED.md",
+    "sha256": "d50a357c02381a7622fd094b0e207cc9a9125942abd605f33862b9bc16e0d1fd",
+    "new": true
+  }
+]

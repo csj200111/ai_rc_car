@@ -1,0 +1,128 @@
+--- WiredProtocol.h.before
++++ WiredProtocol.h
+@@ -18,7 +18,9 @@
+ {
+     uint32_t timeout_ticks, partial_ticks, last_command, partial_start;
+     uint32_t valid_count, invalid_count, timeout_count, status_count, sensor_status_count, obstacle_status_count;
+-    uint32_t drive_status_count;
++    uint32_t drive_status_count, calibration_status_count;
++    DriveCalibration calibration;
++    unsigned int apply_calibration;
+     unsigned int action;
+     unsigned int duty, armed, reason, length, discard, bench_enabled;
+     unsigned int motor; /* A/B/AB = D1; RL/RR/RB = D2 (RB = both rear); ALL = four motors. */
+@@ -27,6 +29,7 @@
+ 
+ static void WP_Stop(WiredProtocol *p, unsigned int reason)
+ {
++    p->apply_calibration = 0U;
+     p->action = DRIVE_STOP;
+     p->duty = 0;
+     p->armed = 0;
+@@ -36,6 +39,7 @@
+ static void WP_Init(WiredProtocol *p, uint32_t timeout, uint32_t partial)
+ {
+     memset(p, 0, sizeof(*p));
++    Drive_CalibrationInit(&p->calibration);
+     p->timeout_ticks = timeout;
+     p->partial_ticks = partial;
+ }
+@@ -63,6 +67,39 @@
+         changed = 1;
+     }
+     return changed;
++}
++
++/* Strict decimal token, bounded before arithmetic. No signs or trailing bytes. */
++static int WP_CalNumber(const char **text, unsigned int *value)
++{
++    const char *s = *text;
++    unsigned int n = 0U, count = 0U;
++    while (*s >= '0' && *s <= '9') {
++        if (++count > 3U) return 0;
++        n = n * 10U + (unsigned int)(*s++ - '0');
++    }
++    if (!count || n > 100U) return 0;
++    *text = s; *value = n;
++    return 1;
++}
++
++static int WP_CalSet(WiredProtocol *p)
++{
++    const char *s;
++    unsigned int wheel, minimum, gain;
++    if (strlen(p->line) < 10U || p->line[6] != ' ') return 0;
++    if (!strncmp(p->line + 4, "FL", 2)) wheel = 0;
++    else if (!strncmp(p->line + 4, "FR", 2)) wheel = 1;
++    else if (!strncmp(p->line + 4, "RL", 2)) wheel = 2;
++    else if (!strncmp(p->line + 4, "RR", 2)) wheel = 3;
++    else return 0;
++    s = p->line + 7;
++    if (!WP_CalNumber(&s, &minimum) || *s++ != ' ' ||
++        !WP_CalNumber(&s, &gain) || *s != '\0' ||
++        !Drive_CalibrationValid(minimum, gain)) return 0;
++    p->calibration.minimum[wheel] = minimum;
++    p->calibration.gain[wheel] = gain;
++    return 1;
+ }
+ 
+ static int WP_Byte(WiredProtocol *p, unsigned char byte, uint32_t now)
+@@ -105,6 +142,27 @@
+             p->bench_enabled = !strcmp(p->line, "BENCH ON");
+             ++p->status_count;
+         }
++        else if (!strcmp(p->line, "CAL"))
++        {
++            ++p->calibration_status_count; /* Query never renews command lease. */
++        }
++        else if (!strncmp(p->line, "CAL ", 4))
++        {
++            /* Reject settings while armed/running; reject also stops and disarms.
++             * A separate STOP confirmation is required before the console writes. */
++            if (p->armed || p->duty) {
++                WP_Stop(p, WP_BAD_COMMAND);
++                ++p->invalid_count;
++            } else if (!strcmp(p->line, "CAL RESET")) {
++                Drive_CalibrationInit(&p->calibration);
++                WP_Stop(p, WP_OK); ++p->valid_count;
++            } else if (WP_CalSet(p)) {
++                WP_Stop(p, WP_OK); ++p->valid_count;
++            } else {
++                WP_Stop(p, WP_BAD_COMMAND); ++p->invalid_count;
++            }
++            ++p->calibration_status_count;
++        }
+         else if (!strcmp(p->line, "ARM"))
+         {
+             WP_Stop(p, WP_OK); /* ARM itself never produces PWM. */
+@@ -139,6 +197,7 @@
+             }
+             else
+             {
++                p->apply_calibration = 1U;
+                 p->motor = WP_MOTOR_ALL;
+                 p->action = p->line[6] == 'F' ? DRIVE_FORWARD :
+                             (p->line[6] == 'L' ? DRIVE_LEFT : DRIVE_RIGHT);
+@@ -148,9 +207,11 @@
+                 ++p->valid_count;
+             }
+         }
+-        else if (!strcmp(p->line, "PWM 25") || !strcmp(p->line, "PWM 50"))
+-        {
+-            duty = p->line[4] == '2' ? 25U : 50U;
++        else if (!strcmp(p->line, "PWM 25") || !strcmp(p->line, "PWM 30") ||
++                 !strcmp(p->line, "PWM 35") || !strcmp(p->line, "PWM 40") ||
++                 !strcmp(p->line, "PWM 45") || !strcmp(p->line, "PWM 50"))
++        {
++            duty = (unsigned int)(p->line[4] - '0') * 10U + (unsigned int)(p->line[5] - '0');
+             if (!p->armed)
+             {
+                 WP_Stop(p, WP_NOT_ARMED);
+@@ -158,6 +219,7 @@
+             }
+             else
+             {
++                p->apply_calibration = 0U; /* Raw bench PWM for minimum-output measurement. */
+                 p->action = DRIVE_FORWARD;
+                 p->duty = duty;
+                 p->last_command = now;

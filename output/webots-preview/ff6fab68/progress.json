@@ -1,0 +1,30 @@
+{
+  "phase": "training",
+  "steps": 183040,
+  "initial_steps": 164864,
+  "additional_steps": 32768,
+  "episodes": 327,
+  "successes": 159,
+  "blocked_requests": 0,
+  "reasons": {
+    "sensor": 45,
+    "near_obstacle": 61,
+    "time_limit": 16,
+    "goal": 159,
+    "collision": 2,
+    "boundary": 44
+  },
+  "requested_actions": {
+    "1": 12132,
+    "2": 5071,
+    "3": 973
+  },
+  "applied_actions": {
+    "1": 11853,
+    "2": 5044,
+    "3": 952,
+    "0": 327
+  },
+  "recent100_mean_return": -1.78385410303561,
+  "elapsed_s": 156.9
+}

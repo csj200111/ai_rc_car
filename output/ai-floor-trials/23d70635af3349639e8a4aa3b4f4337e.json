@@ -1,0 +1,59 @@
+{
+    "stop_ack_ms":  30788,
+    "session":  1530171225,
+    "board_replies":  [
+                          {
+                              "pc_ms":  29603,
+                              "sequence":  5,
+                              "payload":  "AS D0 A0 E0"
+                          },
+                          {
+                              "pc_ms":  29807,
+                              "sequence":  6,
+                              "payload":  "AS D0 A1 E0"
+                          },
+                          {
+                              "pc_ms":  30009,
+                              "sequence":  7,
+                              "payload":  "AF D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  30211,
+                              "sequence":  8,
+                              "payload":  "AR D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  30415,
+                              "sequence":  9,
+                              "payload":  "AR D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  30615,
+                              "sequence":  10,
+                              "payload":  "AR D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  30788,
+                              "sequence":  10,
+                              "payload":  "AS D0 A0 E0"
+                          }
+                      ],
+    "stop_sequence":  10,
+    "requested_window_ms":  1000,
+    "trial_id":  "23d70635af3349639e8a4aa3b4f4337e",
+    "schema":  1,
+    "stop_write_ms":  30663,
+    "first_drive_write_ms":  29650,
+    "first_drive_sequence":  6,
+    "mode":  "automatic",
+    "last_write_sequence":  10,
+    "created_utc":  "2026-12-07T08:14:22.6599887Z",
+    "command":  "AUTO START",
+    "drive_ack_ms":  29807,
+    "timing_note":  "PC write/receive times, not physical motor-on time. No speed is inferred.",
+    "key_ms":  29445,
+    "stop_reason":  "duration_elapsed",
+    "result":  "timed_stop_confirmed",
+    "stop_requested_ms":  30663,
+    "finished_ms":  30788
+}

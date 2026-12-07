@@ -1,0 +1,47 @@
+{
+    "stop_probe_attempts":  0,
+    "command":  "AUTO START",
+    "stop_reason":  "client_fault",
+    "result":  "aborted_stop_confirmed",
+    "created_utc":  "2026-12-07T09:31:08.1088905Z",
+    "trial_id":  "a7cd022712b54a2eb215033dc50205f8",
+    "first_drive_write_ms":  2717,
+    "stop_probe_sequence":  7,
+    "drive_ack_ms":  null,
+    "stop_ack_method":  "raw_stop",
+    "mode":  "automatic",
+    "continuous":  true,
+    "requested_window_ms":  null,
+    "first_drive_sequence":  6,
+    "session":  1197663379,
+    "stop_sequence":  6,
+    "key_ms":  2487,
+    "stop_requested_ms":  2878,
+    "board_replies":  [
+                          {
+                              "pc_ms":  2654,
+                              "sequence":  5,
+                              "payload":  "AS D0 A0 E0"
+                          },
+                          {
+                              "pc_ms":  2874,
+                              "sequence":  6,
+                              "payload":  "AS D0 A0 E9"
+                          },
+                          {
+                              "pc_ms":  3013,
+                              "sequence":  6,
+                              "payload":  "AS D0 A0 E0"
+                          }
+                      ],
+    "last_write_sequence":  6,
+    "finished_ms":  3013,
+    "stop_probe_write_ms":  null,
+    "stop_ack_ms":  3013,
+    "stop_fault_detail":  "Board stopped/rejected: E9",
+    "timing_note":  "PC write/receive times, not physical motor-on time. No speed is inferred.",
+    "stop_write_ms":  2885,
+    "schema":  1,
+    "stop_probe_queued":  false,
+    "board_replies_dropped":  0
+}

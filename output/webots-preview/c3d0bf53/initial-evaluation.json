@@ -1,0 +1,299 @@
+{
+  "successes": 4,
+  "episodes": [
+    {
+      "case_id": 0,
+      "reason": "near_obstacle",
+      "steps": 144,
+      "success": false,
+      "return": -4.5849550849999865,
+      "final_x_m": -1.1014690941516458,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": {
+        "time_ms": 32160,
+        "requested_action": 3,
+        "previous_applied": 0,
+        "reason": "near_obstacle",
+        "channels": [
+          [
+            1177,
+            1177,
+            1,
+            2,
+            0,
+            0,
+            294
+          ],
+          [
+            1190,
+            1178,
+            1,
+            1,
+            0,
+            0,
+            294
+          ],
+          [
+            291,
+            290,
+            1,
+            2,
+            0,
+            0,
+            294
+          ]
+        ],
+        "sensor_distance_m": [
+          1.1767289743714409,
+          0.10502942302195602,
+          1.2283291753473016
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          -1.1014690941516458,
+          -2.4342643288869126,
+          0.03240106199232629
+        ]
+      }
+    },
+    {
+      "case_id": 1,
+      "reason": "goal",
+      "steps": 83,
+      "success": true,
+      "return": -11.195199697000003,
+      "final_x_m": 4.83969471137657,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 2,
+      "reason": "near_obstacle",
+      "steps": 18,
+      "success": false,
+      "return": -6.914968257,
+      "final_x_m": 1.06206846261095,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": {
+        "time_ms": 3824,
+        "requested_action": 3,
+        "previous_applied": 3,
+        "reason": "near_obstacle",
+        "channels": [
+          [
+            1188,
+            1180,
+            1,
+            2,
+            0,
+            0,
+            41
+          ],
+          [
+            1020,
+            1016,
+            1,
+            1,
+            0,
+            0,
+            41
+          ],
+          [
+            267,
+            267,
+            1,
+            2,
+            0,
+            0,
+            41
+          ]
+        ],
+        "sensor_distance_m": [
+          1.1806566792384434,
+          0.14422497039564336,
+          1.2320792345717062
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          1.06206846261095,
+          -0.20243275182090295,
+          0.032397462506108574
+        ]
+      }
+    },
+    {
+      "case_id": 3,
+      "reason": "goal",
+      "steps": 83,
+      "success": true,
+      "return": -13.206013582,
+      "final_x_m": 4.824423795841877,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 4,
+      "reason": "boundary",
+      "steps": 169,
+      "success": false,
+      "return": 9.450334132999998,
+      "final_x_m": -5.200951124065517,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": {
+        "time_ms": 37856,
+        "requested_action": 1,
+        "previous_applied": 1,
+        "reason": "boundary",
+        "channels": [
+          [
+            2000,
+            2003,
+            1,
+            2,
+            0,
+            0,
+            344
+          ],
+          [
+            252,
+            249,
+            1,
+            2,
+            0,
+            0,
+            344
+          ],
+          [
+            254,
+            253,
+            1,
+            2,
+            0,
+            0,
+            344
+          ]
+        ],
+        "sensor_distance_m": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          -5.200951124065517,
+          -1.9437939129997839,
+          0.03240447244782468
+        ]
+      }
+    },
+    {
+      "case_id": 5,
+      "reason": "near_obstacle",
+      "steps": 29,
+      "success": false,
+      "return": -9.098887422,
+      "final_x_m": 2.3542518523375118,
+      "coverage": [
+        "assumed_outside_range",
+        "interpolated"
+      ],
+      "stop": {
+        "time_ms": 6400,
+        "requested_action": 1,
+        "previous_applied": 1,
+        "reason": "near_obstacle",
+        "channels": [
+          [
+            105,
+            151,
+            1,
+            1,
+            0,
+            0,
+            64
+          ],
+          [
+            1036,
+            854,
+            1,
+            1,
+            0,
+            0,
+            64
+          ],
+          [
+            1135,
+            910,
+            1,
+            1,
+            0,
+            0,
+            64
+          ]
+        ],
+        "sensor_distance_m": [
+          0.11297335638392748,
+          0.14640735662654547,
+          0.15030397390575093
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          2.3542518523375118,
+          -0.6154719950208246,
+          0.032400330400000045
+        ]
+      }
+    },
+    {
+      "case_id": 6,
+      "reason": "goal",
+      "steps": 18,
+      "success": true,
+      "return": 8.302328590999997,
+      "final_x_m": 1.601087298770262,
+      "coverage": [
+        "assumed_outside_range"
+      ],
+      "stop": null
+    },
+    {
+      "case_id": 7,
+      "reason": "goal",
+      "steps": 14,
+      "success": true,
+      "return": 8.943754597,
+      "final_x_m": 1.2201147151822722,
+      "coverage": [
+        "assumed_outside_range"
+      ],
+      "stop": null
+    }
+  ]
+}

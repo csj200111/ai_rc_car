@@ -1,0 +1,9 @@
+{
+  "status": "interrupted_without_final_result",
+  "last_reported_steps": 82176,
+  "resumed_checkpoint": "checkpoint-74752.zip",
+  "resumed_checkpoint_steps": 74752,
+  "continuation_run": "../bf1a5e3f",
+  "planned_additional_steps_from_checkpoint": 24576,
+  "note": "No final result/model and no remaining training process were found. Cause of termination was not established. Progress after the checkpoint was not counted as recovered model training."
+}

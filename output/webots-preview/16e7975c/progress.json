@@ -1,0 +1,26 @@
+{
+  "phase": "complete",
+  "steps": 33792,
+  "initial_steps": 1024,
+  "additional_steps": 32768,
+  "episodes": 4059,
+  "successes": 0,
+  "reasons": {
+    "blocked": 4050,
+    "turn_limit": 9
+  },
+  "requested_actions": {
+    "1": 29776,
+    "2": 830,
+    "0": 833,
+    "3": 1329
+  },
+  "applied_actions": {
+    "0": 12379,
+    "1": 20189,
+    "3": 139,
+    "2": 61
+  },
+  "recent100_mean_return": -0.046926077054813504,
+  "elapsed_s": 165.9
+}

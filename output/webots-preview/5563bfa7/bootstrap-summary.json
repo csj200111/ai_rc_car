@@ -1,0 +1,25 @@
+{
+  "method": "successful_train_layout_action_search_v1",
+  "selected_paths": 17,
+  "search_reasons": {
+    "blocked": 136,
+    "goal": 67,
+    "boundary": 38,
+    "turn_limit": 48,
+    "sensor": 2
+  },
+  "train_samples": 1717,
+  "heldout_samples": 584,
+  "epochs": 800,
+  "action_counts": [
+    0.0,
+    1517.0,
+    96.0,
+    104.0
+  ],
+  "train_accuracy_before": 0.9574840068817139,
+  "train_accuracy_after": 0.9592311978340149,
+  "heldout_accuracy": 0.9589040875434875,
+  "critic_unchanged": true,
+  "ppo_optimizer_moments_reset": true
+}

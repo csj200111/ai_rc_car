@@ -1,0 +1,435 @@
+{
+  "samples": 6540,
+  "action_counts": [
+    0.0,
+    3789.0,
+    1467.0,
+    1284.0
+  ],
+  "complete_demos": 60,
+  "total_demos": 60,
+  "records": [
+    {
+      "case_id": 0,
+      "seed": 180000,
+      "reason": "goal",
+      "complete": true,
+      "steps": 114
+    },
+    {
+      "case_id": 0,
+      "seed": 180001,
+      "reason": "goal",
+      "complete": true,
+      "steps": 114
+    },
+    {
+      "case_id": 0,
+      "seed": 180002,
+      "reason": "goal",
+      "complete": true,
+      "steps": 114
+    },
+    {
+      "case_id": 1,
+      "seed": 180010,
+      "reason": "goal",
+      "complete": true,
+      "steps": 135
+    },
+    {
+      "case_id": 1,
+      "seed": 180011,
+      "reason": "goal",
+      "complete": true,
+      "steps": 135
+    },
+    {
+      "case_id": 1,
+      "seed": 180012,
+      "reason": "goal",
+      "complete": true,
+      "steps": 135
+    },
+    {
+      "case_id": 2,
+      "seed": 180020,
+      "reason": "goal",
+      "complete": true,
+      "steps": 130
+    },
+    {
+      "case_id": 2,
+      "seed": 180021,
+      "reason": "goal",
+      "complete": true,
+      "steps": 130
+    },
+    {
+      "case_id": 2,
+      "seed": 180022,
+      "reason": "goal",
+      "complete": true,
+      "steps": 130
+    },
+    {
+      "case_id": 3,
+      "seed": 180030,
+      "reason": "goal",
+      "complete": true,
+      "steps": 125
+    },
+    {
+      "case_id": 3,
+      "seed": 180031,
+      "reason": "goal",
+      "complete": true,
+      "steps": 125
+    },
+    {
+      "case_id": 3,
+      "seed": 180032,
+      "reason": "goal",
+      "complete": true,
+      "steps": 125
+    },
+    {
+      "case_id": 4,
+      "seed": 180040,
+      "reason": "goal",
+      "complete": true,
+      "steps": 115
+    },
+    {
+      "case_id": 4,
+      "seed": 180041,
+      "reason": "goal",
+      "complete": true,
+      "steps": 115
+    },
+    {
+      "case_id": 4,
+      "seed": 180042,
+      "reason": "goal",
+      "complete": true,
+      "steps": 115
+    },
+    {
+      "case_id": 5,
+      "seed": 180050,
+      "reason": "goal",
+      "complete": true,
+      "steps": 149
+    },
+    {
+      "case_id": 5,
+      "seed": 180051,
+      "reason": "goal",
+      "complete": true,
+      "steps": 149
+    },
+    {
+      "case_id": 5,
+      "seed": 180052,
+      "reason": "goal",
+      "complete": true,
+      "steps": 149
+    },
+    {
+      "case_id": 6,
+      "seed": 180060,
+      "reason": "goal",
+      "complete": true,
+      "steps": 124
+    },
+    {
+      "case_id": 6,
+      "seed": 180061,
+      "reason": "goal",
+      "complete": true,
+      "steps": 124
+    },
+    {
+      "case_id": 6,
+      "seed": 180062,
+      "reason": "goal",
+      "complete": true,
+      "steps": 124
+    },
+    {
+      "case_id": 7,
+      "seed": 180070,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 7,
+      "seed": 180071,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 7,
+      "seed": 180072,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 8,
+      "seed": 180080,
+      "reason": "goal",
+      "complete": true,
+      "steps": 116
+    },
+    {
+      "case_id": 8,
+      "seed": 180081,
+      "reason": "goal",
+      "complete": true,
+      "steps": 116
+    },
+    {
+      "case_id": 8,
+      "seed": 180082,
+      "reason": "goal",
+      "complete": true,
+      "steps": 116
+    },
+    {
+      "case_id": 9,
+      "seed": 180090,
+      "reason": "goal",
+      "complete": true,
+      "steps": 132
+    },
+    {
+      "case_id": 9,
+      "seed": 180091,
+      "reason": "goal",
+      "complete": true,
+      "steps": 132
+    },
+    {
+      "case_id": 9,
+      "seed": 180092,
+      "reason": "goal",
+      "complete": true,
+      "steps": 132
+    },
+    {
+      "case_id": 10,
+      "seed": 180100,
+      "reason": "goal",
+      "complete": true,
+      "steps": 162
+    },
+    {
+      "case_id": 10,
+      "seed": 180101,
+      "reason": "goal",
+      "complete": true,
+      "steps": 162
+    },
+    {
+      "case_id": 10,
+      "seed": 180102,
+      "reason": "goal",
+      "complete": true,
+      "steps": 162
+    },
+    {
+      "case_id": 11,
+      "seed": 180110,
+      "reason": "goal",
+      "complete": true,
+      "steps": 116
+    },
+    {
+      "case_id": 11,
+      "seed": 180111,
+      "reason": "goal",
+      "complete": true,
+      "steps": 116
+    },
+    {
+      "case_id": 11,
+      "seed": 180112,
+      "reason": "goal",
+      "complete": true,
+      "steps": 116
+    },
+    {
+      "case_id": 12,
+      "seed": 180120,
+      "reason": "goal",
+      "complete": true,
+      "steps": 120
+    },
+    {
+      "case_id": 12,
+      "seed": 180121,
+      "reason": "goal",
+      "complete": true,
+      "steps": 120
+    },
+    {
+      "case_id": 12,
+      "seed": 180122,
+      "reason": "goal",
+      "complete": true,
+      "steps": 120
+    },
+    {
+      "case_id": 13,
+      "seed": 180130,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 13,
+      "seed": 180131,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 13,
+      "seed": 180132,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 14,
+      "seed": 180140,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 14,
+      "seed": 180141,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 14,
+      "seed": 180142,
+      "reason": "goal",
+      "complete": true,
+      "steps": 142
+    },
+    {
+      "case_id": 15,
+      "seed": 180150,
+      "reason": "goal",
+      "complete": true,
+      "steps": 150
+    },
+    {
+      "case_id": 15,
+      "seed": 180151,
+      "reason": "goal",
+      "complete": true,
+      "steps": 150
+    },
+    {
+      "case_id": 15,
+      "seed": 180152,
+      "reason": "goal",
+      "complete": true,
+      "steps": 150
+    },
+    {
+      "case_id": 16,
+      "seed": 180160,
+      "reason": "goal",
+      "complete": true,
+      "steps": 19
+    },
+    {
+      "case_id": 16,
+      "seed": 180161,
+      "reason": "goal",
+      "complete": true,
+      "steps": 19
+    },
+    {
+      "case_id": 16,
+      "seed": 180162,
+      "reason": "goal",
+      "complete": true,
+      "steps": 19
+    },
+    {
+      "case_id": 17,
+      "seed": 180170,
+      "reason": "goal",
+      "complete": true,
+      "steps": 15
+    },
+    {
+      "case_id": 17,
+      "seed": 180171,
+      "reason": "goal",
+      "complete": true,
+      "steps": 15
+    },
+    {
+      "case_id": 17,
+      "seed": 180172,
+      "reason": "goal",
+      "complete": true,
+      "steps": 15
+    },
+    {
+      "case_id": 18,
+      "seed": 180180,
+      "reason": "goal",
+      "complete": true,
+      "steps": 20
+    },
+    {
+      "case_id": 18,
+      "seed": 180181,
+      "reason": "goal",
+      "complete": true,
+      "steps": 20
+    },
+    {
+      "case_id": 18,
+      "seed": 180182,
+      "reason": "goal",
+      "complete": true,
+      "steps": 20
+    },
+    {
+      "case_id": 19,
+      "seed": 180190,
+      "reason": "goal",
+      "complete": true,
+      "steps": 12
+    },
+    {
+      "case_id": 19,
+      "seed": 180191,
+      "reason": "goal",
+      "complete": true,
+      "steps": 12
+    },
+    {
+      "case_id": 19,
+      "seed": 180192,
+      "reason": "goal",
+      "complete": true,
+      "steps": 12
+    }
+  ],
+  "critic_unchanged": true,
+  "method": "train_only_29cm_centre_clearance_completed_trajectories"
+}

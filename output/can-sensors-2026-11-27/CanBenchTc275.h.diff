@@ -1,0 +1,28 @@
+--- CanBenchTc275.h.before
++++ CanBenchTc275.h
+@@ -22,6 +22,8 @@
+ static unsigned int canBenchReportedReason = 99U;
+ static unsigned int canBenchReportedLink = 99U;
+ static uint32 canBenchReportedRequest;
++
++#include "SensorCanTc275.h"
+ 
+ static void CanBench_Init(void)
+ {
+@@ -61,6 +63,7 @@
+     objectConfig.frame = IfxMultican_Frame_transmit;
+     objectConfig.control.singleTransmitTrial = TRUE;
+     if (IfxMultican_Can_MsgObj_init(&canBenchTx, &objectConfig) != IfxMultican_Status_ok) return;
++    if (!SensorCan_InitRx()) return;
+     can_bench_ready = 1;
+     CB_Fault(&canBenchWatch, CB_WAITING);
+     IfxPort_setPinLow(&MODULE_P20, 6);
+@@ -126,7 +129,7 @@
+ 
+ static void CanBench_EnforceStop(void)
+ {
+-    /* B2 has no valid sensor data. A healthy diagnostic link still cannot ARM.
++    /* B3 observes measurements only. Sensor-based drive authorization is not implemented.
+      * Run this AFTER processing UART and BEFORE applying any motor request. */
+     if (wiredProtocol.armed || wiredProtocol.duty)
+     {

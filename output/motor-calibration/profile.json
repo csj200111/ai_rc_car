@@ -1,0 +1,22 @@
+{
+    "SchemaVersion":  1,
+    "SavedAtUtc":  "2026-11-30T16:12:47.2529215Z",
+    "Wheels":  {
+                   "FL":  {
+                              "Gain":  100,
+                              "Minimum":  40
+                          },
+                   "FR":  {
+                              "Gain":  100,
+                              "Minimum":  40
+                          },
+                   "RL":  {
+                              "Gain":  100,
+                              "Minimum":  40
+                          },
+                   "RR":  {
+                              "Gain":  100,
+                              "Minimum":  45
+                          }
+               }
+}

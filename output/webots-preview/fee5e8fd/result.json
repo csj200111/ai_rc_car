@@ -1,0 +1,1119 @@
+{
+  "passed": true,
+  "checks": {
+    "observation_19_finite": true,
+    "initial_stop": true,
+    "forward": true,
+    "seeded_replay": true,
+    "invalid_sensor": true,
+    "invalid_sensor_latches": true,
+    "stale_sensor": true,
+    "stale_sensor_latches": true,
+    "link_down": true,
+    "link_down_latches": true,
+    "hard_near": true,
+    "hard_near_latches": true,
+    "strict_unmeasured_range": true,
+    "turn_limit": true,
+    "time_limit": true,
+    "invalid_action": true,
+    "b7_reference_exercised": true
+  },
+  "baseline_end_reason": "sensor",
+  "baseline_steps": 23,
+  "baseline_ir_coverage": [
+    "assumed_outside_range",
+    "interpolated"
+  ],
+  "baseline_stop": {
+    "time_ms": 14048,
+    "requested_action": 0,
+    "previous_applied": 0,
+    "reason": "sensor",
+    "channels": [
+      [
+        1175,
+        1179,
+        1,
+        2,
+        0,
+        0,
+        29
+      ],
+      [
+        948,
+        925,
+        1,
+        0,
+        2,
+        0,
+        29
+      ],
+      [
+        282,
+        282,
+        1,
+        2,
+        0,
+        0,
+        29
+      ]
+    ],
+    "sensor_distance_m": [
+      1.175439834378682,
+      0.16551215158650606,
+      1.2271122191898693
+    ],
+    "ir_coverage": [
+      "assumed_outside_range",
+      "assumed_outside_range"
+    ],
+    "position_m": [
+      0.4430311049764884,
+      -0.1437986809918082,
+      0.03240508678062414
+    ]
+  },
+  "history": [
+    {
+      "channels": [
+        [
+          596,
+          596,
+          1,
+          2,
+          0,
+          0,
+          7
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          7
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          7
+        ]
+      ],
+      "applied_action": 0,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          596,
+          596,
+          1,
+          2,
+          0,
+          0,
+          8
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          8
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          8
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          574,
+          596,
+          1,
+          2,
+          0,
+          0,
+          9
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          9
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          9
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          527,
+          574,
+          1,
+          2,
+          0,
+          0,
+          10
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          10
+        ],
+        [
+          286,
+          282,
+          1,
+          2,
+          0,
+          0,
+          10
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          480,
+          527,
+          1,
+          2,
+          0,
+          0,
+          11
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          11
+        ],
+        [
+          286,
+          286,
+          1,
+          2,
+          0,
+          0,
+          11
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          433,
+          480,
+          1,
+          2,
+          0,
+          0,
+          12
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          12
+        ],
+        [
+          287,
+          286,
+          1,
+          2,
+          0,
+          0,
+          12
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          386,
+          433,
+          1,
+          2,
+          0,
+          0,
+          13
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          13
+        ],
+        [
+          394,
+          287,
+          1,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "applied_action": 0,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          374,
+          386,
+          1,
+          2,
+          0,
+          0,
+          14
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          14
+        ],
+        [
+          399,
+          394,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          373,
+          374,
+          1,
+          2,
+          0,
+          0,
+          15
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          15
+        ],
+        [
+          398,
+          398,
+          1,
+          2,
+          0,
+          0,
+          15
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          369,
+          373,
+          1,
+          2,
+          0,
+          0,
+          16
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          16
+        ],
+        [
+          397,
+          398,
+          1,
+          2,
+          0,
+          0,
+          16
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          363,
+          369,
+          1,
+          2,
+          0,
+          0,
+          17
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          17
+        ],
+        [
+          288,
+          397,
+          1,
+          2,
+          0,
+          0,
+          17
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          359,
+          363,
+          1,
+          2,
+          0,
+          0,
+          18
+        ],
+        [
+          289,
+          282,
+          1,
+          2,
+          0,
+          0,
+          18
+        ],
+        [
+          282,
+          288,
+          1,
+          2,
+          0,
+          0,
+          18
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          357,
+          359,
+          1,
+          2,
+          0,
+          0,
+          19
+        ],
+        [
+          368,
+          289,
+          1,
+          2,
+          0,
+          0,
+          19
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          19
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          361,
+          359,
+          1,
+          2,
+          0,
+          0,
+          20
+        ],
+        [
+          584,
+          368,
+          1,
+          2,
+          0,
+          0,
+          20
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          20
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "interpolated",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          495,
+          361,
+          1,
+          2,
+          0,
+          0,
+          21
+        ],
+        [
+          605,
+          584,
+          1,
+          2,
+          0,
+          0,
+          21
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          21
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "interpolated",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          1043,
+          495,
+          1,
+          2,
+          0,
+          0,
+          22
+        ],
+        [
+          739,
+          605,
+          1,
+          2,
+          0,
+          0,
+          22
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          22
+        ]
+      ],
+      "applied_action": 3,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "interpolated",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          1180,
+          1043,
+          1,
+          2,
+          0,
+          0,
+          23
+        ],
+        [
+          641,
+          641,
+          1,
+          2,
+          0,
+          0,
+          23
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          23
+        ]
+      ],
+      "applied_action": 0,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "interpolated",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          1179,
+          1179,
+          1,
+          2,
+          0,
+          0,
+          24
+        ],
+        [
+          629,
+          641,
+          1,
+          2,
+          0,
+          0,
+          24
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          24
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "interpolated",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          1170,
+          1179,
+          1,
+          2,
+          0,
+          0,
+          25
+        ],
+        [
+          691,
+          641,
+          1,
+          2,
+          0,
+          0,
+          25
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          25
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "interpolated",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          1178,
+          1178,
+          1,
+          2,
+          0,
+          0,
+          26
+        ],
+        [
+          723,
+          691,
+          1,
+          2,
+          0,
+          0,
+          26
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          26
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "interpolated",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          1179,
+          1178,
+          1,
+          2,
+          0,
+          0,
+          27
+        ],
+        [
+          786,
+          723,
+          1,
+          2,
+          0,
+          0,
+          27
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          27
+        ]
+      ],
+      "applied_action": 1,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "interpolated",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          1180,
+          1179,
+          1,
+          2,
+          0,
+          0,
+          28
+        ],
+        [
+          925,
+          786,
+          1,
+          1,
+          0,
+          0,
+          28
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          28
+        ]
+      ],
+      "applied_action": 0,
+      "reason": null,
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": null
+    },
+    {
+      "channels": [
+        [
+          1175,
+          1179,
+          1,
+          2,
+          0,
+          0,
+          29
+        ],
+        [
+          948,
+          925,
+          1,
+          0,
+          2,
+          0,
+          29
+        ],
+        [
+          282,
+          282,
+          1,
+          2,
+          0,
+          0,
+          29
+        ]
+      ],
+      "applied_action": 0,
+      "reason": "sensor",
+      "preview_only": true,
+      "obstacle_xy": [
+        0.8133414676916069,
+        -0.08379619825811954
+      ],
+      "ir_response_coverage": [
+        "assumed_outside_range",
+        "assumed_outside_range"
+      ],
+      "stop_diagnostic": {
+        "time_ms": 14048,
+        "requested_action": 0,
+        "previous_applied": 0,
+        "reason": "sensor",
+        "channels": [
+          [
+            1175,
+            1179,
+            1,
+            2,
+            0,
+            0,
+            29
+          ],
+          [
+            948,
+            925,
+            1,
+            0,
+            2,
+            0,
+            29
+          ],
+          [
+            282,
+            282,
+            1,
+            2,
+            0,
+            0,
+            29
+          ]
+        ],
+        "sensor_distance_m": [
+          1.175439834378682,
+          0.16551215158650606,
+          1.2271122191898693
+        ],
+        "ir_coverage": [
+          "assumed_outside_range",
+          "assumed_outside_range"
+        ],
+        "position_m": [
+          0.4430311049764884,
+          -0.1437986809918082,
+          0.03240508678062414
+        ]
+      }
+    }
+  ],
+  "preview_only": true,
+  "trained_ai": false,
+  "firmware_library": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-host\\991eac222b1fa030\\firmware.dll"
+}

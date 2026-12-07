@@ -1,0 +1,54 @@
+{
+    "stop_ack_ms":  null,
+    "session":  672418866,
+    "board_replies":  [
+                          {
+                              "pc_ms":  7382,
+                              "sequence":  5,
+                              "payload":  "AS D0 A0 E0"
+                          },
+                          {
+                              "pc_ms":  7601,
+                              "sequence":  6,
+                              "payload":  "AS D0 A1 E0"
+                          },
+                          {
+                              "pc_ms":  7804,
+                              "sequence":  7,
+                              "payload":  "AF D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  8008,
+                              "sequence":  8,
+                              "payload":  "AR D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  8213,
+                              "sequence":  9,
+                              "payload":  "AR D60 A1 E0"
+                          },
+                          {
+                              "pc_ms":  8416,
+                              "sequence":  10,
+                              "payload":  "AS D0 A1 E0"
+                          }
+                      ],
+    "stop_sequence":  10,
+    "requested_window_ms":  1000,
+    "trial_id":  "53dcad8e3aea41568628b2d1c1a172b8",
+    "schema":  1,
+    "stop_write_ms":  8453,
+    "first_drive_write_ms":  7446,
+    "first_drive_sequence":  6,
+    "mode":  "automatic",
+    "last_write_sequence":  10,
+    "created_utc":  "2026-12-07T08:14:00.4371296Z",
+    "command":  "AUTO START",
+    "drive_ack_ms":  7601,
+    "timing_note":  "PC write/receive times, not physical motor-on time. No speed is inferred.",
+    "key_ms":  7213,
+    "stop_reason":  "duration_elapsed",
+    "result":  "stop_unconfirmed",
+    "stop_requested_ms":  8447,
+    "finished_ms":  9951
+}

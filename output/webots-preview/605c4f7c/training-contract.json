@@ -1,0 +1,9 @@
+{
+  "action_interval_ms": 224,
+  "episode_steps": 80,
+  "episode_duration_ms": 17920,
+  "entropy_coef": 0.02,
+  "settle_ms": 150,
+  "turn_limit_ms": 1500,
+  "reward": "world_x_progress_v1"
+}

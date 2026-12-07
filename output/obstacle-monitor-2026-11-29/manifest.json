@@ -1,0 +1,27 @@
+[
+  {
+    "source": "Cpu0_Main.c",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\Cpu0_Main.c",
+    "backup": "Cpu0_Main.c.before"
+  },
+  {
+    "source": "WiredProtocol.h",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\WiredProtocol.h",
+    "backup": "WiredProtocol.h.before"
+  },
+  {
+    "source": "tc275-d1-console.ps1",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\tools\\tc275-d1-console.ps1",
+    "backup": "tc275-d1-console.ps1.before"
+  },
+  {
+    "source": "ObstacleMonitor.h",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\ObstacleMonitor.h",
+    "backup": null
+  },
+  {
+    "source": "ObstacleTc275.h",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\ObstacleTc275.h",
+    "backup": null
+  }
+]

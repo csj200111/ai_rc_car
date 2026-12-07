@@ -1,0 +1,772 @@
+{
+  "passed": true,
+  "checks": {
+    "weights_changed": true,
+    "finite_weights": true,
+    "save_load_equal": true,
+    "step_count": true,
+    "contract_saved": true
+  },
+  "training_contract": {
+    "scenario_set": "randomized",
+    "scenario_revision": 1,
+    "scenario_sha256": "2a720c9d621ddfbab7df26777be9176ee07d9c97e6654571a22cd265b4c11963",
+    "guard_profile": "proximity_v2",
+    "action_interval_ms": 224,
+    "episode_steps": 300,
+    "episode_duration_ms": 67200,
+    "entropy_coef": 0.005,
+    "settle_ms": 150,
+    "turn_limit_ms": 1500,
+    "turn_limit_enabled": false,
+    "reward": "clearance_v4",
+    "shaping_gamma": 0.99,
+    "goal_mode": "x_progress",
+    "goal_radius_margin_m": null
+  },
+  "initial_evaluation": {
+    "successes": 4,
+    "episodes": [
+      {
+        "case_id": 0,
+        "reason": "near_obstacle",
+        "steps": 144,
+        "success": false,
+        "return": -4.5849550849999865,
+        "final_x_m": -1.1014690941516458,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": {
+          "time_ms": 32160,
+          "requested_action": 3,
+          "previous_applied": 0,
+          "reason": "near_obstacle",
+          "channels": [
+            [
+              1177,
+              1177,
+              1,
+              2,
+              0,
+              0,
+              294
+            ],
+            [
+              1190,
+              1178,
+              1,
+              1,
+              0,
+              0,
+              294
+            ],
+            [
+              291,
+              290,
+              1,
+              2,
+              0,
+              0,
+              294
+            ]
+          ],
+          "sensor_distance_m": [
+            1.1767289743714409,
+            0.10502942302195602,
+            1.2283291753473016
+          ],
+          "ir_coverage": [
+            "assumed_outside_range",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            -1.1014690941516458,
+            -2.4342643288869126,
+            0.03240106199232629
+          ]
+        }
+      },
+      {
+        "case_id": 1,
+        "reason": "goal",
+        "steps": 83,
+        "success": true,
+        "return": -11.195199697000003,
+        "final_x_m": 4.83969471137657,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 2,
+        "reason": "near_obstacle",
+        "steps": 18,
+        "success": false,
+        "return": -6.914968257,
+        "final_x_m": 1.06206846261095,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": {
+          "time_ms": 3824,
+          "requested_action": 3,
+          "previous_applied": 3,
+          "reason": "near_obstacle",
+          "channels": [
+            [
+              1188,
+              1180,
+              1,
+              2,
+              0,
+              0,
+              41
+            ],
+            [
+              1020,
+              1016,
+              1,
+              1,
+              0,
+              0,
+              41
+            ],
+            [
+              267,
+              267,
+              1,
+              2,
+              0,
+              0,
+              41
+            ]
+          ],
+          "sensor_distance_m": [
+            1.1806566792384434,
+            0.14422497039564336,
+            1.2320792345717062
+          ],
+          "ir_coverage": [
+            "assumed_outside_range",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            1.06206846261095,
+            -0.20243275182090295,
+            0.032397462506108574
+          ]
+        }
+      },
+      {
+        "case_id": 3,
+        "reason": "goal",
+        "steps": 83,
+        "success": true,
+        "return": -13.206013582,
+        "final_x_m": 4.824423795841877,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 4,
+        "reason": "boundary",
+        "steps": 169,
+        "success": false,
+        "return": 9.450334132999998,
+        "final_x_m": -5.200951124065517,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": {
+          "time_ms": 37856,
+          "requested_action": 1,
+          "previous_applied": 1,
+          "reason": "boundary",
+          "channels": [
+            [
+              2000,
+              2003,
+              1,
+              2,
+              0,
+              0,
+              344
+            ],
+            [
+              252,
+              249,
+              1,
+              2,
+              0,
+              0,
+              344
+            ],
+            [
+              254,
+              253,
+              1,
+              2,
+              0,
+              0,
+              344
+            ]
+          ],
+          "sensor_distance_m": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "ir_coverage": [
+            "assumed_outside_range",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            -5.200951124065517,
+            -1.9437939129997839,
+            0.03240447244782468
+          ]
+        }
+      },
+      {
+        "case_id": 5,
+        "reason": "near_obstacle",
+        "steps": 29,
+        "success": false,
+        "return": -9.098887422,
+        "final_x_m": 2.3542518523375118,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": {
+          "time_ms": 6400,
+          "requested_action": 1,
+          "previous_applied": 1,
+          "reason": "near_obstacle",
+          "channels": [
+            [
+              105,
+              151,
+              1,
+              1,
+              0,
+              0,
+              64
+            ],
+            [
+              1036,
+              854,
+              1,
+              1,
+              0,
+              0,
+              64
+            ],
+            [
+              1135,
+              910,
+              1,
+              1,
+              0,
+              0,
+              64
+            ]
+          ],
+          "sensor_distance_m": [
+            0.11297335638392748,
+            0.14640735662654547,
+            0.15030397390575093
+          ],
+          "ir_coverage": [
+            "assumed_outside_range",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            2.3542518523375118,
+            -0.6154719950208246,
+            0.032400330400000045
+          ]
+        }
+      },
+      {
+        "case_id": 6,
+        "reason": "goal",
+        "steps": 18,
+        "success": true,
+        "return": 8.302328590999997,
+        "final_x_m": 1.601087298770262,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 7,
+        "reason": "goal",
+        "steps": 14,
+        "success": true,
+        "return": 8.943754597,
+        "final_x_m": 1.2201147151822722,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      }
+    ]
+  },
+  "bootstrap": null,
+  "bootstrap_evaluation": null,
+  "ppo_optimizer_moments_reset": false,
+  "initial_steps": 230400,
+  "additional_steps": 32768,
+  "training_steps": 263168,
+  "resume_model": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-preview\\8f1bc8a8\\ppo-continued.zip",
+  "resume_sha256": "9ca5f5275b33004f49abbbf645af1bce23a4c3ec9c86ab6d33daf5f2904d66a2",
+  "model": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-preview\\c3d0bf53\\ppo-continued.zip",
+  "device": "cpu",
+  "seed": 20261205,
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "numpy": "2.5.5"
+  },
+  "source_sha256": {
+    "simulation/webots/vehicle.json": "4eed75c9917cac9f0f9bb35a009f7f19f93148dddb1ed80211e99adecfa1f730",
+    "simulation/webots/environment_config.json": "b8bd27daf32ece9d49eb16e372588e389b3f8770614bc9ffa0bbafc0d5b02ec3",
+    "simulation/webots/ir_profile.json": "6a598ff864a024c4552e4aaedc0e8f4b6aea434e251bea6f67085fbcc8341f7f",
+    "simulation/webots/worlds/rc_car.wbt": "29a7ff3870417310069b47a07861d7091b04bf9b69340d46a622163b6cdb7c89",
+    "simulation/webots/worlds/rc_car_multi.wbt": "4850b196f78bbc30617bd633f6fbee3cce6c4df986e1b9279a47853640585855",
+    "simulation/webots/training_scenarios.json": "72d069cab49f5f963fc3631de0e2ca1849a313995e7d94f7bea94beccb85829a",
+    "simulation/webots/multi_scenarios.json": "175cf9bfcc6fbfa5cbb3abe0cd1d8a4dc56349cc4f37eb3bf1f87ba544d3c771",
+    "simulation/webots/multi_environment.py": "a51abb83b519a36fb647a0e4f6f0800f591e982fd26ce4b3454c76e41313b45a",
+    "simulation/webots/surround_scenarios.json": "0fe06349e5b2cd63431c75f1895c182d21485e6b4395625d250c5e4992f286fa",
+    "simulation/webots/surround_environment.py": "531b2327aee17c82044bb93a39c0f23e61501125b744c6f4a3bf39f52f3f74b2",
+    "simulation/webots/generate_surround.py": "a8c9c75525670e17c4ddae6b8c6fe5cce2894c6a5f6148ea675462b582bd8de3",
+    "simulation/webots/worlds/rc_car_surround.wbt": "707f748e921b317d1ec98c572d362d784a02ba676072fe460fbdb06020bc1e1f",
+    "simulation/webots/staggered_geometry.py": "376dc14ab4914e512d2bc258f8f71fb88475b8f8e7a59fd2986a922c24972fff",
+    "simulation/webots/staggered_environment.py": "11cf3e78a1f2782a56f52f43cf8c96d4ac2946108f676b25867da97163c95252",
+    "simulation/webots/staggered_scenarios.json": "3d11a75c12b36fd6251941ce529ce6bfb6d2121c1df0a77687b7e67b096f32b4",
+    "simulation/webots/generate_staggered.py": "1a129a3adc0da900ac8fb46edee80f7dbc0904473074babcb206fe4525bbdca7",
+    "simulation/webots/staggered_bootstrap.py": "b3fcd40d19a8a4c0f3f80231a61f4c3d16900002bc5ddb96b6d1f89547c9ebc6",
+    "simulation/webots/worlds/rc_car_staggered.wbt": "034741210d74a2da0a12395f80f8e7860ef8650ea21620ecbdb9e427a396a3f5",
+    "simulation/webots/scenario_sets.py": "4a1cfa9dba839fa8494822f3803d9dde9be332f3ea2ae0c7209f12f2a61fbc00",
+    "simulation/webots/gym_environment.py": "3d7520cd3084aeba2cdb67ccf695ba4d775516b204afaa162a14ea1aa11307c5",
+    "simulation/webots/learning_environment.py": "118566a265d93196908ae479b50149e0cf104ef579924da824c6a9520a4e4f08",
+    "simulation/webots/ir_response.py": "900afb48ef4865edba48cc5fec2b64422ec89117b923cb08bcbfa7a8b1564894",
+    "simulation/webots/continued_training.py": "590aba2e1bff5b02de0a908f0a34573daf87b39f75be2ac7b5b5517edfc4a34f",
+    "simulation/webots/task_reward.py": "e2f9facd0d2e14b193308eae6bf96821b6bc4e91faa6c0a2de54ff1ee7903cf7",
+    "simulation/webots/guard_profiles.py": "9d5a29af7c387459dd1fe289032a8bada03656dad1c56552d96ac071157a2c21",
+    "simulation/webots/search_bootstrap.py": "d803906ac48d78c327ec5f16e184e51027e982af39dc16f073a63c7fc181d810",
+    "simulation/webots/requirements-learning.lock.txt": "f5f18d436a268cbe4e17404a1cf3679add4704b08c69067e3d2a791919425496",
+    "simulation/webots/firmware_bridge.c": "c31f1de57e742cad8b2e112ad1888a8dc3d617fe012e966bb9d1c2b58eb31dac",
+    "simulation/webots/firmware_bridge.py": "b014a2bb816a6ec61ee2ce67b6602ae31909d2503c68fd073be0863548aaf481",
+    "simulation/webots/controllers/rc_car_train/rc_car_train.py": "b0baadc0cb63d55efbde6a2e3e563133384e63f45cc85b5fd803fecbf42a630c",
+    "simulation/webots/randomized_scenarios.json": "2a720c9d621ddfbab7df26777be9176ee07d9c97e6654571a22cd265b4c11963",
+    "simulation/webots/generate_randomized.py": "3f641d07f4286020a0db05a86ff40985ff6bfdc65ebade93fcddf646f7a01a18",
+    "simulation/webots/randomized_bootstrap.py": "6d49389cfa0e5454e0da939400ebeecd800f420b18fc89a37d0fe2ae28a8786d",
+    "simulation/webots/worlds/rc_car_randomized.wbt": "034741210d74a2da0a12395f80f8e7860ef8650ea21620ecbdb9e427a396a3f5",
+    "tc275/SensorCanProtocol.h": "1e63982b925fd8d851a4aa5cfa712066ee94d45bab4657b20d932a0a89bd49fb",
+    "tc275/ObstacleMonitor.h": "c69c1cc84c9793de247e9094b964bccbc71e7602579a412099497939d4fdde24",
+    "tc275/AvoidancePolicy.h": "bf3a0b1f94568a406d617451002293d7ca2225fc0f88bbd294bb457a906c03bd",
+    "tc275/DriveControl.h": "c8c062062cc1a1fa19c480955c70877d71259bb041a855434e13b5c7541b218f"
+  },
+  "training_summary": {
+    "phase": "evaluating",
+    "steps": 263168,
+    "initial_steps": 230400,
+    "additional_steps": 32768,
+    "episodes": 511,
+    "successes": 148,
+    "blocked_requests": 0,
+    "reasons": {
+      "goal": 148,
+      "time_limit": 16,
+      "near_obstacle": 264,
+      "boundary": 51,
+      "sensor": 32
+    },
+    "requested_actions": {
+      "1": 22500,
+      "2": 4179,
+      "3": 6089
+    },
+    "applied_actions": {
+      "1": 22250,
+      "2": 4050,
+      "3": 5957,
+      "0": 511
+    },
+    "recent100_mean_return": -16.505790156657895,
+    "elapsed_s": 262.0
+  },
+  "learned_evaluation": {
+    "successes": 5,
+    "episodes": [
+      {
+        "case_id": 0,
+        "reason": "near_obstacle",
+        "steps": 18,
+        "success": false,
+        "return": -6.623340833,
+        "final_x_m": 1.0895551782403792,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": {
+          "time_ms": 3936,
+          "requested_action": 2,
+          "previous_applied": 0,
+          "reason": "near_obstacle",
+          "channels": [
+            [
+              1000,
+              1000,
+              1,
+              2,
+              0,
+              0,
+              42
+            ],
+            [
+              291,
+              287,
+              1,
+              2,
+              0,
+              0,
+              42
+            ],
+            [
+              1222,
+              1205,
+              1,
+              1,
+              0,
+              0,
+              42
+            ]
+          ],
+          "sensor_distance_m": [
+            0.9905609507731259,
+            1.228335080723054,
+            0.1249783816157738
+          ],
+          "ir_coverage": [
+            "assumed_outside_range",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            1.0895551782403792,
+            0.29673072568883596,
+            0.032401065905875145
+          ]
+        }
+      },
+      {
+        "case_id": 1,
+        "reason": "near_obstacle",
+        "steps": 18,
+        "success": false,
+        "return": -6.662100357,
+        "final_x_m": 1.1047952013873747,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": {
+          "time_ms": 3936,
+          "requested_action": 2,
+          "previous_applied": 0,
+          "reason": "near_obstacle",
+          "channels": [
+            [
+              993,
+              1001,
+              1,
+              2,
+              0,
+              0,
+              42
+            ],
+            [
+              288,
+              288,
+              1,
+              2,
+              0,
+              0,
+              42
+            ],
+            [
+              1200,
+              1184,
+              1,
+              1,
+              0,
+              0,
+              42
+            ]
+          ],
+          "sensor_distance_m": [
+            0.9881139999918601,
+            1.2283172745835524,
+            0.12338352253192894
+          ],
+          "ir_coverage": [
+            "assumed_outside_range",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            1.1047952013873747,
+            0.2291562309532617,
+            0.03240105217554931
+          ]
+        }
+      },
+      {
+        "case_id": 2,
+        "reason": "goal",
+        "steps": 99,
+        "success": true,
+        "return": -14.22756540500001,
+        "final_x_m": 4.836568249831873,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 3,
+        "reason": "goal",
+        "steps": 81,
+        "success": true,
+        "return": -12.565331538999995,
+        "final_x_m": 4.847217803310773,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 4,
+        "reason": "boundary",
+        "steps": 125,
+        "success": false,
+        "return": -42.18943418599999,
+        "final_x_m": 4.723560909968147,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": {
+          "time_ms": 27920,
+          "requested_action": 3,
+          "previous_applied": 3,
+          "reason": "boundary",
+          "channels": [
+            [
+              1997,
+              1997,
+              1,
+              2,
+              0,
+              0,
+              256
+            ],
+            [
+              248,
+              246,
+              1,
+              2,
+              0,
+              0,
+              256
+            ],
+            [
+              257,
+              257,
+              1,
+              2,
+              0,
+              0,
+              256
+            ]
+          ],
+          "sensor_distance_m": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "ir_coverage": [
+            "assumed_outside_range",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            4.723560909968147,
+            5.20024792727129,
+            0.032400410112503546
+          ]
+        }
+      },
+      {
+        "case_id": 5,
+        "reason": "goal",
+        "steps": 100,
+        "success": true,
+        "return": -16.715513653000002,
+        "final_x_m": 4.811448901575962,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 6,
+        "reason": "goal",
+        "steps": 19,
+        "success": true,
+        "return": 8.197787295999998,
+        "final_x_m": 1.6024616332437651,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 7,
+        "reason": "goal",
+        "steps": 15,
+        "success": true,
+        "return": 8.840368918,
+        "final_x_m": 1.2192141874359563,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      }
+    ]
+  },
+  "b7_evaluation": {
+    "successes": 3,
+    "episodes": [
+      {
+        "case_id": 0,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -45.86777038000009,
+        "final_x_m": 1.0515306264661686,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 1,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -49.86339604600024,
+        "final_x_m": 1.0839697006844948,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 2,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -46.80889674599997,
+        "final_x_m": 1.035284020573656,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 3,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -65.97269971900023,
+        "final_x_m": 2.2121453038550554,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 4,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -62.340460500999995,
+        "final_x_m": 2.0275294495183553,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 5,
+        "reason": "goal",
+        "steps": 94,
+        "success": true,
+        "return": -17.840108113999996,
+        "final_x_m": 4.808141336311442,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 6,
+        "reason": "goal",
+        "steps": 18,
+        "success": true,
+        "return": 8.302328590999997,
+        "final_x_m": 1.601087298770262,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 7,
+        "reason": "goal",
+        "steps": 14,
+        "success": true,
+        "return": 8.943754597,
+        "final_x_m": 1.2201147151822724,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      }
+    ]
+  },
+  "training_ready_for_real_car": false,
+  "note": "Weights continuation with explicitly recorded optimizer resets and freshly seeded simulation episodes; not bitwise continuation of the prior random stream. Pipeline pass is separate from driving success. Development evaluation only."
+}

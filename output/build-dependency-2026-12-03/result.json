@@ -1,0 +1,11 @@
+{
+  "before": {
+    "compile": false,
+    "assemble": false
+  },
+  "after": {
+    "compile": true,
+    "assemble": true
+  },
+  "build_artifacts_unchanged": true
+}

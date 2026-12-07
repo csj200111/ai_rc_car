@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "calibrated_for_training": false,
+  "provenance": "2026-11-29 post-100uF selection; conversation context and file times reviewed 2026-12-05. See IR_RESPONSE.md.",
+  "measured_range_m": [
+    0.2,
+    0.5
+  ],
+  "method": "Raw empirical order-statistic resampling; equal-rank interpolation between distances. F only for audit. Independent draws do not reproduce temporal noise.",
+  "channels": {
+    "IL": [
+      {
+        "distance_m": 0.2,
+        "source": "output/ir-calibration/20261129-175340-672-IL-20cm-3db9c318.csv",
+        "sha256": "ec17ddfd7fea87383ef9002faef426470281857cf2b66404ed95e40341c17c16",
+        "count": 20,
+        "captured_first": "2026-11-29T17:53:41.1422580+09:00",
+        "captured_last": "2026-11-29T17:53:46.4913529+09:00",
+        "snapshot_interval_s_median": 0.287128,
+        "sequence_step_median": 3,
+        "raw_sorted": [
+          785,
+          799,
+          802,
+          804,
+          806,
+          806,
+          811,
+          812,
+          814,
+          814,
+          817,
+          822,
+          836,
+          842,
+          848,
+          853,
+          891,
+          934,
+          937,
+          948
+        ],
+        "raw_stats": {
+          "min": 785,
+          "median": 815.5,
+          "max": 948
+        },
+        "filtered_stats": {
+          "min": 806,
+          "median": 836.5,
+          "max": 901
+        }
+      },
+      {
+        "distance_m": 0.3,
+        "source": "output/ir-calibration/20261129-175425-894-IL-30cm-47c1280b.csv",
+        "sha256": "2278a4c9e8cbf67ff739819ee2bfc51bdd213c0e72419669a45ca817018420ac",
+        "count": 20,
+        "captured_first": "2026-11-29T17:54:26.3432128+09:00",
+        "captured_last": "2026-11-29T17:54:31.7257955+09:00",
+        "snapshot_interval_s_median": 0.287605,
+        "sequence_step_median": 3,
+        "raw_sorted": [
+          588,
+          599,
+          601,
+          607,
+          612,
+          620,
+          624,
+          634,
+          635,
+          643,
+          644,
+          649,
+          653,
+          656,
+          672,
+          677,
+          680,
+          702,
+          717,
+          824
+        ],
+        "raw_stats": {
+          "min": 588,
+          "median": 643.5,
+          "max": 824
+        },
+        "filtered_stats": {
+          "min": 610,
+          "median": 644.0,
+          "max": 680
+        }
+      },
+      {
+        "distance_m": 0.4,
+        "source": "output/ir-calibration/20261129-175444-127-IL-40cm-bf3fa485.csv",
+        "sha256": "16361dd2240e52974184b5ae64a71ea9cf4b9c7b0b6c05a2bd7151b504f993ea",
+        "count": 20,
+        "captured_first": "2026-11-29T17:54:44.5719551+09:00",
+        "captured_last": "2026-11-29T17:54:49.9716472+09:00",
+        "snapshot_interval_s_median": 0.287482,
+        "sequence_step_median": 3,
+        "raw_sorted": [
+          463,
+          469,
+          474,
+          477,
+          481,
+          484,
+          484,
+          492,
+          496,
+          503,
+          514,
+          521,
+          531,
+          534,
+          541,
+          543,
+          547,
+          572,
+          588,
+          601
+        ],
+        "raw_stats": {
+          "min": 463,
+          "median": 508.5,
+          "max": 601
+        },
+        "filtered_stats": {
+          "min": 470,
+          "median": 495.5,
+          "max": 601
+        }
+      },
+      {
+        "distance_m": 0.5,
+        "source": "output/ir-calibration/20261129-175515-517-IL-50cm-b7abcf4f.csv",
+        "sha256": "6334ef0491467be53e228035368be20310b9ee59b8943b350dbe8ac7bcaa8e6e",
+        "count": 20,
+        "captured_first": "2026-11-29T17:55:15.9748145+09:00",
+        "captured_last": "2026-11-29T17:55:21.2942771+09:00",
+        "snapshot_interval_s_median": 0.280715,
+        "sequence_step_median": 3,
+        "raw_sorted": [
+          330,
+          333,
+          334,
+          335,
+          347,
+          352,
+          355,
+          359,
+          360,
+          364,
+          378,
+          379,
+          380,
+          382,
+          385,
+          386,
+          406,
+          409,
+          430,
+          431
+        ],
+        "raw_stats": {
+          "min": 330,
+          "median": 371.0,
+          "max": 431
+        },
+        "filtered_stats": {
+          "min": 339,
+          "median": 367.5,
+          "max": 422
+        }
+      }
+    ],
+    "IR": [
+      {
+        "distance_m": 0.2,
+        "source": "output/ir-calibration/IR/20261129-174909-377-IR-20cm-26674d73.csv",
+        "sha256": "8c91a80f74dd47dbb2fc297a46a4ba7114f39c6f0c6f670fd49edd37b9ea2dc9",
+        "count": 20,
+        "captured_first": "2026-11-29T17:49:09.8359235+09:00",
+        "captured_last": "2026-11-29T17:49:15.1850856+09:00",
+        "snapshot_interval_s_median": 0.287312,
+        "sequence_step_median": 3,
+        "raw_sorted": [
+          903,
+          908,
+          909,
+          910,
+          916,
+          918,
+          924,
+          924,
+          941,
+          941,
+          944,
+          961,
+          970,
+          978,
+          979,
+          1015,
+          1017,
+          1039,
+          1079,
+          1098
+        ],
+        "raw_stats": {
+          "min": 903,
+          "median": 942.5,
+          "max": 1098
+        },
+        "filtered_stats": {
+          "min": 910,
+          "median": 951.0,
+          "max": 1005
+        }
+      },
+      {
+        "distance_m": 0.3,
+        "source": "output/ir-calibration/IR/20261129-175006-621-IR-30cm-c6649e7b.csv",
+        "sha256": "abe3f9b4deca4f1943cab998fcf71e443e69674ec78c83e1b2e64894c3141553",
+        "count": 20,
+        "captured_first": "2026-11-29T17:50:07.0721751+09:00",
+        "captured_last": "2026-11-29T17:50:12.4405612+09:00",
+        "snapshot_interval_s_median": 0.287219,
+        "sequence_step_median": 3,
+        "raw_sorted": [
+          645,
+          648,
+          662,
+          668,
+          671,
+          678,
+          689,
+          699,
+          705,
+          705,
+          710,
+          713,
+          716,
+          724,
+          739,
+          742,
+          743,
+          761,
+          835,
+          857
+        ],
+        "raw_stats": {
+          "min": 645,
+          "median": 707.5,
+          "max": 857
+        },
+        "filtered_stats": {
+          "min": 662,
+          "median": 705.0,
+          "max": 774
+        }
+      },
+      {
+        "distance_m": 0.4,
+        "source": "output/ir-calibration/IR/20261129-175026-645-IR-40cm-704687e4.csv",
+        "sha256": "5a9ec6b401b8c3ad767b29f03c72d1bd1a6d7095e92556e8c87fa039811f1c2f",
+        "count": 20,
+        "captured_first": "2026-11-29T17:50:27.0918066+09:00",
+        "captured_last": "2026-11-29T17:50:32.4431774+09:00",
+        "snapshot_interval_s_median": 0.286914,
+        "sequence_step_median": 3,
+        "raw_sorted": [
+          474,
+          481,
+          488,
+          489,
+          492,
+          492,
+          496,
+          509,
+          510,
+          512,
+          515,
+          522,
+          523,
+          538,
+          541,
+          568,
+          569,
+          611,
+          639,
+          714
+        ],
+        "raw_stats": {
+          "min": 474,
+          "median": 513.5,
+          "max": 714
+        },
+        "filtered_stats": {
+          "min": 492,
+          "median": 525.0,
+          "max": 622
+        }
+      },
+      {
+        "distance_m": 0.5,
+        "source": "output/ir-calibration/IR/20261129-174742-481-IR-50cm-30d9b1f6.csv",
+        "sha256": "e2b5d66bd749678e893ab76678f9a9c30355d850823374357ebea70c55d4f704",
+        "count": 20,
+        "captured_first": "2026-11-29T17:47:42.9492319+09:00",
+        "captured_last": "2026-11-29T17:47:48.3192811+09:00",
+        "snapshot_interval_s_median": 0.28691,
+        "sequence_step_median": 3,
+        "raw_sorted": [
+          397,
+          402,
+          407,
+          409,
+          417,
+          419,
+          420,
+          421,
+          424,
+          429,
+          429,
+          431,
+          434,
+          435,
+          456,
+          469,
+          475,
+          478,
+          486,
+          509
+        ],
+        "raw_stats": {
+          "min": 397,
+          "median": 429.0,
+          "max": 509
+        },
+        "filtered_stats": {
+          "min": 398,
+          "median": 426.5,
+          "max": 469
+        }
+      }
+    ]
+  }
+}

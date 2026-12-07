@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": {
+    "1.4": true,
+    "1.7777777777777777": true,
+    "2.0": true
+  },
+  "max_horizontal_ratio": 0.2889391634029627,
+  "max_vertical_ratio": 0.24840233976676207,
+  "note": "Geometric view projection only; not actual GUI render verification."
+}

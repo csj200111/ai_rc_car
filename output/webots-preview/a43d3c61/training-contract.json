@@ -1,0 +1,14 @@
+{
+  "scenario_set": "surround",
+  "guard_profile": "clearance_v1",
+  "action_interval_ms": 224,
+  "episode_steps": 200,
+  "episode_duration_ms": 44800,
+  "entropy_coef": 0.02,
+  "settle_ms": 150,
+  "turn_limit_ms": 1500,
+  "reward": "potential_v2",
+  "shaping_gamma": 0.99,
+  "goal_mode": "radial_escape",
+  "goal_radius_margin_m": 0.5
+}

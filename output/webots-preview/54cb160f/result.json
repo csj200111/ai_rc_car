@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": {
+    "seeded_reset_exact": true,
+    "initial_heading_applied": true,
+    "legacy_noise_reset": true,
+    "fault_still_stops": true
+  }
+}

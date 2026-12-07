@@ -1,0 +1,9 @@
+{
+  "model": "output\\webots-preview\\c3d0bf53\\ppo-continued.zip",
+  "sha256": "cddfa6268bf1cb30d91d0ef050d2d925d8bd88d259bafe236ca910c11a90a403",
+  "training_steps": 263168,
+  "selection": "5/8 randomized development, tied with checkpoint254976; final model chosen before fresh heldout evaluation",
+  "no_further_training": true,
+  "user_criterion": "demonstrable moderate avoidance, no pursuit of high success rate",
+  "rr_motor": "not replaced"
+}

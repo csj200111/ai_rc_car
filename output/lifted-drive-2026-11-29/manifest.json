@@ -1,0 +1,27 @@
+[
+  {
+    "source": "WiredProtocol.h",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\WiredProtocol.h",
+    "backup": "WiredProtocol.h.before"
+  },
+  {
+    "source": "CanBenchTc275.h",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\CanBenchTc275.h",
+    "backup": "CanBenchTc275.h.before"
+  },
+  {
+    "source": "Cpu0_Main.c",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\Cpu0_Main.c",
+    "backup": "Cpu0_Main.c.before"
+  },
+  {
+    "source": "tc275-d1-console.ps1",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\tools\\tc275-d1-console.ps1",
+    "backup": "tc275-d1-console.ps1.before"
+  },
+  {
+    "source": "BenchDriveTc275.h",
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\BenchDriveTc275.h",
+    "backup": null
+  }
+]

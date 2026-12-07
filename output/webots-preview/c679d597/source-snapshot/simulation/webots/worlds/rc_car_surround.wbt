@@ -1,0 +1,355 @@
+#VRML_SIM R2027a utf8
+EXTERNPROTO "../protos/RcCar.proto"
+WorldInfo {
+  basicTimeStep 16
+  coordinateSystem "ENU"
+  randomSeed 7
+  contactProperties [ ContactProperties {
+    material1 "tire" material2 "floor"
+    coulombFriction [ 0.6 ]
+    bounce 0
+    bumpSound "" rollSound "" slideSound ""
+  } ]
+}
+Viewpoint {
+  orientation -0.357406744337 0.357406744337 0.862856209461 1.717771517458
+  fieldOfView 1.0
+  position 0 -9 9
+}
+Background { skyColor [ 0.84 0.89 0.95 ] }
+DirectionalLight { direction -0.5 -0.5 -1 intensity 1 }
+Solid {
+  translation 0 0 -0.025
+  name "floor"
+  contactMaterial "floor"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.66 0.69 0.71 roughness 1 metalness 0 }
+    geometry DEF FLOOR Box { size 9.4 9.4 0.05 }
+  } ]
+  boundingObject USE FLOOR
+}
+DEF OBSTACLE_NODE Solid {
+  translation 0.8501179 0.8958373 0.125
+  name "ring obstacle 1"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_1 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_1
+}
+DEF OBSTACLE_NODE_2 Solid {
+  translation -0.0323285 1.2345768 0.125
+  name "ring obstacle 2"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_2 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_2
+}
+DEF OBSTACLE_NODE_3 Solid {
+  translation -0.8958373 0.8501179 0.125
+  name "ring obstacle 3"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_3 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_3
+}
+DEF OBSTACLE_NODE_4 Solid {
+  translation -1.2345768 -0.0323285 0.125
+  name "ring obstacle 4"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_4 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_4
+}
+DEF OBSTACLE_NODE_5 Solid {
+  translation -0.8501179 -0.8958373 0.125
+  name "ring obstacle 5"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_5 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_5
+}
+DEF OBSTACLE_NODE_6 Solid {
+  translation 0.0323285 -1.2345768 0.125
+  name "ring obstacle 6"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_6 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_6
+}
+DEF OBSTACLE_NODE_7 Solid {
+  translation 0.8958373 -0.8501179 0.125
+  name "ring obstacle 7"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_7 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_7
+}
+DEF OBSTACLE_NODE_8 Solid {
+  translation 1.2345768 0.0323285 0.125
+  name "ring obstacle 8"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_8 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_8
+}
+DEF OBSTACLE_NODE_9 Solid {
+  translation 1.7757785 1.4379971 0.125
+  name "ring obstacle 9"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_9 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_9
+}
+DEF OBSTACLE_NODE_10 Solid {
+  translation 0.8188708 2.1332313 0.125
+  name "ring obstacle 10"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_10 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_10
+}
+DEF OBSTACLE_NODE_11 Solid {
+  translation -0.3574528 2.2568679 0.125
+  name "ring obstacle 11"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_11 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_11
+}
+DEF OBSTACLE_NODE_12 Solid {
+  translation -1.4379971 1.7757785 0.125
+  name "ring obstacle 12"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_12 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_12
+}
+DEF OBSTACLE_NODE_13 Solid {
+  translation -2.1332313 0.8188708 0.125
+  name "ring obstacle 13"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_13 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_13
+}
+DEF OBSTACLE_NODE_14 Solid {
+  translation -2.2568679 -0.3574528 0.125
+  name "ring obstacle 14"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_14 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_14
+}
+DEF OBSTACLE_NODE_15 Solid {
+  translation -1.7757785 -1.4379971 0.125
+  name "ring obstacle 15"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_15 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_15
+}
+DEF OBSTACLE_NODE_16 Solid {
+  translation -0.8188708 -2.1332313 0.125
+  name "ring obstacle 16"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_16 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_16
+}
+DEF OBSTACLE_NODE_17 Solid {
+  translation 0.3574528 -2.2568679 0.125
+  name "ring obstacle 17"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_17 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_17
+}
+DEF OBSTACLE_NODE_18 Solid {
+  translation 1.4379971 -1.7757785 0.125
+  name "ring obstacle 18"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_18 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_18
+}
+DEF OBSTACLE_NODE_19 Solid {
+  translation 2.1332313 -0.8188708 0.125
+  name "ring obstacle 19"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_19 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_19
+}
+DEF OBSTACLE_NODE_20 Solid {
+  translation 2.2568679 0.3574528 0.125
+  name "ring obstacle 20"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.92 0.60 0.1 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_20 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_20
+}
+DEF OBSTACLE_NODE_21 Solid {
+  translation 2.7234996 1.9247792 0.125
+  name "ring obstacle 21"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_21 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_21
+}
+DEF OBSTACLE_NODE_22 Solid {
+  translation 1.7796044 2.8205023 0.125
+  name "ring obstacle 22"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_22 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_22
+}
+DEF OBSTACLE_NODE_23 Solid {
+  translation 0.5647806 3.2868295 0.125
+  name "ring obstacle 23"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_23 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_23
+}
+DEF OBSTACLE_NODE_24 Solid {
+  translation -0.7360259 3.2527666 0.125
+  name "ring obstacle 24"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_24 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_24
+}
+DEF OBSTACLE_NODE_25 Solid {
+  translation -1.9247792 2.7234996 0.125
+  name "ring obstacle 25"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_25 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_25
+}
+DEF OBSTACLE_NODE_26 Solid {
+  translation -2.8205023 1.7796044 0.125
+  name "ring obstacle 26"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_26 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_26
+}
+DEF OBSTACLE_NODE_27 Solid {
+  translation -3.2868295 0.5647806 0.125
+  name "ring obstacle 27"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_27 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_27
+}
+DEF OBSTACLE_NODE_28 Solid {
+  translation -3.2527666 -0.7360259 0.125
+  name "ring obstacle 28"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_28 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_28
+}
+DEF OBSTACLE_NODE_29 Solid {
+  translation -2.7234996 -1.9247792 0.125
+  name "ring obstacle 29"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_29 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_29
+}
+DEF OBSTACLE_NODE_30 Solid {
+  translation -1.7796044 -2.8205023 0.125
+  name "ring obstacle 30"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_30 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_30
+}
+DEF OBSTACLE_NODE_31 Solid {
+  translation -0.5647806 -3.2868295 0.125
+  name "ring obstacle 31"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_31 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_31
+}
+DEF OBSTACLE_NODE_32 Solid {
+  translation 0.7360259 -3.2527666 0.125
+  name "ring obstacle 32"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_32 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_32
+}
+DEF OBSTACLE_NODE_33 Solid {
+  translation 1.9247792 -2.7234996 0.125
+  name "ring obstacle 33"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_33 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_33
+}
+DEF OBSTACLE_NODE_34 Solid {
+  translation 2.8205023 -1.7796044 0.125
+  name "ring obstacle 34"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_34 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_34
+}
+DEF OBSTACLE_NODE_35 Solid {
+  translation 3.2868295 -0.5647806 0.125
+  name "ring obstacle 35"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_35 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_35
+}
+DEF OBSTACLE_NODE_36 Solid {
+  translation 3.2527666 0.7360259 0.125
+  name "ring obstacle 36"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.18 0.38 0.78 roughness 1 metalness 0 }
+    geometry DEF RING_BOX_36 Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE RING_BOX_36
+}
+DEF CAR RcCar {}

@@ -1,0 +1,14 @@
+.venv-learning/
+
+# Recreated caches and IDE build products.
+__pycache__/
+*.py[cod]
+/tc275/TriCore Debug (TASKING)/
+/stm32/Debug/
+# The workspace root is not an ADS firmware project.
+/.project
+# Host test binaries and synthetic calibration fixtures; keep measured records/models.
+/output/**/*.exe
+/output/**/*.dll
+/output/pc-calibration-2026-12-01/test-profile-*.json*
+/output/pc-calibration-2026-12-01/invalid-profile.json

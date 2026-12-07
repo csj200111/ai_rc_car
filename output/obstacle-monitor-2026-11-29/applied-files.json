@@ -1,0 +1,22 @@
+[
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\Cpu0_Main.c",
+    "sha256": "4482518F07CB74D719C6999A898848482BDB5C8913DBC6F3A9FC4B4BE4DA8F85"
+  },
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\WiredProtocol.h",
+    "sha256": "942AF5B0F63084108792C3B4EA7F6F2A233A1ACA142D82A661EA74364DB57F80"
+  },
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\tools\\tc275-d1-console.ps1",
+    "sha256": "D67E41D00ED3A4A904FE1BEE8E4215D8DFD2CB66813F75C7961A291AD1482756"
+  },
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\ObstacleMonitor.h",
+    "sha256": "9C16A23116CD3318BEE8195C40E01C044905E36170F7D823E57C76C31EC7C99F"
+  },
+  {
+    "target": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\TC275_test\\ObstacleTc275.h",
+    "sha256": "58FD240F05EECAAD941F6E2B073E5B721D679EE4BBCAF28CBC1082B306C20AC5"
+  }
+]

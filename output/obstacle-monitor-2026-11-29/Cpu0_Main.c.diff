@@ -1,0 +1,26 @@
+--- Cpu0_Main.c.before
++++ Cpu0_Main.c
+@@ -313,6 +313,7 @@
+ static boolean wiredReplyPending = FALSE;
+ 
+ #include "CanBenchTc275.h"
++#include "ObstacleTc275.h"
+ 
+ static boolean Wired_Init(void)
+ {
+@@ -501,6 +502,7 @@
+         Wired_Service();
+         CanBench_Service();
+         SensorCan_Service();
++        Obstacle_Service();
+         CanBench_EnforceStop();
+         if (!wiredReady || !pwmTestReady || motor_gpio_fault_latched || tc275_sync_timeout)
+         {
+@@ -522,6 +524,7 @@
+         Wired_Report();
+         CanBench_Report();
+         SensorCan_Report();
++        Obstacle_Report();
+         tc275_heartbeat++;
+         /* Keep CPU running: a halted CPU cannot service the serial lease. */
+     }

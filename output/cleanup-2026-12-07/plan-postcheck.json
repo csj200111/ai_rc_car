@@ -1,0 +1,77 @@
+{
+  "root": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car",
+  "files": [
+    {
+      "path": "output/ai-floor-2026-12-07/radio_ai_sim.exe",
+      "bytes": 80339,
+      "sha256": "f5031f65c79d6af525c1bd6e8567d59cebad9b6e6e75ce8140bc9c70b685df82",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/ai-integration-2026-12-07/active.exe",
+      "bytes": 78953,
+      "sha256": "2eea990f9d115047a175a691fa899a28d0cfe02e603d7861ccd2e155d929d6ff",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/hc12-2026-12-01/radio_sim.exe",
+      "bytes": 117886,
+      "sha256": "2d7bb9cea498e9072b502c0c37b243a8a97dd7f92cb3457a2d3ca7c0d0be89c0",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/motor-calibration-2026-12-01/test_current_motor.exe",
+      "bytes": 119247,
+      "sha256": "ad55361e52dce5fb61e34cfcc37d0cd143ab4188fb18b4f0a20e732493da8a6a",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/motor-calibration-2026-12-01/test_current_protocol.exe",
+      "bytes": 48377,
+      "sha256": "c4f22f947deb3196440a78a6bc2db27a8d69100b0bf6c5a81c3f2194bc43785b",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/motor-calibration-2026-12-01/test_flash_adapter.exe",
+      "bytes": 50772,
+      "sha256": "607a62d4cde5fc364c4b95470b3ecb885998537481a2685f899f3e1210020357",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/motor-calibration-2026-12-01/test_obstacle_range.exe",
+      "bytes": 43586,
+      "sha256": "78523f2284baca5901c84ac83387903e52ec251900723a6fa0876fb40a36b4a1",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/motor-calibration-2026-12-01/test_radio_uart.exe",
+      "bytes": 60643,
+      "sha256": "c51ae4ad81c703792805dcf099c22c86d8ca07e7cb721f18e7756534692a4843",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/motor-calibration-2026-12-01/test_storage.exe",
+      "bytes": 51279,
+      "sha256": "426ec0f3bd0c68318b1ce2c88b763066cc2ddac54850a858dcf28f8b41293a2b",
+      "category": "regenerated_host_binary"
+    },
+    {
+      "path": "output/pc-calibration-2026-12-01/invalid-profile.json",
+      "bytes": 16385,
+      "sha256": "39061532d423f2d385027b9d40fc07e2bedf7bf3151e8f8bdd5ff005cd5136d1",
+      "category": "regenerated_synthetic_profile"
+    },
+    {
+      "path": "output/pc-calibration-2026-12-01/test-profile-fa5a396e0eb940bfb2d08fedcfb902fc.json",
+      "bytes": 718,
+      "sha256": "33e1b11e1510c8716293c7684ec2a3bf26741bc2c5ad124354440f2d485a5741",
+      "category": "regenerated_synthetic_profile"
+    },
+    {
+      "path": "output/pc-calibration-2026-12-01/test-profile-fa5a396e0eb940bfb2d08fedcfb902fc.json.bak",
+      "bytes": 718,
+      "sha256": "1221887bcd4ac8cc29e6180cd69562a59073f52ee13858d52026d41bbe552c3a",
+      "category": "regenerated_synthetic_profile"
+    }
+  ]
+}

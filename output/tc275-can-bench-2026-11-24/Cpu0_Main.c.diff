@@ -1,0 +1,41 @@
+--- Cpu0_Main.c.before
++++ Cpu0_Main.c
+@@ -43,7 +43,7 @@
+  * state: 0 = starting, 1 = running, 2 = invalid STM clock, 3 = PWM init error, 4 = UART init error.
+  * P02.4/P02.5 drive D1; P02.6/P02.7 drive D2. ALL runs all four motors together.
+  * P33.0..P33.7 select one fixed electrical direction per motor.
+- * Wheels must be raised. CAN/sensor supervision is not implemented. */
++ * B2 CAN bench: diagnostic packets do not authorize any motor output. */
+ volatile uint32 tc275_test_state = 0;
+ volatile uint32 tc275_heartbeat = 0;
+ volatile uint32 tc275_stm_hz = 0;
+@@ -311,6 +311,8 @@
+ static WiredProtocol wiredProtocol;
+ static boolean wiredReady = FALSE;
+ static boolean wiredReplyPending = FALSE;
++
++#include "CanBenchTc275.h"
+ 
+ static boolean Wired_Init(void)
+ {
+@@ -493,9 +495,12 @@
+         tc275_test_state = 4;
+         WP_Stop(&wiredProtocol, WP_UART_ERROR);
+     }
++    CanBench_Init();
+     while(1)
+     {
+         Wired_Service();
++        CanBench_Service();
++        CanBench_EnforceStop();
+         if (!wiredReady || !pwmTestReady || motor_gpio_fault_latched || tc275_sync_timeout)
+         {
+             WP_Stop(&wiredProtocol, WP_HARDWARE_ERROR);
+@@ -514,6 +519,7 @@
+             WP_Stop(&wiredProtocol, WP_HARDWARE_ERROR);
+         }
+         Wired_Report();
++        CanBench_Report();
+         tc275_heartbeat++;
+         /* Keep CPU running: a halted CPU cannot service the serial lease. */
+     }

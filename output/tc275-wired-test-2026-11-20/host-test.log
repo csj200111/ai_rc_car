@@ -1,0 +1,1 @@
+PASS: startup, arm, duty, STOP, timeout, no auto-restart, invalid/overflow/partial/NUL/UART, tick wrap

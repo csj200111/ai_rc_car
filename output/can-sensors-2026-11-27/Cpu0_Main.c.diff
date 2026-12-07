@@ -1,0 +1,27 @@
+--- Cpu0_Main.c.before
++++ Cpu0_Main.c
+@@ -43,7 +43,7 @@
+  * state: 0 = starting, 1 = running, 2 = invalid STM clock, 3 = PWM init error, 4 = UART init error.
+  * P02.4/P02.5 drive D1; P02.6/P02.7 drive D2. ALL runs all four motors together.
+  * P33.0..P33.7 select one fixed electrical direction per motor.
+- * B2 CAN bench: diagnostic packets do not authorize any motor output. */
++ * B3 CAN sensor monitoring: no motor output is authorized. */
+ volatile uint32 tc275_test_state = 0;
+ volatile uint32 tc275_heartbeat = 0;
+ volatile uint32 tc275_stm_hz = 0;
+@@ -500,6 +500,7 @@
+     {
+         Wired_Service();
+         CanBench_Service();
++        SensorCan_Service();
+         CanBench_EnforceStop();
+         if (!wiredReady || !pwmTestReady || motor_gpio_fault_latched || tc275_sync_timeout)
+         {
+@@ -520,6 +521,7 @@
+         }
+         Wired_Report();
+         CanBench_Report();
++        SensorCan_Report();
+         tc275_heartbeat++;
+         /* Keep CPU running: a halted CPU cannot service the serial lease. */
+     }

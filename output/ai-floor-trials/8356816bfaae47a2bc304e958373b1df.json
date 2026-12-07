@@ -1,0 +1,41 @@
+{
+    "last_write_sequence":  6,
+    "first_drive_sequence":  6,
+    "trial_id":  "8356816bfaae47a2bc304e958373b1df",
+    "board_replies":  [
+                          {
+                              "pc_ms":  77737,
+                              "sequence":  5,
+                              "payload":  "AS D0 A0 E0"
+                          },
+                          {
+                              "pc_ms":  77939,
+                              "sequence":  6,
+                              "payload":  "AS D0 A0 E9"
+                          },
+                          {
+                              "pc_ms":  78065,
+                              "sequence":  6,
+                              "payload":  "AS D0 A0 E0"
+                          }
+                      ],
+    "stop_ack_ms":  78065,
+    "stop_reason":  "client_fault",
+    "session":  3779109265,
+    "first_drive_write_ms":  77785,
+    "finished_ms":  78065,
+    "mode":  "automatic",
+    "result":  "aborted_stop_confirmed",
+    "stop_sequence":  6,
+    "drive_ack_ms":  null,
+    "schema":  1,
+    "stop_write_ms":  77940,
+    "requested_window_ms":  null,
+    "continuous":  true,
+    "stop_requested_ms":  77940,
+    "key_ms":  77582,
+    "command":  "AUTO START",
+    "board_replies_dropped":  0,
+    "created_utc":  "2026-12-07T08:36:29.3029930Z",
+    "timing_note":  "PC write/receive times, not physical motor-on time. No speed is inferred."
+}

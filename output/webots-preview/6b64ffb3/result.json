@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "rotation_time_alone_does_not_stop": true,
+    "link_loss_is_fault": true,
+    "near_sensor_is_emergency": true,
+    "oriented_nodes_1.5_1": true,
+    "oriented_nodes_1.5_-1": true,
+    "oriented_nodes_4.5_1": true,
+    "oriented_nodes_4.5_-1": true,
+    "empty_control_has_no_obstacles": true
+  }
+}

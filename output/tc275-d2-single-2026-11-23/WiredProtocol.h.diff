@@ -1,0 +1,38 @@
+--- WiredProtocol.h.before
++++ WiredProtocol.h
+@@ -8,13 +8,14 @@
+ 
+ enum { WP_OK = 0, WP_TIMEOUT = 1, WP_BAD_COMMAND = 2,
+        WP_UART_ERROR = 3, WP_NOT_ARMED = 4, WP_HARDWARE_ERROR = 5 };
+-enum { WP_MOTOR_A = 0, WP_MOTOR_B = 1, WP_MOTOR_AB = 2, WP_MOTOR_COUNT = 3 };
++enum { WP_MOTOR_A = 0, WP_MOTOR_B = 1, WP_MOTOR_AB = 2,
++       WP_MOTOR_RL = 3, WP_MOTOR_RR = 4, WP_MOTOR_COUNT = 5 };
+ typedef struct
+ {
+     uint32_t timeout_ticks, partial_ticks, last_command, partial_start;
+     uint32_t valid_count, invalid_count, timeout_count;
+     unsigned int duty, armed, reason, length, discard;
+-    unsigned int motor; /* WP_MOTOR_A/B/AB; AB uses the same duty for both. */
++    unsigned int motor; /* A/B/AB = D1; RL/RR = individual D2 motors. */
+     char line[16];
+ } WiredProtocol;
+ 
+@@ -77,12 +78,15 @@
+             ++p->valid_count;
+         }
+         else if (!strcmp(p->line, "MOTOR A") || !strcmp(p->line, "MOTOR B") ||
+-                 !strcmp(p->line, "MOTOR AB"))
++                 !strcmp(p->line, "MOTOR AB") || !strcmp(p->line, "MOTOR RL") ||
++                 !strcmp(p->line, "MOTOR RR"))
+         {
+             /* Selection always stops/disarms, even if the motor is unchanged. */
+             WP_Stop(p, WP_OK);
+-            p->motor = !strcmp(p->line, "MOTOR AB") ? WP_MOTOR_AB :
+-                       (p->line[6] == 'A' ? WP_MOTOR_A : WP_MOTOR_B);
++            if (!strcmp(p->line, "MOTOR RL")) p->motor = WP_MOTOR_RL;
++            else if (!strcmp(p->line, "MOTOR RR")) p->motor = WP_MOTOR_RR;
++            else if (!strcmp(p->line, "MOTOR AB")) p->motor = WP_MOTOR_AB;
++            else p->motor = p->line[6] == 'A' ? WP_MOTOR_A : WP_MOTOR_B;
+             ++p->valid_count;
+         }
+         else if (!strcmp(p->line, "ARM"))

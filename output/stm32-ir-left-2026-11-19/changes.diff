@@ -1,0 +1,444 @@
+--- before/Core/Src/main.c
++++ after/Core/Src/main.c
+@@ -43,6 +43,17 @@
+   uint32_t echo_us;
+   uint32_t distance_mm;
+ } UltraResult;
++typedef enum
++{
++  IR_LEFT_NOT_READY = 0,
++  IR_LEFT_ADC_OK = 1,
++  IR_LEFT_START_ERROR = 2,
++  IR_LEFT_TIMEOUT = 3,
++  IR_LEFT_ADC_ERROR = 4,
++  IR_LEFT_STOP_ERROR = 5,
++  IR_LEFT_INIT_ERROR = 6,
++  IR_LEFT_CALIBRATION_ERROR = 7
++} IrLeftStatus;
+ /* USER CODE END PTD */
+ 
+ /* Private define ------------------------------------------------------------*/
+@@ -50,6 +61,10 @@
+ #define ULTRA_TIMEOUT_MS 30U
+ #define ULTRA_INTERVAL_MS 100U
+ #define ULTRA_CAPTURE_FLAGS (TIM_FLAG_CC1 | TIM_FLAG_CC2 | TIM_FLAG_CC1OF | TIM_FLAG_CC2OF)
++/* Nominal VDDA, not a measured/calibrated reference voltage. */
++#define IR_ADC_REFERENCE_MV 3300U
++#define IR_ADC_FULL_SCALE 4095U
++#define IR_ADC_TIMEOUT_MS 10U
+ /* USER CODE END PD */
+ 
+ /* Private macro -------------------------------------------------------------*/
+@@ -58,6 +73,7 @@
+ /* USER CODE END PM */
+ 
+ /* Private variables ---------------------------------------------------------*/
++ADC_HandleTypeDef hadc1;
+ TIM_HandleTypeDef htim4;
+ 
+ /* USER CODE BEGIN PV */
+@@ -71,15 +87,26 @@
+ volatile uint32_t ultra_timeout_count = 0U;
+ volatile uint32_t ultra_updated_ms = 0U;
+ volatile uint32_t ultra_fatal_error = 0U;
++/* ADC_OK means conversion succeeded, not that a distance is valid.
++ * Single main-loop writer; no ADC IRQ or DMA. */
++volatile IrLeftStatus ir_left_status = IR_LEFT_NOT_READY;
++volatile uint32_t ir_left_raw = 0U;
++volatile uint32_t ir_left_adc_mv = 0U;
++volatile uint32_t ir_left_sensor_mv = 0U;
++volatile uint32_t ir_left_sample_count = 0U;
++volatile uint32_t ir_left_error_count = 0U;
++volatile uint32_t ir_left_updated_ms = 0U;
+ /* USER CODE END PV */
+ 
+ /* Private function prototypes -----------------------------------------------*/
+ void SystemClock_Config(void);
+ static void MX_GPIO_Init(void);
++static void MX_ADC1_Init(void);
+ static void MX_TIM4_Init(void);
+ /* USER CODE BEGIN PFP */
+ static UltraResult Ultra_Measure(void);
+ static void Ultra_Publish(UltraResult result);
++static void IR_Left_Sample(void);
+ /* USER CODE END PFP */
+ 
+ /* Private user code ---------------------------------------------------------*/
+@@ -117,7 +144,16 @@
+   /* Initialize all configured peripherals */
+   MX_GPIO_Init();
+   MX_TIM4_Init();
++  MX_ADC1_Init();
+   /* USER CODE BEGIN 2 */
++  /* Calibration precedes the first conversion. HAL handles the ADC startup
++   * delay internally; this is ADC self-calibration, not distance calibration. */
++  if (HAL_ADCEx_Calibration_Start(&hadc1) != HAL_OK)
++  {
++    ir_left_status = IR_LEFT_CALIBRATION_ERROR;
++    Error_Handler();
++  }
++  ir_left_status = IR_LEFT_NOT_READY;
+   /* HSI 8 MHz / (PSC + 1 = 8) gives one timer tick per microsecond. */
+   if ((HAL_RCC_GetHCLKFreq() != 8000000U) ||
+       (HAL_RCC_GetPCLK1Freq() != 8000000U))
+@@ -142,7 +178,8 @@
+ 
+     /* USER CODE BEGIN 3 */
+     Ultra_Publish(Ultra_Measure());
+-    /* A breakpoint on this line observes a completed, consistent sample.
++    IR_Left_Sample();
++    /* Break on HAL_Delay below to inspect both completed sensor samples.
+      * Do not single-step while the trigger or Echo pulse is in progress. */
+     HAL_Delay(ULTRA_INTERVAL_MS);
+   }
+@@ -157,6 +194,7 @@
+ {
+   RCC_OscInitTypeDef RCC_OscInitStruct = {0};
+   RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
++  RCC_PeriphCLKInitTypeDef PeriphClkInit = {0};
+ 
+   /** Initializes the RCC Oscillators according to the specified parameters
+   * in the RCC_OscInitTypeDef structure.
+@@ -183,6 +221,55 @@
+   {
+     Error_Handler();
+   }
++
++  /* APB2 = 8 MHz, ADC = APB2 / 2 = 4 MHz. */
++  PeriphClkInit.PeriphClockSelection = RCC_PERIPHCLK_ADC;
++  PeriphClkInit.AdcClockSelection = RCC_ADCPCLK2_DIV2;
++  if (HAL_RCCEx_PeriphCLKConfig(&PeriphClkInit) != HAL_OK)
++  {
++    ir_left_status = IR_LEFT_INIT_ERROR;
++    Error_Handler();
++  }
++}
++
++/**
++  * @brief ADC1 Initialization Function (left IR, PA0 / ADC1_IN0).
++  */
++static void MX_ADC1_Init(void)
++{
++  /* USER CODE BEGIN ADC1_Init 0 */
++  /* USER CODE END ADC1_Init 0 */
++  ADC_ChannelConfTypeDef sConfig = {0};
++  /* USER CODE BEGIN ADC1_Init 1 */
++  ir_left_status = IR_LEFT_INIT_ERROR;
++  /* USER CODE END ADC1_Init 1 */
++
++  hadc1.Instance = ADC1;
++  hadc1.Init.ScanConvMode = ADC_SCAN_DISABLE;
++  hadc1.Init.ContinuousConvMode = DISABLE;
++  hadc1.Init.DiscontinuousConvMode = DISABLE;
++  hadc1.Init.ExternalTrigConv = ADC_SOFTWARE_START;
++  hadc1.Init.DataAlign = ADC_DATAALIGN_RIGHT;
++  hadc1.Init.NbrOfConversion = 1;
++  if (HAL_ADC_Init(&hadc1) != HAL_OK)
++  {
++    Error_Handler();
++  }
++  sConfig.Channel = ADC_CHANNEL_0;
++  sConfig.Rank = ADC_REGULAR_RANK_1;
++  sConfig.SamplingTime = ADC_SAMPLETIME_239CYCLES_5;
++  if (HAL_ADC_ConfigChannel(&hadc1, &sConfig) != HAL_OK)
++  {
++    Error_Handler();
++  }
++  /* USER CODE BEGIN ADC1_Init 2 */
++  /* Long acquisition time for the 10k/10k divider and 100 nF filter.
++   * (239.5 + 12.5) / 4 MHz = 63 us per conversion. */
++  if (HAL_RCCEx_GetPeriphCLKFreq(RCC_PERIPHCLK_ADC) != 4000000U)
++  {
++    Error_Handler();
++  }
++  /* USER CODE END ADC1_Init 2 */
+ }
+ 
+ /**
+@@ -276,8 +363,8 @@
+   GPIO_InitStruct.Pull = GPIO_NOPULL;
+   HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
+ 
+-  /* IR signals may remain connected, but ADC measurement is a later step. */
+-  GPIO_InitStruct.Pin = GPIO_PIN_0 | GPIO_PIN_1;
++  /* Right IR stays analog but is not sampled in this test. PA0 is in ADC MSP. */
++  GPIO_InitStruct.Pin = GPIO_PIN_1;
+   GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
+   HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+ 
+@@ -367,6 +454,58 @@
+   }
+   ultra_updated_ms = HAL_GetTick();
+   ultra_sample_count++;
++}
++static void IR_Left_Sample(void)
++{
++  IrLeftStatus status = IR_LEFT_ADC_OK;
++  HAL_StatusTypeDef hal_status;
++  uint32_t raw = 0U;
++  uint32_t adc_mv = 0U;
++
++  hal_status = HAL_ADC_Start(&hadc1);
++  if (hal_status != HAL_OK)
++  {
++    status = IR_LEFT_START_ERROR;
++  }
++  else
++  {
++    hal_status = HAL_ADC_PollForConversion(&hadc1, IR_ADC_TIMEOUT_MS);
++    if (hal_status == HAL_OK)
++    {
++      raw = HAL_ADC_GetValue(&hadc1);
++      if (raw > IR_ADC_FULL_SCALE)
++      {
++        status = IR_LEFT_ADC_ERROR;
++      }
++    }
++    else
++    {
++      status = (hal_status == HAL_TIMEOUT) ? IR_LEFT_TIMEOUT : IR_LEFT_ADC_ERROR;
++    }
++  }
++
++  /* Stop after success or failure, so a timed-out conversion cannot become
++   * a stale sample on the next attempt. */
++  if (HAL_ADC_Stop(&hadc1) != HAL_OK)
++  {
++    status = IR_LEFT_STOP_ERROR;
++  }
++  if (status == IR_LEFT_ADC_OK)
++  {
++    adc_mv = (raw * IR_ADC_REFERENCE_MV + IR_ADC_FULL_SCALE / 2U) / IR_ADC_FULL_SCALE;
++  }
++  else
++  {
++    raw = 0U;
++    ir_left_error_count++;
++  }
++  ir_left_raw = raw;
++  ir_left_adc_mv = adc_mv;
++  /* Equal 10k resistors give V_ADC = V_sensor / 2 (nominal). */
++  ir_left_sensor_mv = adc_mv * 2U;
++  ir_left_status = status;
++  ir_left_updated_ms = HAL_GetTick();
++  ir_left_sample_count++;
+ }
+ /* USER CODE END 4 */
+ 
+--- before/Core/Src/stm32f1xx_hal_msp.c
++++ after/Core/Src/stm32f1xx_hal_msp.c
+@@ -81,6 +81,36 @@
+   /* USER CODE END MspInit 1 */
+ }
+ 
++void HAL_ADC_MspInit(ADC_HandleTypeDef* hadc)
++{
++  GPIO_InitTypeDef GPIO_InitStruct = {0};
++  if (hadc->Instance == ADC1)
++  {
++    /* USER CODE BEGIN ADC1_MspInit 0 */
++    /* USER CODE END ADC1_MspInit 0 */
++    __HAL_RCC_ADC1_CLK_ENABLE();
++    __HAL_RCC_GPIOA_CLK_ENABLE();
++    GPIO_InitStruct.Pin = GPIO_PIN_0;
++    GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
++    HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
++    /* USER CODE BEGIN ADC1_MspInit 1 */
++    /* USER CODE END ADC1_MspInit 1 */
++  }
++}
++
++void HAL_ADC_MspDeInit(ADC_HandleTypeDef* hadc)
++{
++  if (hadc->Instance == ADC1)
++  {
++    /* USER CODE BEGIN ADC1_MspDeInit 0 */
++    /* USER CODE END ADC1_MspDeInit 0 */
++    __HAL_RCC_ADC1_CLK_DISABLE();
++    HAL_GPIO_DeInit(GPIOA, GPIO_PIN_0);
++    /* USER CODE BEGIN ADC1_MspDeInit 1 */
++    /* USER CODE END ADC1_MspDeInit 1 */
++  }
++}
++
+ /**
+   * @brief TIM_Base MSP Initialization
+   * This function configures the hardware resources used in this example
+--- before/Core/Inc/stm32f1xx_hal_conf.h
++++ after/Core/Inc/stm32f1xx_hal_conf.h
+@@ -34,7 +34,7 @@
+   */
+ 
+ #define HAL_MODULE_ENABLED
+-  /*#define HAL_ADC_MODULE_ENABLED   */
++#define HAL_ADC_MODULE_ENABLED
+ /*#define HAL_CRYP_MODULE_ENABLED   */
+ /*#define HAL_CAN_MODULE_ENABLED   */
+ /*#define HAL_CAN_LEGACY_MODULE_ENABLED   */
+--- before/RC_Car_F103RB.ioc
++++ after/RC_Car_F103RB.ioc
+@@ -11,10 +11,11 @@
+ Mcu.IP1=RCC
+ Mcu.IP2=SYS
+ Mcu.IP3=TIM4
+-Mcu.IPNb=4
++Mcu.IP4=ADC1
++Mcu.IPNb=5
+ Mcu.Name=STM32F103R(8-B)Tx
+ Mcu.Package=LQFP64
+-Mcu.Pin0=PA0
++Mcu.Pin0=PA0-WKUP
+ Mcu.Pin1=PA1
+ Mcu.Pin2=PA13
+ Mcu.Pin3=PA14
+@@ -87,11 +88,11 @@
+ ProjectManager.UAScriptAfterPath=
+ ProjectManager.UAScriptBeforePath=
+ ProjectManager.UnderRoot=true
+-ProjectManager.functionlistsort=1-SystemClock_Config-RCC-false-HAL-false,2-MX_GPIO_Init-GPIO-false-HAL-true,3-MX_TIM4_Init-TIM4-false-HAL-true
++ProjectManager.functionlistsort=1-SystemClock_Config-RCC-false-HAL-false,2-MX_GPIO_Init-GPIO-false-HAL-true,3-MX_TIM4_Init-TIM4-false-HAL-true,4-MX_ADC1_Init-ADC1-false-HAL-true
+ RCC.APB1Freq_Value=8000000
+ RCC.APB2Freq_Value=8000000
+ RCC.FamilyName=M
+-RCC.IPParameters=APB1Freq_Value,APB2Freq_Value,FamilyName,PLLCLKFreq_Value,PLLMCOFreq_Value,TimSysFreq_Value
++RCC.IPParameters=ADCFreqValue,ADCPresc,APB1Freq_Value,APB2Freq_Value,FamilyName,PLLCLKFreq_Value,PLLMCOFreq_Value,TimSysFreq_Value
+ RCC.PLLCLKFreq_Value=8000000
+ RCC.PLLMCOFreq_Value=4000000
+ RCC.TimSysFreq_Value=8000000
+@@ -100,7 +101,8 @@
+ VP_TIM4_VS_ClockSourceINT.Mode=Internal
+ VP_TIM4_VS_ClockSourceINT.Signal=TIM4_VS_ClockSourceINT
+ board=custom
+-PA0.Signal=GPIO_Analog
++PA0-WKUP.Mode=IN0
++PA0-WKUP.Signal=ADCx_IN0
+ PA1.Signal=GPIO_Analog
+ PB5.GPIOParameters=GPIO_Label
+ PB5.GPIO_Label=ULTRA_TRIG
+@@ -113,3 +115,12 @@
+ TIM4.IPParameters=Prescaler,Period
+ TIM4.Period=65535
+ TIM4.Prescaler=7
++ADC1.Channel-0\#ChannelRegularConversion=ADC_CHANNEL_0
++ADC1.Rank-0\#ChannelRegularConversion=1
++ADC1.SamplingTime-0\#ChannelRegularConversion=ADC_SAMPLETIME_239CYCLES_5
++ADC1.master=1
++ADC1.IPParameters=Rank-0\#ChannelRegularConversion,SamplingTime-0\#ChannelRegularConversion,Channel-0\#ChannelRegularConversion,master
++RCC.ADCFreqValue=4000000
++RCC.ADCPresc=RCC_ADCPCLK2_DIV2
++SH.ADCx_IN0.0=ADC1_IN0,IN0
++SH.ADCx_IN0.ConfNb=1
+--- before/Debug/Drivers/STM32F1xx_HAL_Driver/Src/subdir.mk
++++ after/Debug/Drivers/STM32F1xx_HAL_Driver/Src/subdir.mk
+@@ -4,49 +4,55 @@
+ ################################################################################
+ 
+ # Add inputs and outputs from these tool invocations to the build variables 
+-C_SRCS += \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c \
+-../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c \
++C_SRCS += \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c \
++../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c \
+ ../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c 
+ 
+-OBJS += \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.o \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.o \
++OBJS += \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.o \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.o \
+ ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.o 
+ 
+-C_DEPS += \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.d \
+-./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.d \
++C_DEPS += \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.d \
++./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.d \
+ ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.d 
+ 
+ 
+@@ -57,7 +63,7 @@
+ clean: clean-Drivers-2f-STM32F1xx_HAL_Driver-2f-Src
+ 
+ clean-Drivers-2f-STM32F1xx_HAL_Driver-2f-Src:
+-	-$(RM) ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.su
++	-$(RM) ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.su ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.cyclo ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.d ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.o ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.su
+ 
+ .PHONY: clean-Drivers-2f-STM32F1xx_HAL_Driver-2f-Src
+ 
+--- before/Debug/objects.list
++++ after/Debug/objects.list
+@@ -18,3 +18,5 @@
+ "./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.o"
+ "./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.o"
+ "./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.o"
++"./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.o"
++"./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.o"

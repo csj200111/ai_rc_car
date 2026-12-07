@@ -1,0 +1,3 @@
+PASS startup, ARM, stable direction, 25/50%, STOP, timeout, invalid/UART and restart rules
+PASS missing/unexpected direction, unused EN, stopped EN and latched fault rejection
+PASS sync/UART readiness/invalid duty stop and EN-before-direction ordering

@@ -1,0 +1,33 @@
+{
+    "stop_probe_attempts":  3,
+    "command":  "AUTO START",
+    "stop_reason":  "client_fault",
+    "result":  "stop_unconfirmed",
+    "created_utc":  "2026-12-07T09:31:31.1446590Z",
+    "trial_id":  "d3cc6453f46743849a3b0a368142e13b",
+    "first_drive_write_ms":  null,
+    "stop_probe_sequence":  6,
+    "drive_ack_ms":  null,
+    "stop_ack_method":  null,
+    "mode":  "automatic",
+    "continuous":  true,
+    "requested_window_ms":  null,
+    "first_drive_sequence":  null,
+    "session":  3029643792,
+    "stop_sequence":  5,
+    "key_ms":  25533,
+    "stop_requested_ms":  26233,
+    "board_replies":  [
+
+                      ],
+    "last_write_sequence":  5,
+    "finished_ms":  27747,
+    "stop_probe_write_ms":  27296,
+    "stop_ack_ms":  null,
+    "stop_fault_detail":  "Radio acknowledgement timeout.",
+    "timing_note":  "PC write/receive times, not physical motor-on time. No speed is inferred.",
+    "stop_write_ms":  26233,
+    "schema":  1,
+    "stop_probe_queued":  false,
+    "board_replies_dropped":  0
+}

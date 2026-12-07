@@ -1,0 +1,3 @@
+make: Entering directory 'C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/TriCore Debug (TASKING)'
+make: *** No rule to make target '"../Libraries/iLLD/TC27D/Tricore/_PinMap/IfxAsclin_PinMap.c"', needed by '"Libraries/iLLD/TC27D/Tricore/_PinMap/IfxAsclin_PinMap.src"'.  Stop.
+make: Leaving directory 'C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/TriCore Debug (TASKING)'

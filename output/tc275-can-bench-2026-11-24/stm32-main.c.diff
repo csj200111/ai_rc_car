@@ -1,0 +1,35 @@
+--- stm32-main.c.before
++++ stm32-main.c
+@@ -21,6 +21,7 @@
+ 
+ /* Private includes ----------------------------------------------------------*/
+ /* USER CODE BEGIN Includes */
++#include "CanBenchStm32.h"
+ 
+ /* USER CODE END Includes */
+ 
+@@ -185,7 +186,8 @@
+   {
+     Error_Handler();
+   }
+-  HAL_Delay(100U);
++  CANBench_Init();
++  CANBench_Wait(100U);
+   /* USER CODE END 2 */
+ 
+   /* Infinite loop */
+@@ -195,11 +197,12 @@
+     /* USER CODE END WHILE */
+ 
+     /* USER CODE BEGIN 3 */
++    CANBench_Service();
+     Ultra_Publish(Ultra_Measure());
+     IR_SampleBoth();
+-    /* Break on HAL_Delay below to inspect the completed ultrasonic and both IR samples.
++    /* Use Live Expressions for samples; halting this CPU also pauses CAN updates.
+      * Do not single-step while the trigger or Echo pulse is in progress. */
+-    HAL_Delay(ULTRA_INTERVAL_MS);
++    CANBench_Wait(ULTRA_INTERVAL_MS);
+   }
+   /* USER CODE END 3 */
+ }

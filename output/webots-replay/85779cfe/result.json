@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": {
+    "correct_model_steps": true,
+    "correct_interval": true,
+    "task_horizon": true,
+    "initial_stop": true,
+    "matches_development": true,
+    "seeded_replay": true,
+    "case_change_stops": true,
+    "matches_additional": true,
+    "no_auto_restart": true,
+    "manual_stop": true,
+    "weights_unchanged": true
+  },
+  "model": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-preview\\c3d0bf53\\ppo-continued.zip",
+  "model_sha256": "cddfa6268bf1cb30d91d0ef050d2d925d8bd88d259bafe236ca910c11a90a403"
+}

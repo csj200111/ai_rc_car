@@ -1,0 +1,21 @@
+{
+    "timing_note":  "PC write/receive times, not physical motor-on time. No speed is inferred.",
+    "first_drive_write_ms":  389208,
+    "command":  "DRIVE L 60",
+    "drive_ack_ms":  389365,
+    "created_utc":  "2026-12-04T11:01:48.3013723Z",
+    "last_write_sequence":  15,
+    "finished_ms":  391353,
+    "schema":  1,
+    "trial_id":  "9b1e974b63be490980f52c7ed0677cd6",
+    "stop_write_ms":  391213,
+    "stop_sequence":  15,
+    "stop_reason":  "duration_elapsed",
+    "stop_requested_ms":  391213,
+    "requested_window_ms":  2000,
+    "stop_ack_ms":  391353,
+    "key_ms":  389005,
+    "first_drive_sequence":  6,
+    "result":  "timed_stop_confirmed",
+    "session":  2586525869
+}

@@ -1,0 +1,132 @@
+{
+  "simulator": "Webots",
+  "preview_only": true,
+  "checks": {
+    "initial_stop": true,
+    "front_obstacle_distance": true,
+    "sensors_finite": true,
+    "F": true,
+    "F_stop_torque": true,
+    "L": false,
+    "L_stop_torque": true,
+    "R": false,
+    "R_stop_torque": true
+  },
+  "sensors_m": {
+    "US_proxy": 0.5385442939919989,
+    "IL_proxy": 1.4627566318873062,
+    "IR_proxy": 1.4627566318873062
+  },
+  "F": {
+    "start": {
+      "xyz": [
+        -5.638935273198882e-18,
+        4.885596789020293e-13,
+        0.03240031550888175
+      ],
+      "yaw": -2.466951304498261e-17
+    },
+    "end": {
+      "xyz": [
+        0.19496312554434708,
+        3.578333461990031e-13,
+        0.03240033039999999
+      ],
+      "yaw": -6.863986928319693e-13
+    },
+    "delta_yaw": -6.863740233189244e-13,
+    "motor_commands": {
+      "FL": {
+        "rad_s": 4.0,
+        "torque_limit_nm": 0.08
+      },
+      "FR": {
+        "rad_s": 4.0,
+        "torque_limit_nm": 0.08
+      },
+      "RL": {
+        "rad_s": 4.0,
+        "torque_limit_nm": 0.08
+      },
+      "RR": {
+        "rad_s": 4.0,
+        "torque_limit_nm": 0.08
+      }
+    }
+  },
+  "L": {
+    "start": {
+      "xyz": [
+        -4.7944174319847305e-18,
+        4.885675888988104e-13,
+        0.03240031550888175
+      ],
+      "yaw": 1.22754412040671e-16
+    },
+    "end": {
+      "xyz": [
+        0.19352657483798003,
+        7.416843507925521e-07,
+        0.03240033040000446
+      ],
+      "yaw": 3.5058095922683426e-06
+    },
+    "delta_yaw": 3.5058095921455876e-06,
+    "motor_commands": {
+      "FL": {
+        "rad_s": 0.0,
+        "torque_limit_nm": 0.0
+      },
+      "FR": {
+        "rad_s": 4.0,
+        "torque_limit_nm": 0.08
+      },
+      "RL": {
+        "rad_s": 0.0,
+        "torque_limit_nm": 0.0
+      },
+      "RR": {
+        "rad_s": 4.0,
+        "torque_limit_nm": 0.08
+      }
+    }
+  },
+  "R": {
+    "start": {
+      "xyz": [
+        -5.31200799753887e-18,
+        4.88574310131428e-13,
+        0.03240031550888175
+      ],
+      "yaw": 1.7492310686471897e-16
+    },
+    "end": {
+      "xyz": [
+        0.1935265748588952,
+        -7.416838338967499e-07,
+        0.03240033039999552
+      ],
+      "yaw": -3.505807935599882e-06
+    },
+    "delta_yaw": -3.505807935774805e-06,
+    "motor_commands": {
+      "FL": {
+        "rad_s": 4.0,
+        "torque_limit_nm": 0.08
+      },
+      "FR": {
+        "rad_s": 0.0,
+        "torque_limit_nm": 0.0
+      },
+      "RL": {
+        "rad_s": 4.0,
+        "torque_limit_nm": 0.08
+      },
+      "RR": {
+        "rad_s": 0.0,
+        "torque_limit_nm": 0.0
+      }
+    }
+  },
+  "passed": false
+}

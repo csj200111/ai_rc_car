@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="com.rt.hightec.agent.launcher.launchConfigurationType">
+    <stringAttribute key="ACC_HW" value="DAS JDS AURIX LITE KIT V1.1 LK8V9XX9"/>
+    <stringAttribute key="ADDITIONAL_AGENT_OPTIONS" value=""/>
+    <booleanAttribute key="ENABLE_AGENTLOG" value="false"/>
+    <booleanAttribute key="ENABLE_FLASHING" value="true"/>
+    <booleanAttribute key="ENABLE_STOPPING" value="true"/>
+    <stringAttribute key="EXECUTABLE_PATH" value="C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf"/>
+    <stringAttribute key="PPU_ELF_PATH" value=""/>
+    <stringAttribute key="STOP_FUNCTION" value="core0_main"/>
+    <stringAttribute key="SVD" value="C:/Infineon/AURIX-Studio-1.10.40/build_system/bundled-artefacts-repo/svd/tc27xdpd/1.2-3/device.svd"/>
+    <stringAttribute key="org.eclipse.cdt.launch.PROJECT_ATTR" value="TC275_test"/>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/TC275_test"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="4"/>
+    </listAttribute>
+    <stringAttribute key="org.eclipse.debug.ui.ATTR_LOCATION" value="/TC275_test/TC275_test TriCore Debug (TASKING).launch"/>
+    <stringAttribute key="org.eclipse.debug.ui.ATTR_PROJECT_NAME" value="TC275_test"/>
+    <booleanAttribute key="org.eclipse.debug.ui.ATTR_SHARED" value="true"/>
+    <stringAttribute key="org.eclipse.tcf.debug.MemoryMap" value="[{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;b02a2752-2a2c-43c1-8d81-f8c2df2efaf9&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;d1361783-11f3-48e7-8e3c-f178d18e934c&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;75cb1797-6275-4361-8746-1e5f11413c48&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 0: CPU0 TriCore 1.6E&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;f1e9fbc6-ee26-4770-b242-c82d466c88f3&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;200ab8e0-720f-4e8a-bcd9-552c606f3661&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 0: CPU0 TriCore 1.6E&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;52188139-9c6a-4580-a912-bc55c2804147&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;185d23d9-521e-4a8a-b100-451d09413672&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 0: CPU0 TriCore 1.6E&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;692d6952-ef4d-4166-ac48-afc54879fb76&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 1: CPU1 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;ece1a428-7aba-4600-9d7a-a3f52f9108b2&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;6d4aad95-92ce-4d11-be83-9059881fd8dd&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 0: CPU0 TriCore 1.6E&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;b6677677-2b9a-4d97-8cde-53e492eb7b8f&quot;},{&quot;FileName&quot;:&quot;C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V1.1 LK8V9XX9/Core 1: CPU1 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;de9c489a-de81-4e3a-998f-d579cf9a3008&quot;}]"/>
+    <stringAttribute key="org.eclipse.tcf.debug.PeerID" value="TCP:127.0.0.1:1534"/>
+    <stringAttribute key="org.eclipse.tcf.debug.ProjectName" value="TC275_test"/>
+    <booleanAttribute key="org.eclipse.tcf.debug.RunLocalAgent" value="false"/>
+    <booleanAttribute key="org.eclipse.tcf.debug.RunLocalServer" value="false"/>
+    <booleanAttribute key="org.eclipse.tcf.debug.UseLocalAgent" value="false"/>
+    <stringAttribute key="org.eclipse.tcf.debug.executable_name" value="C:/Users/csj20/AURIX-v1.10.40-workspace/RC_Car/tc275/TriCore Debug (TASKING)/TC275_test.elf"/>
+    <stringAttribute key="sessionID" value="577e5098-7845-4178-b5cd-1faeb938fea6"/>
+</launchConfiguration>

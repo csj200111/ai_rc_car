@@ -1,0 +1,35 @@
+{
+  "model": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-preview\\c3d0bf53\\ppo-continued.zip",
+  "model_sha256": "cddfa6268bf1cb30d91d0ef050d2d925d8bd88d259bafe236ca910c11a90a403",
+  "layers": [
+    19,
+    32,
+    32,
+    4
+  ],
+  "weight_parameters": 1828,
+  "weight_bytes": 7312,
+  "workspace_bytes": 348,
+  "action_interval_ms": 224,
+  "training_contract": {
+    "scenario_set": "randomized",
+    "scenario_revision": 1,
+    "scenario_sha256": "2a720c9d621ddfbab7df26777be9176ee07d9c97e6654571a22cd265b4c11963",
+    "guard_profile": "proximity_v2",
+    "action_interval_ms": 224,
+    "episode_steps": 300,
+    "episode_duration_ms": 67200,
+    "entropy_coef": 0.005,
+    "settle_ms": 150,
+    "turn_limit_ms": 1500,
+    "turn_limit_enabled": false,
+    "reward": "clearance_v4",
+    "shaping_gamma": 0.99,
+    "goal_mode": "x_progress",
+    "goal_radius_margin_m": null
+  },
+  "firmware_guard": "strict AP_Guard + AP_TURN_LIMIT_MS",
+  "default_mode": "shadow",
+  "target_build": false,
+  "target_runtime_measured": false
+}

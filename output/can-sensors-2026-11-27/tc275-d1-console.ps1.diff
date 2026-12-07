@@ -1,0 +1,23 @@
+--- tc275-d1-console.ps1.before
++++ tc275-d1-console.ps1
+@@ -29,10 +29,10 @@
+     $serialLink.DiscardInBuffer()
+     $serialLink.DiscardOutBuffer()
+     $serialLink.Write("`nSTOP`nMOTOR A`nSTATUS`n")
+-    Write-Host 'B2 CAN bench. Motor battery OFF. Firmware blocks motor ARM/PWM (E6=no CAN, E7=test-only data).'
++    Write-Host 'B3 CAN sensors. Motor battery OFF. Motor ARM/PWM blocked (E6=no CAN, E7=drive permission unavailable).'
+     Write-Host 'A=front left  B=front right  D=both front  L=rear left  R=rear right  H=both rear  F=all four'
+     Write-Host 'Selection stops ALL motors. K queries CAN. 5 checks rejection; keep motor battery disconnected.'
+-    Write-Host 'K=CAN status  2/5=verify motor rejection  0/S=STOP  T=silence  C=resume WITHOUT ARM  X=bad command  Q=quit'
++    Write-Host 'K=CAN status  V=sensor snapshot  2/5=verify motor rejection  0/S=STOP  T=silence  C=resume WITHOUT ARM  X=bad command  Q=quit'
+     Write-Host 'Commands repeat every 200 ms. MA/MB/MAB/MRL/MRR/MRB/MALL=selected motor(s), D=duty, A=armed, E=reason.'
+     while (-not $done) {
+         if ([Console]::KeyAvailable) {
+@@ -69,6 +69,7 @@
+                     }
+                 }
+                 { $_ -in '0', 'S' } { $command = 'STOP'; $quiet = $false; $nextSendMs = 0; Write-Host 'STOP all' }
++                'V' { $serialLink.Write("SENSORS`n"); Write-Host 'Sensor snapshot: US=mm, IL/IR=ADC counts. R=raw, F=median, S=status, V=valid sample/filter, E=health, Q=sequence.' }
+                 'K' { $serialLink.Write("STATUS`n"); Write-Host 'Request CAN status (CAN L1 E0 = fresh test link; motors remain locked).' }
+                 'T' { $quiet = $true; Write-Host 'Silent: output must stop after 1 second. Then C tests no automatic restart.' }
+                 'C' { $quiet = $false; $nextSendMs = 0; Write-Host 'Repeating previous command WITHOUT ARM.' }

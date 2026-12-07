@@ -1,0 +1,7 @@
+{
+  "passed": false,
+  "fit": {},
+  "trials": {},
+  "history": [],
+  "error": "FileNotFoundError(2, 'No such file or directory')"
+}

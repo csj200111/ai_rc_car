@@ -1,0 +1,49 @@
+#VRML_SIM R2027a utf8
+EXTERNPROTO "../protos/RcCar.proto"
+WorldInfo {
+  basicTimeStep 16
+  coordinateSystem "ENU"
+  randomSeed 7
+  contactProperties [ ContactProperties {
+    material1 "tire" material2 "floor"
+    coulombFriction [ 0.6 ]
+    bounce 0
+    bumpSound "" rollSound "" slideSound ""
+  } ]
+}
+Viewpoint {
+  orientation 0.345883684 -0.540485670 -0.766967873 4.947810560
+  position -0.780806917 -1.180745829 1.427970348
+}
+Background { skyColor [ 0.84 0.89 0.95 ] }
+DirectionalLight { direction -0.5 -0.5 -1 intensity 1 }
+Solid {
+  translation 0 0 -0.025
+  name "floor"
+  contactMaterial "floor"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.66 0.69 0.71 roughness 1 metalness 0 }
+    geometry DEF FLOOR Box { size 3 3 0.05 }
+  } ]
+  boundingObject USE FLOOR
+}
+DEF OBSTACLE_NODE Solid {
+  translation 0.75 0 0.125
+  name "front obstacle"
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.8 0.23 0.13 roughness 1 metalness 0 }
+    geometry DEF OBSTACLE Box { size 0.14 0.45 0.25 }
+  } ]
+  boundingObject USE OBSTACLE
+}
+# Visual goal marker only: no collision geometry.
+Transform {
+  translation 1.2 0 0.001
+  children [ Shape {
+    appearance PBRAppearance { baseColor 0.1 0.65 0.25 roughness 1 metalness 0 }
+    geometry Box { size 0.008 2.6 0.001 }
+  } ]
+}
+DEF CAR RcCar {
+  controller "rc_car_replay"
+}

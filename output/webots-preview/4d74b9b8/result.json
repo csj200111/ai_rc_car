@@ -1,0 +1,829 @@
+{
+  "passed": true,
+  "checks": {
+    "weights_changed": true,
+    "finite_weights": true,
+    "save_load_equal": true,
+    "step_count": true,
+    "contract_saved": true
+  },
+  "training_contract": {
+    "scenario_set": "staggered",
+    "scenario_revision": 2,
+    "guard_profile": "proximity_v2",
+    "action_interval_ms": 224,
+    "episode_steps": 300,
+    "episode_duration_ms": 67200,
+    "entropy_coef": 0.02,
+    "settle_ms": 150,
+    "turn_limit_ms": 1500,
+    "turn_limit_enabled": false,
+    "reward": "navigation_v3",
+    "shaping_gamma": 0.99,
+    "goal_mode": "x_progress",
+    "goal_radius_margin_m": null
+  },
+  "initial_evaluation": {
+    "successes": 4,
+    "episodes": [
+      {
+        "case_id": 0,
+        "reason": "boundary",
+        "steps": 109,
+        "success": false,
+        "return": -35.390729320999995,
+        "final_x_m": 4.734097260285344,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": {
+          "time_ms": 24352,
+          "requested_action": 1,
+          "previous_applied": 1,
+          "reason": "boundary",
+          "channels": [
+            [
+              2000,
+              2000,
+              1,
+              2,
+              0,
+              0,
+              224
+            ],
+            [
+              250,
+              250,
+              1,
+              2,
+              0,
+              0,
+              224
+            ],
+            [
+              250,
+              250,
+              1,
+              2,
+              0,
+              0,
+              224
+            ]
+          ],
+          "sensor_distance_m": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "ir_coverage": [
+            "assumed_outside_range",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            4.734097260285344,
+            -5.2017059822241,
+            0.0324003303997717
+          ]
+        }
+      },
+      {
+        "case_id": 1,
+        "reason": "goal",
+        "steps": 83,
+        "success": true,
+        "return": -10.299944619000001,
+        "final_x_m": 4.860324957257451,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 2,
+        "reason": "sensor",
+        "steps": 63,
+        "success": false,
+        "return": -16.758217787999996,
+        "final_x_m": 3.2195796257222526,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated",
+          "invalid_distance"
+        ],
+        "stop": {
+          "time_ms": 14016,
+          "requested_action": 1,
+          "previous_applied": 1,
+          "reason": "sensor",
+          "channels": [
+            [
+              1180,
+              1180,
+              1,
+              2,
+              0,
+              0,
+              132
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              3,
+              132
+            ],
+            [
+              282,
+              282,
+              1,
+              2,
+              0,
+              0,
+              132
+            ]
+          ],
+          "sensor_distance_m": [
+            1.1798245985737874,
+            0.08750946737797888,
+            1.2312557467114176
+          ],
+          "ir_coverage": [
+            "invalid_distance",
+            "assumed_outside_range"
+          ],
+          "position_m": [
+            3.2195796257222526,
+            -1.8273945822046676,
+            0.03239954735121946
+          ]
+        }
+      },
+      {
+        "case_id": 3,
+        "reason": "goal",
+        "steps": 83,
+        "success": true,
+        "return": -10.299944619000001,
+        "final_x_m": 4.860324957257477,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 4,
+        "reason": "goal",
+        "steps": 13,
+        "success": true,
+        "return": 9.074592298999999,
+        "final_x_m": 1.1352455518716944,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 5,
+        "reason": "goal",
+        "steps": 16,
+        "success": true,
+        "return": 8.638815387,
+        "final_x_m": 1.415278015069747,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      }
+    ]
+  },
+  "bootstrap": {
+    "method": "train_only_clearance_path_and_clear_controls",
+    "samples": 2355,
+    "action_counts": [
+      0.0,
+      1527.0,
+      426.0,
+      402.0
+    ],
+    "complete_demos": 36,
+    "total_demos": 36,
+    "records": [
+      {
+        "case_id": 0,
+        "kind": "staggered",
+        "seed": 80000,
+        "reason": "goal",
+        "steps": 114,
+        "complete": true
+      },
+      {
+        "case_id": 0,
+        "kind": "staggered",
+        "seed": 80001,
+        "reason": "goal",
+        "steps": 114,
+        "complete": true
+      },
+      {
+        "case_id": 0,
+        "kind": "staggered",
+        "seed": 80002,
+        "reason": "goal",
+        "steps": 114,
+        "complete": true
+      },
+      {
+        "case_id": 1,
+        "kind": "staggered",
+        "seed": 80010,
+        "reason": "goal",
+        "steps": 118,
+        "complete": true
+      },
+      {
+        "case_id": 1,
+        "kind": "staggered",
+        "seed": 80011,
+        "reason": "goal",
+        "steps": 118,
+        "complete": true
+      },
+      {
+        "case_id": 1,
+        "kind": "staggered",
+        "seed": 80012,
+        "reason": "goal",
+        "steps": 118,
+        "complete": true
+      },
+      {
+        "case_id": 2,
+        "kind": "staggered",
+        "seed": 80020,
+        "reason": "goal",
+        "steps": 111,
+        "complete": true
+      },
+      {
+        "case_id": 2,
+        "kind": "staggered",
+        "seed": 80021,
+        "reason": "goal",
+        "steps": 111,
+        "complete": true
+      },
+      {
+        "case_id": 2,
+        "kind": "staggered",
+        "seed": 80022,
+        "reason": "goal",
+        "steps": 111,
+        "complete": true
+      },
+      {
+        "case_id": 3,
+        "kind": "staggered",
+        "seed": 80030,
+        "reason": "goal",
+        "steps": 116,
+        "complete": true
+      },
+      {
+        "case_id": 3,
+        "kind": "staggered",
+        "seed": 80031,
+        "reason": "goal",
+        "steps": 116,
+        "complete": true
+      },
+      {
+        "case_id": 3,
+        "kind": "staggered",
+        "seed": 80032,
+        "reason": "goal",
+        "steps": 116,
+        "complete": true
+      },
+      {
+        "case_id": 4,
+        "kind": "staggered",
+        "seed": 80040,
+        "reason": "goal",
+        "steps": 119,
+        "complete": true
+      },
+      {
+        "case_id": 4,
+        "kind": "staggered",
+        "seed": 80041,
+        "reason": "goal",
+        "steps": 119,
+        "complete": true
+      },
+      {
+        "case_id": 4,
+        "kind": "staggered",
+        "seed": 80042,
+        "reason": "goal",
+        "steps": 119,
+        "complete": true
+      },
+      {
+        "case_id": 5,
+        "kind": "staggered",
+        "seed": 80050,
+        "reason": "goal",
+        "steps": 116,
+        "complete": true
+      },
+      {
+        "case_id": 5,
+        "kind": "staggered",
+        "seed": 80051,
+        "reason": "goal",
+        "steps": 116,
+        "complete": true
+      },
+      {
+        "case_id": 5,
+        "kind": "staggered",
+        "seed": 80052,
+        "reason": "goal",
+        "steps": 116,
+        "complete": true
+      },
+      {
+        "case_id": 6,
+        "kind": "clear",
+        "seed": 80060,
+        "reason": "goal",
+        "steps": 10,
+        "complete": true
+      },
+      {
+        "case_id": 6,
+        "kind": "clear",
+        "seed": 80061,
+        "reason": "goal",
+        "steps": 10,
+        "complete": true
+      },
+      {
+        "case_id": 6,
+        "kind": "clear",
+        "seed": 80062,
+        "reason": "goal",
+        "steps": 10,
+        "complete": true
+      },
+      {
+        "case_id": 7,
+        "kind": "clear",
+        "seed": 80070,
+        "reason": "goal",
+        "steps": 12,
+        "complete": true
+      },
+      {
+        "case_id": 7,
+        "kind": "clear",
+        "seed": 80071,
+        "reason": "goal",
+        "steps": 12,
+        "complete": true
+      },
+      {
+        "case_id": 7,
+        "kind": "clear",
+        "seed": 80072,
+        "reason": "goal",
+        "steps": 12,
+        "complete": true
+      },
+      {
+        "case_id": 8,
+        "kind": "clear",
+        "seed": 80080,
+        "reason": "goal",
+        "steps": 14,
+        "complete": true
+      },
+      {
+        "case_id": 8,
+        "kind": "clear",
+        "seed": 80081,
+        "reason": "goal",
+        "steps": 14,
+        "complete": true
+      },
+      {
+        "case_id": 8,
+        "kind": "clear",
+        "seed": 80082,
+        "reason": "goal",
+        "steps": 14,
+        "complete": true
+      },
+      {
+        "case_id": 9,
+        "kind": "clear",
+        "seed": 80090,
+        "reason": "goal",
+        "steps": 16,
+        "complete": true
+      },
+      {
+        "case_id": 9,
+        "kind": "clear",
+        "seed": 80091,
+        "reason": "goal",
+        "steps": 16,
+        "complete": true
+      },
+      {
+        "case_id": 9,
+        "kind": "clear",
+        "seed": 80092,
+        "reason": "goal",
+        "steps": 16,
+        "complete": true
+      },
+      {
+        "case_id": 10,
+        "kind": "clear",
+        "seed": 80100,
+        "reason": "goal",
+        "steps": 18,
+        "complete": true
+      },
+      {
+        "case_id": 10,
+        "kind": "clear",
+        "seed": 80101,
+        "reason": "goal",
+        "steps": 18,
+        "complete": true
+      },
+      {
+        "case_id": 10,
+        "kind": "clear",
+        "seed": 80102,
+        "reason": "goal",
+        "steps": 18,
+        "complete": true
+      },
+      {
+        "case_id": 11,
+        "kind": "clear",
+        "seed": 80110,
+        "reason": "goal",
+        "steps": 21,
+        "complete": true
+      },
+      {
+        "case_id": 11,
+        "kind": "clear",
+        "seed": 80111,
+        "reason": "goal",
+        "steps": 21,
+        "complete": true
+      },
+      {
+        "case_id": 11,
+        "kind": "clear",
+        "seed": 80112,
+        "reason": "goal",
+        "steps": 21,
+        "complete": true
+      }
+    ],
+    "critic_unchanged": true,
+    "note": "World geometry labels offline demonstrations only; no planner at policy evaluation or replay. Failed traces contribute only safe prefixes."
+  },
+  "bootstrap_evaluation": {
+    "successes": 2,
+    "episodes": [
+      {
+        "case_id": 0,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -30.77980996199999,
+        "final_x_m": 0.23080437619951774,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 1,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -30.53980996199999,
+        "final_x_m": 0.2308043761995052,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 2,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -30.77980996199999,
+        "final_x_m": 0.23080437619951272,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 3,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -30.53980996199999,
+        "final_x_m": 0.23080437619951127,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 4,
+        "reason": "goal",
+        "steps": 13,
+        "success": true,
+        "return": 9.074592298999999,
+        "final_x_m": 1.1352455518716944,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 5,
+        "reason": "goal",
+        "steps": 16,
+        "success": true,
+        "return": 8.638815387,
+        "final_x_m": 1.4152780150697466,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      }
+    ]
+  },
+  "ppo_optimizer_moments_reset": true,
+  "initial_steps": 197632,
+  "additional_steps": 16384,
+  "training_steps": 214016,
+  "resume_model": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-preview\\c679d597\\ppo-continued.zip",
+  "resume_sha256": "712fa496119d5a057812e4e70f46347c3ba59f9c0e1cb1fb7e1e2b98d0407e56",
+  "model": "C:\\Users\\csj20\\AURIX-v1.10.40-workspace\\RC_Car\\output\\webots-preview\\4d74b9b8\\ppo-continued.zip",
+  "device": "cpu",
+  "seed": 20261205,
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "numpy": "2.5.5"
+  },
+  "source_sha256": {
+    "simulation/webots/vehicle.json": "4eed75c9917cac9f0f9bb35a009f7f19f93148dddb1ed80211e99adecfa1f730",
+    "simulation/webots/environment_config.json": "b8bd27daf32ece9d49eb16e372588e389b3f8770614bc9ffa0bbafc0d5b02ec3",
+    "simulation/webots/ir_profile.json": "6a598ff864a024c4552e4aaedc0e8f4b6aea434e251bea6f67085fbcc8341f7f",
+    "simulation/webots/worlds/rc_car.wbt": "29a7ff3870417310069b47a07861d7091b04bf9b69340d46a622163b6cdb7c89",
+    "simulation/webots/worlds/rc_car_multi.wbt": "4850b196f78bbc30617bd633f6fbee3cce6c4df986e1b9279a47853640585855",
+    "simulation/webots/training_scenarios.json": "72d069cab49f5f963fc3631de0e2ca1849a313995e7d94f7bea94beccb85829a",
+    "simulation/webots/multi_scenarios.json": "175cf9bfcc6fbfa5cbb3abe0cd1d8a4dc56349cc4f37eb3bf1f87ba544d3c771",
+    "simulation/webots/multi_environment.py": "a51abb83b519a36fb647a0e4f6f0800f591e982fd26ce4b3454c76e41313b45a",
+    "simulation/webots/surround_scenarios.json": "0fe06349e5b2cd63431c75f1895c182d21485e6b4395625d250c5e4992f286fa",
+    "simulation/webots/surround_environment.py": "531b2327aee17c82044bb93a39c0f23e61501125b744c6f4a3bf39f52f3f74b2",
+    "simulation/webots/generate_surround.py": "a8c9c75525670e17c4ddae6b8c6fe5cce2894c6a5f6148ea675462b582bd8de3",
+    "simulation/webots/worlds/rc_car_surround.wbt": "707f748e921b317d1ec98c572d362d784a02ba676072fe460fbdb06020bc1e1f",
+    "simulation/webots/staggered_geometry.py": "376dc14ab4914e512d2bc258f8f71fb88475b8f8e7a59fd2986a922c24972fff",
+    "simulation/webots/staggered_environment.py": "5bc273f9856ea5172ec65328a4ae38724b82d9c18e3c556b673485512acff119",
+    "simulation/webots/staggered_scenarios.json": "3d11a75c12b36fd6251941ce529ce6bfb6d2121c1df0a77687b7e67b096f32b4",
+    "simulation/webots/generate_staggered.py": "1a129a3adc0da900ac8fb46edee80f7dbc0904473074babcb206fe4525bbdca7",
+    "simulation/webots/staggered_bootstrap.py": "b3fcd40d19a8a4c0f3f80231a61f4c3d16900002bc5ddb96b6d1f89547c9ebc6",
+    "simulation/webots/worlds/rc_car_staggered.wbt": "034741210d74a2da0a12395f80f8e7860ef8650ea21620ecbdb9e427a396a3f5",
+    "simulation/webots/scenario_sets.py": "659ba1764e051fa4f995ccb5ecd16083c3de846a0f73559d06ba1ed645599d9e",
+    "simulation/webots/gym_environment.py": "c2c64b8f3c8eb96cf63a2ec13a8979fd5cf94605b7044227f2a55520e4b6078a",
+    "simulation/webots/learning_environment.py": "93e30f80b59db87d73df17597af782b6a1c780c3e73eaf130436dfb89a6b2beb",
+    "simulation/webots/ir_response.py": "900afb48ef4865edba48cc5fec2b64422ec89117b923cb08bcbfa7a8b1564894",
+    "simulation/webots/continued_training.py": "fb250b2ce4104a2c2d48fdb244b4cfa5ad33ee7d4a51d04db99835d53bd61fd1",
+    "simulation/webots/task_reward.py": "24fe01fa67c9fa002925ab671102a86fc70627fe1b761bdf39ec45a49dd47cab",
+    "simulation/webots/guard_profiles.py": "9d5a29af7c387459dd1fe289032a8bada03656dad1c56552d96ac071157a2c21",
+    "simulation/webots/search_bootstrap.py": "d803906ac48d78c327ec5f16e184e51027e982af39dc16f073a63c7fc181d810",
+    "simulation/webots/requirements-learning.lock.txt": "f5f18d436a268cbe4e17404a1cf3679add4704b08c69067e3d2a791919425496",
+    "simulation/webots/firmware_bridge.c": "c31f1de57e742cad8b2e112ad1888a8dc3d617fe012e966bb9d1c2b58eb31dac",
+    "simulation/webots/firmware_bridge.py": "b014a2bb816a6ec61ee2ce67b6602ae31909d2503c68fd073be0863548aaf481",
+    "simulation/webots/controllers/rc_car_train/rc_car_train.py": "d74e05381bdc1dfd4f66ca9d9b3a7249b903b8f31741399361b5a302d482eee1",
+    "tc275/SensorCanProtocol.h": "1e63982b925fd8d851a4aa5cfa712066ee94d45bab4657b20d932a0a89bd49fb",
+    "tc275/ObstacleMonitor.h": "c69c1cc84c9793de247e9094b964bccbc71e7602579a412099497939d4fdde24",
+    "tc275/AvoidancePolicy.h": "bf3a0b1f94568a406d617451002293d7ca2225fc0f88bbd294bb457a906c03bd",
+    "tc275/DriveControl.h": "c8c062062cc1a1fa19c480955c70877d71259bb041a855434e13b5c7541b218f"
+  },
+  "training_summary": {
+    "phase": "evaluating",
+    "steps": 214016,
+    "initial_steps": 197632,
+    "additional_steps": 16384,
+    "episodes": 256,
+    "successes": 149,
+    "blocked_requests": 0,
+    "reasons": {
+      "near_obstacle": 29,
+      "boundary": 58,
+      "time_limit": 3,
+      "goal": 149,
+      "sensor": 17
+    },
+    "requested_actions": {
+      "1": 11838,
+      "2": 2398,
+      "3": 2148
+    },
+    "applied_actions": {
+      "1": 11610,
+      "2": 2382,
+      "3": 2136,
+      "0": 256
+    },
+    "recent100_mean_return": -7.403889741191415,
+    "elapsed_s": 128.7
+  },
+  "learned_evaluation": {
+    "successes": 6,
+    "episodes": [
+      {
+        "case_id": 0,
+        "reason": "goal",
+        "steps": 90,
+        "success": true,
+        "return": -14.372399484000002,
+        "final_x_m": 4.8003109159787885,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 1,
+        "reason": "goal",
+        "steps": 91,
+        "success": true,
+        "return": -14.282980729000013,
+        "final_x_m": 4.828481363785741,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 2,
+        "reason": "goal",
+        "steps": 93,
+        "success": true,
+        "return": -15.48528807600001,
+        "final_x_m": 4.818760087945198,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 3,
+        "reason": "goal",
+        "steps": 88,
+        "success": true,
+        "return": -13.33151294400001,
+        "final_x_m": 4.820297528468827,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 4,
+        "reason": "goal",
+        "steps": 13,
+        "success": true,
+        "return": 9.074592298999999,
+        "final_x_m": 1.1352455518716944,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 5,
+        "reason": "goal",
+        "steps": 16,
+        "success": true,
+        "return": 8.638815387,
+        "final_x_m": 1.4152780150697468,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      }
+    ]
+  },
+  "b7_evaluation": {
+    "successes": 2,
+    "episodes": [
+      {
+        "case_id": 0,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -26.533841432000077,
+        "final_x_m": 1.0239069380227286,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 1,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -27.327895935000097,
+        "final_x_m": 1.0692653660497249,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 2,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -26.533841432000077,
+        "final_x_m": 1.0239069380227268,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 3,
+        "reason": "time_limit",
+        "steps": 300,
+        "success": false,
+        "return": -26.39336889800002,
+        "final_x_m": 1.0164763422566334,
+        "coverage": [
+          "assumed_outside_range",
+          "interpolated"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 4,
+        "reason": "goal",
+        "steps": 13,
+        "success": true,
+        "return": 9.074592298999999,
+        "final_x_m": 1.1352455518716944,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      },
+      {
+        "case_id": 5,
+        "reason": "goal",
+        "steps": 16,
+        "success": true,
+        "return": 8.638815387,
+        "final_x_m": 1.415278015069747,
+        "coverage": [
+          "assumed_outside_range"
+        ],
+        "stop": null
+      }
+    ]
+  },
+  "training_ready_for_real_car": false,
+  "note": "Weights continuation with explicitly recorded optimizer resets and freshly seeded simulation episodes; not bitwise continuation of the prior random stream. Pipeline pass is separate from driving success. Development evaluation only."
+}

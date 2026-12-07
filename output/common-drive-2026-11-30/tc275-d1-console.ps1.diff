@@ -1,0 +1,41 @@
+--- tc275-d1-console.ps1.before
++++ tc275-d1-console.ps1
+@@ -34,6 +34,7 @@
+         Write-Host 'LIFTED-WHEEL TEST ONLY. Secure the chassis with all wheels clear. GATE R1 + explicit 2/5 permits motion.'
+     } else { Write-Host 'Monitor only. Motor mode locked. Use -LiftedTest only for secured, raised wheels.' }
+     Write-Host 'A=front left  B=front right  D=both front  L=rear left  R=rear right  H=both rear  F=all four'
++    Write-Host 'After F confirms ALL: W=forward J=left E=right (50% outer / 35% inner). P=applied wheel outputs. Raised wheels only.'
+     Write-Host 'Selection stops ALL motors. G queries eligibility. E6=CAN E7=sensor unknown E8=bench locked E9=near obstacle.'
+     Write-Host 'G=drive eligibility  O=obstacle snapshot  K=CAN status  V=sensor snapshot  2/5=25/50% start  0/S=STOP  T=silence  C=resume WITHOUT ARM  X=bad command  Q=quit'
+     Write-Host 'Commands repeat every 200 ms. MA/MB/MAB/MRL/MRR/MRB/MALL=selected motor(s), D=duty, A=armed, E=reason.'
+@@ -73,6 +74,21 @@
+                         Write-Host "Motor $selectedMotor request $duty%"
+                     }
+                 }
++                { $_ -in 'W', 'J', 'E' } {
++                    if (-not $LiftedTest) {
++                        Write-Warning 'Motor mode locked. Use -LiftedTest with all wheels raised.'
++                    } elseif (-not $motorConfirmed -or $selectedMotor -ne 'ALL') {
++                        Write-Warning 'Press F and wait for ALL stopped confirmation before a drive command.'
++                    } else {
++                        $action = switch ($key) { 'W' { 'F' } 'J' { 'L' } 'E' { 'R' } }
++                        $serialLink.Write("`nARM`n")
++                        $command = "DRIVE $action 50"
++                        $quiet = $false
++                        $nextSendMs = 0
++                        Write-Host "Drive $action request: outer 50%, turning inner 35%."
++                    }
++                }
++                'P' { $serialLink.Write("DRIVE`n"); Write-Host 'Applied PWM snapshot: DRV S/F/L/R, OUT FL/FR/RL/RR. Percentages are not measured speeds.' }
+                 { $_ -in '0', 'S' } { $command = 'STOP'; $quiet = $false; $nextSendMs = 0; Write-Host 'STOP all' }
+                 'G' { $serialLink.Write("STATUS`n"); Write-Host 'GATE B=bench mode R=eligible E=block reason. R1 never starts motors by itself.' }
+                 'O' { $serialLink.Write("OBSTACLE`n"); Write-Host 'Obstacle snapshot: N=near, F=far, U=unknown. E0=stable E1=sensor E2=range E3=confirm E4=band E5=sequence. N/U blocks motion; F alone is not permission.' }
+@@ -99,7 +115,7 @@
+                 if ($reply -match '^M(ALL|AB|RL|RR|RB|A|B) D(0|25|50) A([01]) E([0-9])$') {
+                     if ($Matches[4] -ne '0') {
+                         $quiet = $true
+-                        Write-Warning ('Motor stopped/rejected: E' + $Matches[4] + '. Repeats paused. Restore the cause, check G, then press 2/5 to start explicitly.')
++                        Write-Warning ('Motor stopped/rejected: E' + $Matches[4] + '. Repeats paused. Restore the cause, check G, then press 2/5 or W/J/E to start explicitly.')
+                     }
+                     if ($Matches[1] -ne $selectedMotor) {
+                         $motorConfirmed = $false

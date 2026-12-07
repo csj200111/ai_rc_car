@@ -1,0 +1,3796 @@
+{
+  "method": "successful_train_layout_action_search_v1",
+  "selected": [
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001889783591
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061874324628
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893612828
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893111239
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001888416192
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.55400189085481
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.4560618722154
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 34,
+      "reason": "goal",
+      "discounted_return": 6.528944554370069
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551128764335
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109590696
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109767653
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109411026
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255106599019
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551088695835
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442561461463
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442558509689
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659798285387
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659794131963
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.53265979182229
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.45493319747024
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933197326984
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933200371858
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933195684038
+    }
+  ],
+  "attempts": [
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770389099022
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277265626184
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001889783591
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158508759
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770390141635
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267476503
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189159959109
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686719069
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614491836335
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493994585
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.7563526843081085
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614494396062
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614494612475
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158763037
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061874324628
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "sensor",
+      "discounted_return": -4.657198349756721
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686140877
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495092595
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061871941718
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.73118915904314
+    },
+    {
+      "case_id": 0,
+      "seed": 20000,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 0,
+      "seed": 21000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001889783591
+    },
+    {
+      "case_id": 0,
+      "seed": 22000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001889783591
+    },
+    {
+      "case_id": 0,
+      "seed": 23000,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001889783591
+    },
+    {
+      "case_id": 0,
+      "seed": 21000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061874324628
+    },
+    {
+      "case_id": 0,
+      "seed": 22000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061874324628
+    },
+    {
+      "case_id": 0,
+      "seed": 23000,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061874324628
+    },
+    {
+      "case_id": 0,
+      "seed": 21000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 0,
+      "seed": 22000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 0,
+      "seed": 23000,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770389099022
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893111239
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267091914
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158508759
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770390141635
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495249064
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001888416192
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686719069
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893612828
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493797016
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189157599276
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.7563526843081085
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198349311736
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872001957
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158763037
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061874324628
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493691492
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686140877
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495092595
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061871941718
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198349225605
+    },
+    {
+      "case_id": 1,
+      "seed": 20001,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 1,
+      "seed": 21001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893612828
+    },
+    {
+      "case_id": 1,
+      "seed": 22001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893612828
+    },
+    {
+      "case_id": 1,
+      "seed": 23001,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893612828
+    },
+    {
+      "case_id": 1,
+      "seed": 21001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893111239
+    },
+    {
+      "case_id": 1,
+      "seed": 22001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893111239
+    },
+    {
+      "case_id": 1,
+      "seed": 23001,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001893111239
+    },
+    {
+      "case_id": 1,
+      "seed": 21001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001888416192
+    },
+    {
+      "case_id": 1,
+      "seed": 22001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001888416192
+    },
+    {
+      "case_id": 1,
+      "seed": 23001,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.554001888416192
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352685744012
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493274654
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.4560618716215865
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "sensor",
+      "discounted_return": -4.657198347925231
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.73118915905296
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.55400189085481
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 14,
+      "reason": "sensor",
+      "discounted_return": -4.681614495856966
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277268437965
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198346453651
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198348875158
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277265806699
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.4560618722154
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198348755932
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267006427
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 25,
+      "reason": "goal",
+      "discounted_return": 7.359101256280754
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198349756721
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267348166
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061870637485
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198348909032
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267411878
+    },
+    {
+      "case_id": 2,
+      "seed": 20002,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 2,
+      "seed": 21002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.55400189085481
+    },
+    {
+      "case_id": 2,
+      "seed": 22002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.55400189085481
+    },
+    {
+      "case_id": 2,
+      "seed": 23002,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "goal",
+      "discounted_return": 7.55400189085481
+    },
+    {
+      "case_id": 2,
+      "seed": 21002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 2,
+      "seed": 22002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 2,
+      "seed": 23002,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.456061872401653
+    },
+    {
+      "case_id": 2,
+      "seed": 21002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.4560618722154
+    },
+    {
+      "case_id": 2,
+      "seed": 22002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.4560618722154
+    },
+    {
+      "case_id": 2,
+      "seed": 23002,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 24,
+      "reason": "goal",
+      "discounted_return": 7.4560618722154
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770389099022
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493274654
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 34,
+      "reason": "goal",
+      "discounted_return": 6.528944554370069
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158508759
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770390141635
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267476503
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267915992
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686719069
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614491836335
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109590696
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493994585
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.7563526843081085
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614494396062
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.7062772670526485
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158763037
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551128764335
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "sensor",
+      "discounted_return": -4.657198349756721
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686140877
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495092595
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 26,
+      "reason": "blocked",
+      "discounted_return": -4.404210150062029
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.73118915904314
+    },
+    {
+      "case_id": 3,
+      "seed": 20003,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 3,
+      "seed": 21003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 34,
+      "reason": "goal",
+      "discounted_return": 6.528944554370069
+    },
+    {
+      "case_id": 3,
+      "seed": 22003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 34,
+      "reason": "goal",
+      "discounted_return": 6.528944554370069
+    },
+    {
+      "case_id": 3,
+      "seed": 23003,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 34,
+      "reason": "goal",
+      "discounted_return": 6.528944554370069
+    },
+    {
+      "case_id": 3,
+      "seed": 21003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551128764335
+    },
+    {
+      "case_id": 3,
+      "seed": 22003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551128764335
+    },
+    {
+      "case_id": 3,
+      "seed": 23003,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551128764335
+    },
+    {
+      "case_id": 3,
+      "seed": 21003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109590696
+    },
+    {
+      "case_id": 3,
+      "seed": 22003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109590696
+    },
+    {
+      "case_id": 3,
+      "seed": 23003,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109590696
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770389099022
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 22,
+      "reason": "blocked",
+      "discounted_return": -4.492986817936917
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267091914
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158508759
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770390141635
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267476503
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255106599019
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686719069
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "blocked",
+      "discounted_return": -4.47045694947286
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493797016
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189157599276
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.7563526843081085
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614494396062
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109767653
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158763037
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 26,
+      "reason": "blocked",
+      "discounted_return": -4.404210147182711
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493691492
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686140877
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495092595
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109411026
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198349225605
+    },
+    {
+      "case_id": 4,
+      "seed": 20004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 4,
+      "seed": 21004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109767653
+    },
+    {
+      "case_id": 4,
+      "seed": 22004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109767653
+    },
+    {
+      "case_id": 4,
+      "seed": 23004,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109767653
+    },
+    {
+      "case_id": 4,
+      "seed": 21004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109411026
+    },
+    {
+      "case_id": 4,
+      "seed": 22004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109411026
+    },
+    {
+      "case_id": 4,
+      "seed": 23004,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255109411026
+    },
+    {
+      "case_id": 4,
+      "seed": 21004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255106599019
+    },
+    {
+      "case_id": 4,
+      "seed": 22004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255106599019
+    },
+    {
+      "case_id": 4,
+      "seed": 23004,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.441255106599019
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352685744012
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493274654
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551088695835
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "sensor",
+      "discounted_return": -4.657198347925231
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.73118915905296
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 22,
+      "reason": "blocked",
+      "discounted_return": -4.492986820476753
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495856966
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277268437965
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198346453651
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442558509689
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198348875158
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277265806699
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "blocked",
+      "discounted_return": -4.470456951193199
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198348755932
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267006427
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442561461463
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198349756721
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267348166
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "blocked",
+      "discounted_return": -4.470456953372338
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198348909032
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267411878
+    },
+    {
+      "case_id": 5,
+      "seed": 20005,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 5,
+      "seed": 21005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551088695835
+    },
+    {
+      "case_id": 5,
+      "seed": 22005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551088695835
+    },
+    {
+      "case_id": 5,
+      "seed": 23005,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 35,
+      "reason": "goal",
+      "discounted_return": 6.4412551088695835
+    },
+    {
+      "case_id": 5,
+      "seed": 21005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442561461463
+    },
+    {
+      "case_id": 5,
+      "seed": 22005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442561461463
+    },
+    {
+      "case_id": 5,
+      "seed": 23005,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442561461463
+    },
+    {
+      "case_id": 5,
+      "seed": 21005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442558509689
+    },
+    {
+      "case_id": 5,
+      "seed": 22005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442558509689
+    },
+    {
+      "case_id": 5,
+      "seed": 23005,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 36,
+      "reason": "goal",
+      "discounted_return": 6.354442558509689
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770389099022
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277265626184
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158508759
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770390141635
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267476503
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267915992
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686719069
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614491836335
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659794131963
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493994585
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.7563526843081085
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614494396062
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614494612475
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158763037
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "sensor",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659798285387
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198349756721
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686140877
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495092595
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 26,
+      "reason": "blocked",
+      "discounted_return": -4.404210150062029
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.73118915904314
+    },
+    {
+      "case_id": 6,
+      "seed": 20006,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 6,
+      "seed": 21006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659798285387
+    },
+    {
+      "case_id": 6,
+      "seed": 22006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659798285387
+    },
+    {
+      "case_id": 6,
+      "seed": 23006,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659798285387
+    },
+    {
+      "case_id": 6,
+      "seed": 21006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659794131963
+    },
+    {
+      "case_id": 6,
+      "seed": 22006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659794131963
+    },
+    {
+      "case_id": 6,
+      "seed": 23006,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659794131963
+    },
+    {
+      "case_id": 6,
+      "seed": 21006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 6,
+      "seed": 22006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 6,
+      "seed": 23006,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770389099022
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 22,
+      "reason": "blocked",
+      "discounted_return": -4.492986817936917
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267091914
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158508759
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 10,
+      "reason": "blocked",
+      "discounted_return": -4.781770390141635
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267476503
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.53265979182229
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686719069
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 23,
+      "reason": "blocked",
+      "discounted_return": -4.47045694947286
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493797016
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189157599276
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.7563526843081085
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614494396062
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.45493319747024
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.731189158763037
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 27,
+      "reason": "sensor",
+      "discounted_return": -4.3825680453832145
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493691492
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352686140877
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495092595
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933197326984
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198349225605
+    },
+    {
+      "case_id": 7,
+      "seed": 20007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 7,
+      "seed": 21007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.53265979182229
+    },
+    {
+      "case_id": 7,
+      "seed": 22007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.53265979182229
+    },
+    {
+      "case_id": 7,
+      "seed": 23007,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.53265979182229
+    },
+    {
+      "case_id": 7,
+      "seed": 21007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.45493319747024
+    },
+    {
+      "case_id": 7,
+      "seed": 22007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.45493319747024
+    },
+    {
+      "case_id": 7,
+      "seed": 23007,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.45493319747024
+    },
+    {
+      "case_id": 7,
+      "seed": 21007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933197326984
+    },
+    {
+      "case_id": 7,
+      "seed": 22007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933197326984
+    },
+    {
+      "case_id": 7,
+      "seed": 23007,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933197326984
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352685744012
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493274654
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 5,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493632598
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574367035831
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 3,
+      "duration": 2,
+      "steps": 12,
+      "reason": "blocked",
+      "discounted_return": -4.73118915905296
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 3,
+      "duration": 3,
+      "steps": 22,
+      "reason": "blocked",
+      "discounted_return": -4.492986820476753
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 3,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614495856966
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277268437965
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 0,
+      "turn": 3,
+      "duration": 6,
+      "steps": 7,
+      "reason": "turn_limit",
+      "discounted_return": -4.859574368839315
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684466558
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 3,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198346453651
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933195684038
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198348875158
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623435067
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 3,
+      "duration": 2,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277265806699
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "blocked",
+      "discounted_return": -4.470456951193199
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 3,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614494612475
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267006427
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 1,
+      "turn": 3,
+      "duration": 6,
+      "steps": 8,
+      "reason": "turn_limit",
+      "discounted_return": -4.833378623925344
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 2,
+      "steps": 11,
+      "reason": "blocked",
+      "discounted_return": -4.756352684842561
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 3,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493337094
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933200371858
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 5,
+      "steps": 15,
+      "reason": "blocked",
+      "discounted_return": -4.657198349756721
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.80744483630679
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 3,
+      "duration": 2,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267348166
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 3,
+      "duration": 3,
+      "steps": 23,
+      "reason": "blocked",
+      "discounted_return": -4.470456953372338
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 3,
+      "duration": 4,
+      "steps": 14,
+      "reason": "blocked",
+      "discounted_return": -4.681614493519496
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 3,
+      "duration": 5,
+      "steps": 13,
+      "reason": "blocked",
+      "discounted_return": -4.706277267411878
+    },
+    {
+      "case_id": 8,
+      "seed": 20008,
+      "forward": 2,
+      "turn": 3,
+      "duration": 6,
+      "steps": 9,
+      "reason": "turn_limit",
+      "discounted_return": -4.8074448375941135
+    },
+    {
+      "case_id": 8,
+      "seed": 21008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 8,
+      "seed": 22008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 8,
+      "seed": 23008,
+      "forward": 0,
+      "turn": 2,
+      "duration": 4,
+      "steps": 46,
+      "reason": "goal",
+      "discounted_return": 5.532659793351954
+    },
+    {
+      "case_id": 8,
+      "seed": 21008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933200371858
+    },
+    {
+      "case_id": 8,
+      "seed": 22008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933200371858
+    },
+    {
+      "case_id": 8,
+      "seed": 23008,
+      "forward": 2,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933200371858
+    },
+    {
+      "case_id": 8,
+      "seed": 21008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933195684038
+    },
+    {
+      "case_id": 8,
+      "seed": 22008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933195684038
+    },
+    {
+      "case_id": 8,
+      "seed": 23008,
+      "forward": 1,
+      "turn": 2,
+      "duration": 4,
+      "steps": 47,
+      "reason": "goal",
+      "discounted_return": 5.454933195684038
+    }
+  ],
+  "reasons": {
+    "blocked": 175,
+    "goal": 115,
+    "turn_limit": 54,
+    "sensor": 7
+  },
+  "train_samples": 2835,
+  "heldout_samples": 945,
+  "note": "Heldout noise seeds share training layouts and selected plans; not driving validation."
+}

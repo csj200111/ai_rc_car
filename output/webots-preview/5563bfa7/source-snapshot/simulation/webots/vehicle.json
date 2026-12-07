@@ -1,0 +1,52 @@
+{
+  "measured": {
+    "source": "User measurements, 2026-12-04; original dimensions in cm, mass includes battery",
+    "body_length_m": 0.275,
+    "body_width_m": 0.160,
+    "wheel_diameter_m": 0.065,
+    "wheel_width_m": 0.025,
+    "wheelbase_m": 0.114,
+    "track_center_m": 0.127,
+    "total_mass_kg": 1.0
+  },
+  "preview_only": {
+    "body_thickness_m": 0.006,
+    "body_center_above_axles_m": 0.040,
+    "each_wheel_mass_kg": 0.050,
+    "wheel_speed_rad_s": 4.0,
+    "motor_max_torque_nm": 0.2,
+    "motor_max_velocity_rad_s": 20.0,
+    "axle_damping_nm_s_rad": 0.006,
+    "axle_static_friction_nm": 0.04,
+    "floor_friction": 0.6,
+    "sensor_range_m": 2.0
+  },
+  "motion_fit": {
+    "date": "2026-12-04",
+    "scope": "Endpoint-only effective response at 60% command, about 2 seconds including coast; not a full motor identification",
+    "measurement_file": "motion_measurements.json",
+    "effective_wheel_rad_s": {"F": 12.822, "L": 7.592, "R": 8.703},
+    "note": "Action-dependent equivalent speeds absorb unknown load/slip/asymmetry. Actual firmware still commands 60% to active wheels for every action. Torque/friction/stop distance are not measured. Right-turn fit targets midpoint 115 degrees of reported 110-120."
+  },
+  "sensor_mounts": [
+    {"name": "US_proxy", "forward_of_body_front_m": 0.015, "left_of_center_m": 0.0, "height_from_ground_m": 0.050, "yaw_rad": 0.0},
+    {"name": "IL_proxy", "forward_of_body_front_m": 0.0, "left_of_center_m": 0.062, "height_from_ground_m": 0.055, "yaw_rad": 0.523598776},
+    {"name": "IR_proxy", "forward_of_body_front_m": 0.0, "left_of_center_m": -0.062, "height_from_ground_m": 0.055, "yaw_rad": -0.523598776}
+  ],
+  "mounting_report": {
+    "source": "User report 2026-12-04; approximate clock directions",
+    "us_lateral_center_m": 0.0,
+    "us_yaw_deg": 0,
+    "il_yaw_deg_approx": 30,
+    "ir_yaw_deg_approx": -30,
+    "us_to_each_ir_nearest_edge_gap_m": 0.02,
+    "note": "Follow-up: US 15 mm ahead of body front, 50 mm above ground; IR 15 mm behind US, each 62 mm from centre, 55 mm above ground. Sensor origins represent detecting-face centres. Clock directions imply approximate +/-30 degrees; pitch/roll assumed zero. Edge gap is recorded separately and NOT used as centre spacing."
+  },
+  "unmeasured": {
+    "mass_distribution_and_center_of_mass": null,
+    "precise_sensor_yaw_pitch_roll": null,
+    "pwm_to_speed_and_torque": null,
+    "tire_floor_friction_and_coast_distance": null,
+    "sensor_response_noise_and_latency": null
+  }
+}

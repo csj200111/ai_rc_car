@@ -1,0 +1,8 @@
+{
+  "checks": {
+    "1.4": true,
+    "1.7777777777777777": true,
+    "2.0": true
+  },
+  "note": "Geometry only; no visible GUI inspected."
+}

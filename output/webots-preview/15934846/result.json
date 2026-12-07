@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": {
+    "layers_1_reset_stopped": true,
+    "layers_1_positions": true,
+    "layers_2_reset_stopped": true,
+    "layers_2_positions": true,
+    "layers_3_reset_stopped": true,
+    "layers_3_positions": true,
+    "last_box_seen_by_us": true,
+    "unused_boxes_parked": true,
+    "link_loss_stops": true,
+    "stop_latched": true,
+    "strict_350mm_still_latches": true,
+    "clearance_350mm_not_blocked": true,
+    "unsafe_forward_stopped_without_ending": true,
+    "explicit_turn_can_recover": true,
+    "close_front_still_latched": true,
+    "soft_block_cannot_reset_turn_timer": true,
+    "clearance_link_loss_still_latched": true
+  }
+}
