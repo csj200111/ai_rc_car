@@ -12,3 +12,6 @@ __pycache__/
 /output/**/*.dll
 /output/pc-calibration-2026-12-01/test-profile-*.json*
 /output/pc-calibration-2026-12-01/invalid-profile.json
+
+# Local documentation is not published to GitHub.
+/docs/

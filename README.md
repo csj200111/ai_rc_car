@@ -34,8 +34,6 @@ HC-12 무선 통신으로 PC에서 차량에 주행 명령을 보냅니다. 사�
 | HC-12 | PC와 차량 간 무선 통신 |
 | L298N 2개 · TT 모터 4개 | 네 바퀴 구동 |
 
-핀 연결과 전원 구성은 [배선 대장](docs/current-wiring.md)을 참고합니다.
-
 ## 실행 방법
 
 두 보드에 펌웨어를 다운로드하고 **TC275와 STM32를 모두 RUN 상태**로 둡니다. 프로젝트 루트에서 PowerShell을 열어 사용할 모드 하나를 실행한 뒤, HC-12 COM 포트를 입력합니다.
@@ -76,12 +74,9 @@ RC_Car/
 ├── tools/       PC 조종·보정 도구
 ├── simulation/  Webots 시뮬레이션·AI 학습
 ├── tests/       코드 검증
-├── docs/        배선·설계·사용 안내
 └── output/      학습 모델·측정 및 시험 기록
 ```
 
 ## 상세 문서
 
-- [무선 통신과 조종](docs/hc12-wireless-test.md)
-- [AI 주행 시험과 로그 확인](docs/ai-floor-trial.md)
 - [시뮬레이션과 학습](simulation/webots/README.md)
