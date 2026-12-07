@@ -25,6 +25,16 @@ HC-12 무선 통신으로 PC에서 차량에 주행 명령을 보냅니다. 사�
 
 기본 장애물 회피와 수동 정지는 실차에서 확인했습니다. 후진은 지원하지 않습니다.
 
+## 시연 영상
+
+### 기능 시연
+
+![실차 장애물 회피 시연](assets/media/driving-demo.gif)
+
+### AI 가상환경 학습
+
+![가상환경에서의 AI 주행 학습](assets/media/ai-training.gif)
+
 ## 하드웨어 구성
 
 | 구성 요소 | 역할 |
@@ -69,6 +79,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\tc275-hc12-conso
 
 ```text
 RC_Car/
+├── assets/media/ 시연 GIF·프로젝트 사진
 ├── tc275/       TC275 펌웨어
 ├── stm32/       STM32 펌웨어
 ├── tools/       PC 조종·보정 도구
