@@ -11,7 +11,7 @@ int main(void) {
             puts("NONE");fflush(stdout);continue;
         }
         unsigned previous=controlRouter.reply_count;
-        if(!strcmp(s,"!SENSOR\n")) {obstacle_state[0]=OM_NEAR;iteration();}
+        if(!strcmp(s,"!SENSOR\n")) {obstacle_state[0]=OM_NEAR;sensor_can_filtered[0]=100;iteration();}
         else if(!strcmp(s,"!FRONT\n")) {sensor_can_filtered[0]=400;iteration();}
         else if(!strcmp(s,"!HEALTHY\n")) {healthy();iteration();}
         else if(!strcmp(s,"!POLL\n")) {iteration();}

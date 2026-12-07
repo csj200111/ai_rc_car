@@ -3,12 +3,13 @@
 #include "DriveControl.h"
 #include "ObstacleMonitor.h"
 
-/* B7 bench policy, not a learned model or a guarantee of physical clearance.
- * A future AI can replace AP_Select; AP_Guard and the command lease still apply. */
+/* Shared AUTO guard and rule fallback; distances are sensor readings,
+ * not a guarantee of physical clearance. Manual bench guards remain separate. */
+#define AP_STOP_AT_MM 100U
 #define AP_TURN_AT_MM 450U
 #define AP_FORWARD_AT_MM 550U
 #define AP_SETTLE_MS 150U
-#define AP_TURN_LIMIT_MS 1500U
+#define AP_TURN_LIMIT_MS 5000U
 enum { AP_OK=0, AP_SENSOR=1, AP_BLOCKED=2, AP_TURN_LIMIT=3 };
 typedef struct {
     unsigned int value[3], valid[3], state[3], reason[3];
@@ -29,11 +30,15 @@ static unsigned int AP_Guard(const AvoidanceInput *in, unsigned int action)
            (in->reason[i]!=OM_OK && !(in->state[i]==OM_NEAR && in->reason[i]==OM_CONFIRM)))
             return AP_SENSOR;
     }
-    if(in->state[0]==OM_NEAR || in->value[0]<=obstacleConfig[0].nearAt ||
-       (in->state[1]==OM_NEAR && in->state[2]==OM_NEAR)) return AP_BLOCKED;
+    /* Keep the original NEAR/FAR encoding for the learned model. AUTO uses
+     * its own 10 cm hard stop; two near sides permit straight corridor travel
+     * only while the front remains beyond the 45 cm forward threshold. */
+    if(in->value[0]<=AP_STOP_AT_MM ||
+       (in->state[1]==OM_NEAR && in->state[2]==OM_NEAR &&
+        in->value[0]<=AP_TURN_AT_MM)) return AP_BLOCKED;
     if(action>DRIVE_RIGHT) return AP_BLOCKED;
     if(action==DRIVE_FORWARD && (in->value[0]<=AP_TURN_AT_MM ||
-       in->state[1]!=OM_FAR || in->state[2]!=OM_FAR)) return AP_BLOCKED;
+       in->state[1]!=in->state[2])) return AP_BLOCKED;
     if(action==DRIVE_LEFT && in->state[1]!=OM_FAR) return AP_BLOCKED;
     if(action==DRIVE_RIGHT && in->state[2]!=OM_FAR) return AP_BLOCKED;
     return AP_OK;
@@ -45,7 +50,8 @@ static AvoidanceDecision AP_Select(const AvoidanceInput *in, unsigned int previo
     unsigned int left, right;
     d.reason=AP_Guard(in,DRIVE_STOP);
     if(d.reason!=AP_OK) return d;
-    if(in->state[1]==OM_NEAR) d.action=DRIVE_RIGHT;
+    if(in->state[1]==OM_NEAR && in->state[2]==OM_NEAR) d.action=DRIVE_FORWARD;
+    else if(in->state[1]==OM_NEAR) d.action=DRIVE_RIGHT;
     else if(in->state[2]==OM_NEAR) d.action=DRIVE_LEFT;
     else if(in->value[0]<=AP_TURN_AT_MM ||
             ((previous==DRIVE_LEFT || previous==DRIVE_RIGHT) && in->value[0]<AP_FORWARD_AT_MM)) {

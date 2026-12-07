@@ -15,12 +15,15 @@ typedef struct {
  * Right IR lower bound: provisional 200 after a valid empty-view sample of 252
  * (2026-12-01). Left IR also uses provisional 200 per user request (2026-12-03).
  * Values below 200, including the observed 155, remain UNKNOWN.
- * This margin is not a measured sensor/disconnection limit.
+ * IR upper bounds cover non-saturated 12-bit ADC values. High readings are
+ * classified NEAR, not evidence of a sensor fault or calibrated distance.
+ * Raw zero/full-scale and filtered out-of-range readings still fail closed.
+ * The lower margin is not a measured sensor/disconnection limit.
  * These are not physical range/disconnection detection or certified distances. */
 static const ObstacleConfig obstacleConfig[3] = {
     {20U, 4000U, 200U, 300U, 0U},
-    {200U, 901U, 750U, 700U, 1U},
-    {200U, 1005U, 850U, 800U, 1U}
+    {200U, 4094U, 750U, 700U, 1U},
+    {200U, 4094U, 850U, 800U, 1U}
 };
 typedef struct {
     unsigned int state, reason, farCount, seen;
@@ -61,8 +64,10 @@ static void OM_Step(ObstacleState *s, const ObstacleConfig *c,
         else s->reason = OM_CONFIRM;
     } else {
         s->farCount = 0;
-        s->reason = s->state == OM_UNKNOWN ? OM_BAND : OM_OK;
-        /* Hysteresis band preserves an established state, never invents FAR. */
+        /* Startup/recovery inside the hysteresis band is conservatively NEAR.
+         * Preserve established states; only fresh FAR samples can clear NEAR. */
+        if (s->state == OM_UNKNOWN) s->state = OM_NEAR;
+        s->reason = OM_OK;
     }
 }
 #endif

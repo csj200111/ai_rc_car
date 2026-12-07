@@ -2,6 +2,17 @@
 
 TC275와 STM32를 기반으로 제작한 RC카입니다. **PC에서 무선으로 직접 조종하거나, AI가 센서 정보를 바탕으로 장애물을 피하며 주행**할 수 있습니다.
 
+## 최종 모습
+
+<img src="assets/media/rc-car-final.jpg" alt="TC275와 STM32를 탑재한 RC카의 최종 모습" width="480">
+
+## 시연 영상
+
+- [기능 시연 영상 보기](assets/media/driving-demo.mp4)
+- [AI 가상환경 학습 영상 보기](assets/media/ai-training.mp4)
+
+영상 링크를 눌러 파일을 열 수 있습니다. 미리보기가 지원되지 않으면 다운로드 후 재생하세요.
+
 ## 주요 기능
 
 ### 1. 무선 조종
@@ -69,6 +80,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\tc275-hc12-conso
 
 ```text
 RC_Car/
+├── assets/media/ 최종 모습 사진·시연 영상
 ├── tc275/       TC275 펌웨어
 ├── stm32/       STM32 펌웨어
 ├── tools/       PC 조종·보정 도구
