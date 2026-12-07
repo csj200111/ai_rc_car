@@ -1,6 +1,0 @@
-PASS actual AI C + PC AUTO trial: armed/applied replies, deadline STOP, no restart, E9/E7 records, manual S/H/Q aborts
-PASS continuous AI: beyond 3 seconds, bounded recent telemetry, S/0/H/Q, E9/E7, radio timeout, no restart
-PASS lost KEEP N/N-1 reproduction, lost raw STOP/probe/reply recovery, bounded retries, retained fault, no motion restart
-PASS AUTO trial: late KEEP, STOP freshness/timeout, monitor lock, startup timeout, missing ACK, conflicting modes; no serial port opened
-PASS continuous option conflicts, monitor lock, startup timeout and missing STOP ACK; no serial port opened
-PASS STOP-check freshness, repeated S, wrong session/old sequence, sequence exhaustion

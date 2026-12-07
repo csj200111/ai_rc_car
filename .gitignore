@@ -1,17 +1,33 @@
+# Local environment and documentation.
 .venv-learning/
-
-# Recreated caches and IDE build products.
+/docs/
 __pycache__/
 *.py[cod]
+
+# IDE build products and temporary Webots projects.
 /tc275/TriCore Debug (TASKING)/
 /stm32/Debug/
-# The workspace root is not an ADS firmware project.
 /.project
-# Host test binaries and synthetic calibration fixtures; keep measured records/models.
+/simulation/webots/worlds/._*
+/simulation/webots/worlds/_smoke_*
+/simulation/webots/worlds/_replay_verify_*
+/simulation/webots/worlds/_live_*
+
+# Keep learning results, evaluation evidence and required calibration data.
+/output/*
+!/output/webots-preview/
+!/output/webots-replay/
+/output/webots-replay/*/*
+!/output/webots-replay/*/result.json
+!/output/staggered-validation/
+!/output/ir-calibration/
+!/output/motor-calibration/
+/output/motor-calibration/*
+!/output/motor-calibration/profile.json
+!/output/ai-integration-2026-12-07/
+/output/ai-integration-2026-12-07/*
+!/output/ai-integration-2026-12-07/selection.json
+!/output/ai-integration-2026-12-07/export.json
+!/output/ai-integration-2026-12-07/parity.json
 /output/**/*.exe
 /output/**/*.dll
-/output/pc-calibration-2026-12-01/test-profile-*.json*
-/output/pc-calibration-2026-12-01/invalid-profile.json
-
-# Local documentation is not published to GitHub.
-/docs/

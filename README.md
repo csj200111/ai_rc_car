@@ -74,7 +74,7 @@ RC_Car/
 ├── tools/       PC 조종·보정 도구
 ├── simulation/  Webots 시뮬레이션·AI 학습
 ├── tests/       코드 검증
-└── output/      학습 모델·측정 및 시험 기록
+└── output/      학습 모델·평가 기록·보정 데이터
 ```
 
 ## 상세 문서
