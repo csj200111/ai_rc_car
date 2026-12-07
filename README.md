@@ -25,6 +25,61 @@ HC-12 무선 통신으로 PC에서 차량에 주행 명령을 보낸다. 사용�
 
 기본 장애물 회피와 수동 정지는 실차에서 확인했다. 후진은 지원하지 않는다.
 
+## 시스템 아키텍처
+
+STM32는 센서 값을 측정해 CAN으로 전달하고, TC275는 주행 판단과 모터 제어를 수행한다. 무선 조종에서는 PC가 방향을 지정하며, AI 자율주행에서는 TC275가 센서 정보를 바탕으로 방향을 선택한다.
+
+```mermaid
+flowchart TB
+    subgraph PC["PC"]
+        Console["무선 조종 콘솔"]
+        USB["PL2303TA + HC-12"]
+        Console <-->|"USB · 명령 / 상태 응답"| USB
+    end
+
+    subgraph Vehicle["RC카"]
+        Radio["차량 HC-12"]
+        Sensors["전방 초음파 1개 · 좌우 IR 2개"]
+        STM["STM32F103RB<br/>센서 측정"]
+        CAN["SN65HVD230"]
+
+        subgraph TC["TC275 LITE KIT"]
+            Command["명령 수신 · 모드 관리"]
+            Input["CAN 수신 · 센서 유효성 검사<br/>장애물 상태 판정"]
+            AI["AI 추론 · 회피 규칙"]
+            Guard["모드별 구동 조건 확인<br/>정지·통신 만료 처리"]
+            PWM["모터별 보정 · PWM 출력"]
+        end
+
+        Driver["L298N 드라이버 2개"]
+        Motors["TT 모터 4개"]
+
+        Radio <-->|"UART"| Command
+        Sensors --> STM
+        STM --> CAN
+        CAN -->|"CAN 버스 · 온보드 트랜시버"| Input
+        Input --> AI
+        Input --> Guard
+        Command -->|"수동 주행 명령 / 정지"| Guard
+        Command -->|"자율주행 시작·정지"| AI
+        AI -->|"전진 / 좌회전 / 우회전 / 정지"| Guard
+        Guard --> PWM
+        PWM -->|"PWM · 방향 신호"| Driver
+        Driver --> Motors
+    end
+
+    USB <-->|"무선 · 명령 / 상태 응답"| Radio
+
+    subgraph Learning["PC 학습 환경"]
+        Train["Webots 시뮬레이션 · AI 학습"]
+        Export["학습 모델을 C 추론용 가중치로 변환"]
+        Train --> Export
+    end
+    Export -.->|"펌웨어 빌드에 포함"| AI
+```
+
+점선은 학습 모델을 펌웨어에 반영하는 과정이다. 실제 주행 중 AI 추론은 TC275에서 실행하며, PC 콘솔은 시작·정지 명령과 통신 유지를 담당한다.
+
 ## 시연 영상
 
 ### 기능 시연
